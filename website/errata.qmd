@@ -1,0 +1,16 @@
+---
+title: Errata and corrections
+---
+
+The following corrections are reflected in the expanded manuscript and its companion.
+
+| Location | Corrected result |
+|---|---|
+| Chapter 8, Wilson interval | The interval for 6 successes in 20 trials rounds to 0.145–0.519. |
+| Chapter 34, allocation at 30 places | Sixteen households scored three points. Fourteen of the 32 households tied at two points filled the remaining places. |
+| Project P11, urban exclusion | The increase is 10.3 percentage points after rounding the unrounded contrast of 10.3448275862 points. Both rules cost 3,300 planning units. |
+| Exercise 33.21, HTML table | The exercise asks the reader to check for a total note. The example HTML has none. |
+
+## Report a correction
+
+Email [MetricScholar Press](mailto:books@metricscholar.com) with the edition, chapter or project, resource identifier, and the observed and expected results. If the issue involves software, include your command, Python version and relevant output. Keep restricted participant records in their authorised environment.

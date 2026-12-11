@@ -1,0 +1,4 @@
+group,estimate,lower_95,upper_95,unit
+Last week,20468.19230769231,,,"mean absolute error, units"
+Year-ago week,16965.96153846154,,,"mean absolute error, units"
+RFM forecast,20974.842344769226,,,"mean absolute error, units"

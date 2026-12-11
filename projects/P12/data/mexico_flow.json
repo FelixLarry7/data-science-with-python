@@ -1,0 +1,12 @@
+{
+  "source_rows": 74031,
+  "unique_village_pupil_pairs": 15669,
+  "available_villages": 491,
+  "baseline_1997_observed": 14996,
+  "baseline_1997_age_6_16": 14996,
+  "both_1997_and_october_1998_age_6_16": 14996,
+  "all_five_waves_age_6_16": 11901,
+  "all_five_waves_any_recorded_age": 11901,
+  "rows_missing_enrollment": 0,
+  "assignment_consistent_within_village": true
+}

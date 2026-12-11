@@ -1,0 +1,4 @@
+cutoff,segment,customers,median_weeks,median_invoices,median_gbp,gross_gbp
+2010-12-06,high,460,2.0,4.0,1723.91,1391444.75
+2010-12-06,standard,479,2,2,602.3,287561.92
+2010-12-06,other,1722,7.0,1.0,330.93,897011.95

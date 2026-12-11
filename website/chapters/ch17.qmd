@@ -1,0 +1,46 @@
+---
+title: Chapter 17. Statistical Learning Theory and the Machine-Learning Workflow
+---
+
+Part V · Printed pages 165–173
+
+Estimate out-of-sample risk on a declared prediction target. Trace preprocessing, training and assessment using a common baseline.
+
+<div class="actions"><a href="../materials/chapters/17/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-17.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Formulate target, horizon, features and loss.
+- Implement a scikit-learn fit/predict/evaluate workflow.
+- Decompose squared prediction error under stated assumptions.
+- Evaluate fitting and validation curves.
+- Interpret uncertainty in a held-out comparison.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4 and 10–13. Regression, loss and sampling. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 17.1 · Compare the baseline and fitted predictions on identical records
+
+<a href="../materials/chapters/17/listings/listing_17_1.py" download>Download listing 17.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+1 89 21.91
+2 89 21.95
+3 88 20.9
+4 88 14.55
+5 88 22.33
+Pooled MAE [65.07 44.73]
+~~~
+
+## Apply the method
+
+Score a mean or median baseline and the learned model on the same held-out rows. Document the training information available to both. Show how allowing the validation sample to select a candidate alters the interpretation of its score.
+
+<ul class="resource-list"><li><a href="../materials/chapters/17/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/17/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch17/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch16.html">Previous · Forecasting</a><a href="../chapters/ch18.html">Next · Feature engineering</a></nav>

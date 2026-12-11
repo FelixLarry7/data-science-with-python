@@ -1,0 +1,4 @@
+outcome,baseline_eligible,baseline_comparison,endline_eligible,endline_comparison,adjusted_did,adjusted_se,model_n,baseline_eligible_n,baseline_comparison_n,endline_eligible_n,endline_comparison_n,table,printed_page
+total,113.160,120.581,82.295,81.194,8.466,2.90,4566,1157,1127,1166,1116,4.4.1,57
+food,83.925,89.780,61.158,60.307,6.645,2.34,4566,1157,1127,1166,1116,4.4.1,57
+nonfood,29.235,30.800,21.137,20.887,1.821,1.26,4566,1157,1127,1166,1116,4.4.1,57

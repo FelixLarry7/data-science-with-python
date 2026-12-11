@@ -1,0 +1,152 @@
+id,chapter,kind,path
+CH01-NOTEBOOK,1,notebook,chapters/01/lab.ipynb
+CH01-EXERCISES,1,exercises,chapters/01/exercises.md
+CH01-SELECTED-SOLUTION,1,selected_solution,chapters/01/worked-check.md
+L1.1,1,numbered listing,chapters/01/listings/listing_1_1.py
+CH02-NOTEBOOK,2,notebook,chapters/02/lab.ipynb
+CH02-EXERCISES,2,exercises,chapters/02/exercises.md
+CH02-SELECTED-SOLUTION,2,selected_solution,chapters/02/worked-check.md
+L2.1,2,numbered listing,chapters/02/listings/listing_2_1.py
+L2.2,2,numbered listing,chapters/02/listings/listing_2_2.py
+CH03-NOTEBOOK,3,notebook,chapters/03/lab.ipynb
+CH03-EXERCISES,3,exercises,chapters/03/exercises.md
+CH03-SELECTED-SOLUTION,3,selected_solution,chapters/03/worked-check.md
+L3.1,3,numbered listing,chapters/03/listings/listing_3_1.py
+L3.2,3,numbered listing,chapters/03/listings/listing_3_2.py
+CH04-NOTEBOOK,4,notebook,chapters/04/lab.ipynb
+CH04-EXERCISES,4,exercises,chapters/04/exercises.md
+CH04-SELECTED-SOLUTION,4,selected_solution,chapters/04/worked-check.md
+L4.1,4,numbered listing,chapters/04/listings/listing_4_1.py
+L4.2,4,numbered listing,chapters/04/listings/listing_4_2.py
+CH05-NOTEBOOK,5,notebook,chapters/05/lab.ipynb
+CH05-EXERCISES,5,exercises,chapters/05/exercises.md
+CH05-SELECTED-SOLUTION,5,selected_solution,chapters/05/worked-check.md
+L5.1,5,numbered listing,chapters/05/listings/listing_5_1.py
+CH06-NOTEBOOK,6,notebook,chapters/06/lab.ipynb
+CH06-EXERCISES,6,exercises,chapters/06/exercises.md
+CH06-SELECTED-SOLUTION,6,selected_solution,chapters/06/worked-check.md
+L6.1,6,numbered listing,chapters/06/listings/listing_6_1.py
+L6.2,6,numbered listing,chapters/06/listings/listing_6_2.py
+CH07-NOTEBOOK,7,notebook,chapters/07/lab.ipynb
+CH07-EXERCISES,7,exercises,chapters/07/exercises.md
+CH07-SELECTED-SOLUTION,7,selected_solution,chapters/07/worked-check.md
+L7.1,7,numbered listing,chapters/07/listings/listing_7_1.py
+CH08-NOTEBOOK,8,notebook,chapters/08/lab.ipynb
+CH08-EXERCISES,8,exercises,chapters/08/exercises.md
+CH08-SELECTED-SOLUTION,8,selected_solution,chapters/08/worked-check.md
+L8.1,8,numbered listing,chapters/08/listings/listing_8_1.py
+CH09-NOTEBOOK,9,notebook,chapters/09/lab.ipynb
+CH09-EXERCISES,9,exercises,chapters/09/exercises.md
+CH09-SELECTED-SOLUTION,9,selected_solution,chapters/09/worked-check.md
+L9.1,9,numbered listing,chapters/09/listings/listing_9_1.py
+CH10-NOTEBOOK,10,notebook,chapters/10/lab.ipynb
+CH10-EXERCISES,10,exercises,chapters/10/exercises.md
+CH10-SELECTED-SOLUTION,10,selected_solution,chapters/10/worked-check.md
+L10.1,10,numbered listing,chapters/10/listings/listing_10_1.py
+L10.2,10,numbered listing,chapters/10/listings/listing_10_2.py
+CH11-NOTEBOOK,11,notebook,chapters/11/lab.ipynb
+CH11-EXERCISES,11,exercises,chapters/11/exercises.md
+CH11-SELECTED-SOLUTION,11,selected_solution,chapters/11/worked-check.md
+L11.1,11,numbered listing,chapters/11/listings/listing_11_1.py
+CH12-NOTEBOOK,12,notebook,chapters/12/lab.ipynb
+CH12-EXERCISES,12,exercises,chapters/12/exercises.md
+CH12-SELECTED-SOLUTION,12,selected_solution,chapters/12/worked-check.md
+L12.1,12,numbered listing,chapters/12/listings/listing_12_1.py
+CH13-NOTEBOOK,13,notebook,chapters/13/lab.ipynb
+CH13-EXERCISES,13,exercises,chapters/13/exercises.md
+CH13-SELECTED-SOLUTION,13,selected_solution,chapters/13/worked-check.md
+L13.1,13,numbered listing,chapters/13/listings/listing_13_1.py
+L13.2,13,numbered listing,chapters/13/listings/listing_13_2.py
+L13.3,13,numbered listing,chapters/13/listings/listing_13_3.py
+CH14-NOTEBOOK,14,notebook,chapters/14/lab.ipynb
+CH14-EXERCISES,14,exercises,chapters/14/exercises.md
+CH14-SELECTED-SOLUTION,14,selected_solution,chapters/14/worked-check.md
+L14.1,14,numbered listing,chapters/14/listings/listing_14_1.py
+CH15-NOTEBOOK,15,notebook,chapters/15/lab.ipynb
+CH15-EXERCISES,15,exercises,chapters/15/exercises.md
+CH15-SELECTED-SOLUTION,15,selected_solution,chapters/15/worked-check.md
+L15.1,15,numbered listing,chapters/15/listings/listing_15_1.py
+L15.2,15,numbered listing,chapters/15/listings/listing_15_2.py
+CH16-NOTEBOOK,16,notebook,chapters/16/lab.ipynb
+CH16-EXERCISES,16,exercises,chapters/16/exercises.md
+CH16-SELECTED-SOLUTION,16,selected_solution,chapters/16/worked-check.md
+L16.1,16,numbered listing,chapters/16/listings/listing_16_1.py
+CH17-NOTEBOOK,17,notebook,chapters/17/lab.ipynb
+CH17-EXERCISES,17,exercises,chapters/17/exercises.md
+CH17-SELECTED-SOLUTION,17,selected_solution,chapters/17/worked-check.md
+L17.1,17,numbered listing,chapters/17/listings/listing_17_1.py
+CH18-NOTEBOOK,18,notebook,chapters/18/lab.ipynb
+CH18-EXERCISES,18,exercises,chapters/18/exercises.md
+CH18-SELECTED-SOLUTION,18,selected_solution,chapters/18/worked-check.md
+L18.1,18,numbered listing,chapters/18/listings/listing_18_1.py
+L18.2,18,numbered listing,chapters/18/listings/listing_18_2.py
+CH19-NOTEBOOK,19,notebook,chapters/19/lab.ipynb
+CH19-EXERCISES,19,exercises,chapters/19/exercises.md
+CH19-SELECTED-SOLUTION,19,selected_solution,chapters/19/worked-check.md
+L19.1,19,numbered listing,chapters/19/listings/listing_19_1.py
+CH20-NOTEBOOK,20,notebook,chapters/20/lab.ipynb
+CH20-EXERCISES,20,exercises,chapters/20/exercises.md
+CH20-SELECTED-SOLUTION,20,selected_solution,chapters/20/worked-check.md
+L20.1,20,numbered listing,chapters/20/listings/listing_20_1.py
+CH21-NOTEBOOK,21,notebook,chapters/21/lab.ipynb
+CH21-EXERCISES,21,exercises,chapters/21/exercises.md
+CH21-SELECTED-SOLUTION,21,selected_solution,chapters/21/worked-check.md
+L21.1,21,numbered listing,chapters/21/listings/listing_21_1.py
+CH22-NOTEBOOK,22,notebook,chapters/22/lab.ipynb
+CH22-EXERCISES,22,exercises,chapters/22/exercises.md
+CH22-SELECTED-SOLUTION,22,selected_solution,chapters/22/worked-check.md
+L22.1,22,numbered listing,chapters/22/listings/listing_22_1.py
+CH23-NOTEBOOK,23,notebook,chapters/23/lab.ipynb
+CH23-EXERCISES,23,exercises,chapters/23/exercises.md
+CH23-SELECTED-SOLUTION,23,selected_solution,chapters/23/worked-check.md
+L23.1,23,numbered listing,chapters/23/listings/listing_23_1.py
+L23.2,23,numbered listing,chapters/23/listings/listing_23_2.py
+L23.3,23,numbered listing,chapters/23/listings/listing_23_3.py
+CH24-NOTEBOOK,24,notebook,chapters/24/lab.ipynb
+CH24-EXERCISES,24,exercises,chapters/24/exercises.md
+CH24-SELECTED-SOLUTION,24,selected_solution,chapters/24/worked-check.md
+L24.1,24,numbered listing,chapters/24/listings/listing_24_1.py
+CH25-NOTEBOOK,25,notebook,chapters/25/lab.ipynb
+CH25-EXERCISES,25,exercises,chapters/25/exercises.md
+CH25-SELECTED-SOLUTION,25,selected_solution,chapters/25/worked-check.md
+L25.1,25,numbered listing,chapters/25/listings/listing_25_1.py
+L25.2,25,numbered listing,chapters/25/listings/listing_25_2.py
+CH26-NOTEBOOK,26,notebook,chapters/26/lab.ipynb
+CH26-EXERCISES,26,exercises,chapters/26/exercises.md
+CH26-SELECTED-SOLUTION,26,selected_solution,chapters/26/worked-check.md
+L26.1,26,numbered listing,chapters/26/listings/listing_26_1.py
+CH27-NOTEBOOK,27,notebook,chapters/27/lab.ipynb
+CH27-EXERCISES,27,exercises,chapters/27/exercises.md
+CH27-SELECTED-SOLUTION,27,selected_solution,chapters/27/worked-check.md
+L27.1,27,numbered listing,chapters/27/listings/listing_27_1.py
+CH28-NOTEBOOK,28,notebook,chapters/28/lab.ipynb
+CH28-EXERCISES,28,exercises,chapters/28/exercises.md
+CH28-SELECTED-SOLUTION,28,selected_solution,chapters/28/worked-check.md
+L28.1,28,numbered listing,chapters/28/listings/listing_28_1.py
+CH29-NOTEBOOK,29,notebook,chapters/29/lab.ipynb
+CH29-EXERCISES,29,exercises,chapters/29/exercises.md
+CH29-SELECTED-SOLUTION,29,selected_solution,chapters/29/worked-check.md
+L29.1,29,numbered listing,chapters/29/listings/listing_29_1.py
+L29.2,29,numbered listing,chapters/29/listings/listing_29_2.py
+CH30-NOTEBOOK,30,notebook,chapters/30/lab.ipynb
+CH30-EXERCISES,30,exercises,chapters/30/exercises.md
+CH30-SELECTED-SOLUTION,30,selected_solution,chapters/30/worked-check.md
+L30.1,30,numbered listing,chapters/30/listings/listing_30_1.py
+L30.2,30,numbered listing,chapters/30/listings/listing_30_2.py
+CH31-NOTEBOOK,31,notebook,chapters/31/lab.ipynb
+CH31-EXERCISES,31,exercises,chapters/31/exercises.md
+CH31-SELECTED-SOLUTION,31,selected_solution,chapters/31/worked-check.md
+L31.1,31,numbered listing,chapters/31/listings/listing_31_1.py
+CH32-NOTEBOOK,32,notebook,chapters/32/lab.ipynb
+CH32-EXERCISES,32,exercises,chapters/32/exercises.md
+CH32-SELECTED-SOLUTION,32,selected_solution,chapters/32/worked-check.md
+L32.1,32,numbered listing,chapters/32/listings/listing_32_1.py
+CH33-NOTEBOOK,33,notebook,chapters/33/lab.ipynb
+CH33-EXERCISES,33,exercises,chapters/33/exercises.md
+CH33-SELECTED-SOLUTION,33,selected_solution,chapters/33/worked-check.md
+L33.1,33,numbered listing,chapters/33/listings/listing_33_1.py
+L33.2,33,numbered listing,chapters/33/listings/listing_33_2.py
+CH34-NOTEBOOK,34,notebook,chapters/34/lab.ipynb
+CH34-EXERCISES,34,exercises,chapters/34/exercises.md
+CH34-SELECTED-SOLUTION,34,selected_solution,chapters/34/worked-check.md
+L34.1,34,numbered listing,chapters/34/listings/listing_34_1.py

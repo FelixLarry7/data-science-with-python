@@ -1,0 +1,5 @@
+Plausible fault,Strong check,A weaker check that can pass
+Duplicate address expands household A,One output per eligible household ID,Every output row has a valid ID
+Percent reported as a proportion,Known four-row answer equals 0.5,Output is positive
+Treatment shuffled within villages,Every village retains one assignment,Treated and control counts sum to N
+Tiny estimate rounded to zero,Compare unrounded statistic at a scientific tolerance,Compare printed values at one decimal

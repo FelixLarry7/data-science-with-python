@@ -1,0 +1,71 @@
+{
+  "id": "P07",
+  "title": "Crop productivity and adoption",
+  "question": "How does reported yield differ by a documented input-adoption measure in Nigeria’s GHS Panel Wave 4? Match planting and harvest modules at the plot–crop level.",
+  "description": "Use 1,946 kg/ha as the published 2018/19 Nigerian maize-yield benchmark. The survey report separately identifies improved seed on 3.3% of maize plots. A procurement recommendation based on a yield premium requires a matched contrast that those separate figures do not identify.",
+  "decision": "Use 1,946 kg/ha as the published 2018/19 Nigerian maize-yield benchmark. The survey report separately identifies improved seed on 3.3% of maize plots. A procurement recommendation based on a yield premium requires a matched contrast that those separate figures do not identify.",
+  "objectives": [
+    "Follow the plot–crop unit across planting, harvest and measurement decisions.",
+    "Evaluate how the denominator and adoption definition change a yield comparison."
+  ],
+  "chapters": [
+    28,
+    13
+  ],
+  "status": "Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available",
+  "limit": "Published planting and harvest margins do not determine the matched plot sample. The two area measurements in this comparison come from four constructed communities. Estimating the Nigerian seed-adoption contrast requires authorised linked plot records.",
+  "chart": {
+    "file": "constructed_area_sensitivity.csv",
+    "label": "area",
+    "value": "difference_kg_ha",
+    "title": "Yield contrast under two constructed area measurements",
+    "unit": "paired difference, kg/ha",
+    "where": {},
+    "multiplier": 1,
+    "places": 2,
+    "low": "t3_lower",
+    "high": "t3_upper",
+    "labels": {
+      "gps": "GPS area",
+      "reported": "Reported area"
+    }
+  },
+  "sources": [
+    {
+      "title": "General Household Survey, Panel 2018–2019, Wave 4; release 04",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/3557",
+      "conditions": "Publicly accessible documentation. Only original calculations and short attributed numeric facts are redistributed. The unit records require login and formal agreement to the study conditions, including limits on copying; they are excluded."
+    },
+    {
+      "title": "Wave 4 public variable metadata and frequency dictionaries",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/index.php/metadata/export/3557/json",
+      "conditions": "Publicly accessible documentation. Only original calculations and short attributed numeric facts are redistributed. The unit records require login and formal agreement to the study conditions, including limits on copying; they are excluded."
+    },
+    {
+      "title": "Post-planting agriculture questionnaire, Section 11F",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/3557/download/47669",
+      "conditions": "Publicly accessible documentation. Only original calculations and short attributed numeric facts are redistributed. The unit records require login and formal agreement to the study conditions, including limits on copying; they are excluded."
+    },
+    {
+      "title": "Field crop harvest, Section A3i; conversion and status fields",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/3557/data-dictionary/F70",
+      "conditions": "Publicly accessible documentation. Only original calculations and short attributed numeric facts are redistributed. The unit records require login and formal agreement to the study conditions, including limits on copying; they are excluded."
+    },
+    {
+      "title": "General Household Survey–Panel, Wave 4 survey report",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://nigerianstat.gov.ng/download/1030",
+      "conditions": "Public NBS survey report. Selected attributed statistics are transcribed, without redistribution of the report or its graphics."
+    },
+    {
+      "title": "Prior Wave 4 release, national catalogue access page",
+      "provider": "Nigeria National Bureau of Statistics",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/81",
+      "conditions": "The NBS alternative archive displays v03 and requires login for microdata. The public analysis uses the official report and v04 dictionary facts only."
+    }
+  ]
+}

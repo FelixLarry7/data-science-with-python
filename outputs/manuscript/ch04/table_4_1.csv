@@ -1,0 +1,4 @@
+Separation,Condition number,First coefficient,Second coefficient
+0.1,20.05,0.99999,1.00001
+0.001,2000.00,0.99900,1.00100
+0.00001,200000.00,0.90000,1.10000

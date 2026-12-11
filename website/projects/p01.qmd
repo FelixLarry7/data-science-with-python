@@ -1,0 +1,36 @@
+---
+title: P01 · Ghana macroeconomic forecast
+---
+
+Can an autoregression improve one-year-ahead GDP-growth forecasts over a last-value or historical-mean baseline? Use Ghana’s annual WDI growth series, indicator NY.GDP.MKTP.KD.ZG.
+
+<div class="actions"><a href="../materials/projects/P01/report/index.html">Read the generated report</a><a href="../downloads/project-p01.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Retain the historical mean alongside an autoregression when setting a one-year growth assumption for Ghana. Over 2015–2024, AR(1) reduced mean absolute error by 0.03 percentage points relative to the mean and by 0.44 relative to repeating last year’s rate. The mean performed better over the final five targets.
+
+Thirty consecutive annual Ghana observations from 1995 to 2024, country GHA, WDI indicator NY.GDP.MKTP.KD.ZG. Each record is a percentage change in real GDP relative to the preceding calendar year. The source archive is dated 11 November 2026. All 30 years have finite observations. Twelve early forecast errors calibrate the first scored interval. Ten later calendar years supply the evaluation outcomes.
+
+## Evidence and limits
+
+**What is available.** Empirical analysis of a licensed frozen series.
+
+The blueprint’s revised-data forecasting question is met. Historical first-release GDP vintages were unavailable for this exercise, so actual real-time decision performance remains unknown. The broader assignment retains independent computational verification for Stage 5.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P01
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P01/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P01/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P01/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P01/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P01/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P01/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P01/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P01/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P01/outputs/origins.csv" download>origins.csv</a></li><li><a href="../materials/projects/P01/outputs/scores.csv" download>scores.csv</a></li><li><a href="../materials/projects/P01/outputs/summary.json" download>summary.json</a></li><li><a href="../materials/projects/P01/figures/casebook.svg" download>Original casebook figure</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 25 · Development economics](../chapters/ch25.qmd)
+- [Chapter 16 · Forecasting](../chapters/ch16.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

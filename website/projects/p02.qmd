@@ -1,0 +1,36 @@
+---
+title: P02 · Household poverty and welfare
+---
+
+What are the headcount, depth and severity of poverty in Ghanaian households and persons? Use GLSS7 welfare aggregates, household weights, size, poverty lines and geographic price conventions.
+
+<div class="actions"><a href="../materials/projects/P02/report/index.html">Read the generated report</a><a href="../downloads/project-p02.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Ghana Statistical Service reported that 23.4% of people lived below its upper consumption-poverty line in 2016/17. Its separately published direct-survey 95% confidence interval is 21.7% to 25.2%. The national poverty gap was 8.4% of the line and the squared-gap index was 4.3 on a 0–100 scale. The rural headcount of 39.5%, compared with 7.8% in urban areas, supports examining historical rural service reach alongside the depth of deprivation.
+
+The target is Ghana’s household population in the 2016/17 GLSS7 coverage period. Ghana Statistical Service selected 1,000 enumeration areas and allocated 15,000 households at the second stage. It interviewed 14,009 households over 12 months beginning in October 2016. These are fieldwork totals. The persons represented by survey-weighted household members provide the denominator of the national percentages. The cited tables do not give the exact number of welfare-complete household records behind each cell. The local four-record teaching file represents eight household-weight units or eighteen person-weight units and contains no surveyed person.
+
+## Evidence and limits
+
+**What is available.** Published Ghana survey aggregates and direct headcount interval; constructed threshold experiment and optional household-file estimator.
+
+The Ghana person-level benchmark and its published headcount uncertainty are documented. An independent GLSS7 unit-record reconstruction, a Ghana household-weighted FGT table, and new Ghana threshold sensitivities remain pending. GSS requires authenticated microdata access. Ghana’s poverty-profile tables cited here do not provide gap or severity intervals. Nigeria’s GHS Wave 4 consumption dictionary is public, but both provider download routes require login and release terms. Nigeria’s official ₦137,430 per person per year is a 2018/19 NLSS line. No documented welfare-price bridge for this GHS extract or authorised file was established; no panel-based Nigerian poverty estimate is asserted.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P02
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P02/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P02/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P02/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P02/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P02/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P02/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P02/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P02/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P02/outputs/constructed_threshold_sensitivity.csv" download>constructed_threshold_sensitivity.csv</a></li><li><a href="../materials/projects/P02/outputs/published_comparisons.csv" download>published_comparisons.csv</a></li><li><a href="../materials/projects/P02/outputs/reported_uncertainty.csv" download>reported_uncertainty.csv</a></li><li><a href="../materials/projects/P02/outputs/sample_flow.json" download>sample_flow.json</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 25 · Development economics](../chapters/ch25.qmd)
+- [Chapter 10 · Survey sampling](../chapters/ch10.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

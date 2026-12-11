@@ -1,0 +1,4 @@
+Rule,Mean absolute error (pp),Root mean squared error (pp),Band coverage (of 10)
+Last growth rate,2.42,3.08,8
+Expanding mean,2.01,2.50,8
+Intercept plus one lag,1.98,2.50,9

@@ -1,0 +1,8 @@
+Project,Field,Meaning or units,Construction and missingness
+P03,laufkont,"Checking-account status, original categorical codes 1–4","One-hot encoding fitted on training rows. Codes denote no account, negative balance, 0 to below 200 DM, and at least 200 DM or qualifying salary history."
+P03,moral,"Recorded history of performance on other credit contracts, categorical codes 0–4",One-hot encoding preserves the corrected German codebook. All five levels occur. Numeric ordering is not imposed.
+P03,laufzeit,Contract duration in months,Observed range 4–72 months. Standardisation uses only the 600 fitting loans.
+P03,kredit and analytical event,Original 0 means noncompliant and 1 compliant,"Recode to event indicator one for kredit=0. No missing labels among 1,000 loans."
+P03,target_prior and target_mass,Stipulated noncompliance probability and implied share of a score band,"Class-conditional weights project the holdout to 5%, 10% or 30% noncompliance."
+P03,scenario_cost,Expected classification cost per hypothetical target loan,C_FN × π × false-negative rate + C_FP × (1−π) × false-positive rate. Lower is better.
+P03,holdout_flagged and target_flag_share,Count among 200 test loans and weighted target referral proportion,Distinguish the observed sample count from the rate implied by the target-prior scenario.

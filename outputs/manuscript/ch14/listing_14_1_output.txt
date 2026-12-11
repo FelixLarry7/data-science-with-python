@@ -1,0 +1,4 @@
+Logit True -0.3671
+Probit True -0.2241
+Log True -0.1919
+Log True -0.1919

@@ -1,0 +1,18 @@
+{
+  "doi": "https://doi.org/10.24432/C5CG6D",
+  "licence": "CC BY 4.0",
+  "sample_flow": {
+    "credit_rows": 15012,
+    "excluded_code_pattern": 3623,
+    "excluded_country": 83093,
+    "excluded_edge_weeks": 32112,
+    "excluded_price_or_quantity": 5846,
+    "excluded_sheet_overlap": 22523,
+    "gross_rows": 905162,
+    "positive_rows_no_customer_id": 214722,
+    "source_rows": 1067371
+  },
+  "source": "Chen, D. (2012). Online Retail II. UCI Machine Learning Repository.",
+  "source_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "workbook_member": "online_retail_II.xlsx"
+}

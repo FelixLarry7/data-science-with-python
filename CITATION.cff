@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the companion version you used and the source datasets specified in the project records."
+type: software
+title: "Data Science with Python: Statistical Foundations, Machine Learning, and Real-World Applications — First-edition companion"
+version: "1.0.0"
+authors:
+  - family-names: "Essilfie"
+    given-names: "Felix Larry"
+abstract: "Executable Python listings, Jupyter exercises, project reports and an edition-matched catalogue of statistical evidence for the 34-chapter textbook."
+keywords:
+  - reproducibility
+  - statistical inference
+  - machine learning
+  - development economics
+  - Python

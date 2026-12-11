@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 212" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Published poverty headcounts in 2016/17</title>
+<desc id="chart-desc">percent of people. Ghana 23.4; Greater Accra 2.5; Northern 61.1; Upper West 70.9. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="212" fill="white"/>
+<path d="M 220.000 8 V 151" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">Ghana</text>
+<path d="M 352.945 24 H 374.387 M 352.945 19 v 10 M 374.387 19 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="363.360" cy="24" r="5" fill="#143a42"/>
+<text class="val" x="699" y="29">23.4</text>
+<text text-anchor="end" x="208" y="67">Greater Accra</text>
+<path d="M 224.901 62 H 245.731 M 224.901 57 v 10 M 245.731 57 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="235.316" cy="62" r="5" fill="#143a42"/>
+<text class="val" x="699" y="67">2.5</text>
+<text text-anchor="end" x="208" y="105">Northern</text>
+<path d="M 556.344 100 H 632.312 M 556.344 95 v 10 M 632.312 95 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="594.328" cy="100" r="5" fill="#143a42"/>
+<text class="val" x="699" y="105">61.1</text>
+<text text-anchor="end" x="208" y="143">Upper West</text>
+<path d="M 623.735 138 H 685.000 M 623.735 133 v 10 M 685.000 133 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="654.368" cy="138" r="5" fill="#143a42"/>
+<text class="val" x="699" y="143">70.9</text>
+<path d="M 220 157 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="177">0.0</text>
+<text class="small" x="685" y="177" text-anchor="end">75.9</text>
+</svg>

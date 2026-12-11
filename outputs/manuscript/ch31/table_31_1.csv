@@ -1,0 +1,5 @@
+Object,Contents,Reconstruction question
+Source snapshot,Two rows with keys A and B,Which observations were delivered?
+Transform,Arithmetic mean of validated values,What operations defined the statistic?
+Edition table,Mean 5.0 and two accepted rows,What result did the editor use?
+Run log,"Input digest, command, runtime and exit",Which attempt produced this evidence?

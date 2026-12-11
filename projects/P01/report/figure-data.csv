@@ -1,0 +1,4 @@
+group,estimate,lower_95,upper_95,unit
+Last observation,2.4180241545,,,"mean absolute error, percentage points"
+Expanding mean,2.0095168633,,,"mean absolute error, percentage points"
+AR(1),1.980465596,,,"mean absolute error, percentage points"

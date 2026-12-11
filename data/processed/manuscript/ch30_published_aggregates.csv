@@ -1,0 +1,4 @@
+indicator,units,baseline_treatment,baseline_comparison,endline_treatment,endline_comparison,adjusted_did,reported_se,source
+Total consumption,real GHS per adult equivalent per month,113.160,120.581,82.295,81.194,8.466,2.90,Ghana LEAP 1000 endline report Table 4.4.1 p. 57
+Food consumption,real GHS per adult equivalent per month,83.925,89.780,61.158,60.307,6.645,2.34,Ghana LEAP 1000 endline report Table 4.4.1 p. 57
+Household panel,households,1262,1235,1185,1146,,,Ghana LEAP 1000 endline report Table 4.1.1 p. 33

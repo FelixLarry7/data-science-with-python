@@ -1,0 +1,29 @@
+---
+title: Help and frequently asked questions
+---
+
+## Which example should I try first?
+
+For a short, fully enumerated calculation, run [Listing 10.2](chapters/ch10.qmd). For a case based on an observed series, try [Ghana’s macroeconomic forecasting project](projects/p01.qmd).
+
+## Why does a notebook report a missing file?
+
+Open the extracted package, not the notebook within a ZIP preview. Keep its chapter directory in the original structure, select the locked environment, and run from the top. The [setup page](start.qmd) includes a command-line comparison you can use to diagnose a notebook working-directory problem.
+
+## Why does my model’s final decimal differ?
+
+Check the interpreter, package lock, random seed, numerical solver and source vintage. The chapter runner checks listing source identity and printed output. If a difference persists, retain the full command, observed output and reference value when [reporting an issue](errata.qmd).
+
+## Can I reproduce Ghana or Nigeria household estimates from the public files?
+
+Check the [project evidence and source notes](resources.qmd). Some exercises deliberately use published aggregate quantities and constructed examples. The relevant project records identify the custodian-managed files needed for household-level analysis.
+
+## Can I work offline?
+
+Download the complete companion and install the locked dependencies before disconnecting. To browse an extracted website on your own computer, serve the directory that contains its index.html locally:
+
+~~~sh
+python -m http.server --bind 127.0.0.1 8000
+~~~
+
+Open localhost on port 8000 in your browser. Local HTTP enables browser search and resource loading for an extracted website. External provider and documentation pages require an internet connection.

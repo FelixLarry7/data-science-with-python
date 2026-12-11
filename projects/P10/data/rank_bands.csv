@@ -1,0 +1,8 @@
+upper_k,group,n,yes
+102,success,102,79
+205,success,103,78
+411,success,206,153
+823,failure,175,65
+823,success,237,189
+2058,failure,392,131
+2058,nonexistent,843,378

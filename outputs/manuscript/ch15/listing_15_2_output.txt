@@ -1,0 +1,3 @@
+Defier share 0.00: complier effect [0.200, 0.200]
+Defier share 0.05: complier effect [0.029, 0.314]
+Defier share 0.10: complier effect [-0.100, 0.400]

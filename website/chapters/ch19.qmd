@@ -1,0 +1,48 @@
+---
+title: Chapter 19. Regularized Regression, Model Selection, and Hyperparameter Optimization
+---
+
+Part V · Printed pages 184–193
+
+Compare sparse and dense linear predictors on common outer folds. Preserve the tuning decisions for a model-selection audit.
+
+<div class="actions"><a href="../materials/chapters/19/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-19.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish ridge, LASSO and elastic-net objectives.
+- Implement inner-loop tuning within an outer assessment.
+- Derive the ridge solution under full-rank regularization.
+- Evaluate coefficient paths and fold-to-fold variability.
+- Justify refitting after model selection.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 13 and 17–18. Linear models, optimization and resampling. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 19.1 · Tune both penalty families inside common outer folds
+
+<a href="../materials/chapters/19/listings/listing_19_1.py" download>Download listing 19.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+1 ridge 30 45.78 43.27
+1 lasso 0.5 45.84 43.07
+2 ridge 1 43.57 48.22
+2 lasso 0.5 43.59 48.53
+3 ridge 1 45.83 43.3
+3 lasso 2 45.87 43.13
+4 ridge 1 44.96 41.84
+4 lasso 0.5 44.72 41.98
+~~~
+
+## Apply the method
+
+Select regularisation inside the training folds. Record the winning hyperparameter for each outer fold and its paired held-out loss against a declared baseline. State what a single best full-data penalty cannot say about instability.
+
+<ul class="resource-list"><li><a href="../materials/chapters/19/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/19/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch19/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch18.html">Previous · Feature engineering</a><a href="../chapters/ch20.html">Next · Tree ensembles</a></nav>

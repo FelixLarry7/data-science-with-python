@@ -1,0 +1,6 @@
+Predictor,MAE,MAE minus ridge,Paired SE
+Ridge,45.36,0.00,—
+"Tree, depth 3",49.75,4.39,2.49
+Bagged trees,45.80,0.44,1.45
+Random forest,45.62,0.26,1.38
+Gradient boosting,46.82,1.46,1.65

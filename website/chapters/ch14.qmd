@@ -1,0 +1,49 @@
+---
+title: Chapter 14. Generalized Linear Models, Classification Inference, and Count
+  Data
+---
+
+Part IV · Printed pages 131–140
+
+Model the probability of service use and the number of visits. Make the link, exposure denominator and scale of each reported effect explicit.
+
+<div class="actions"><a href="../materials/chapters/14/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-14.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Select a GLM family and link for a stated outcome.
+- Fit logit, probit, Poisson and negative-binomial models.
+- Derive a probability contrast or rate ratio.
+- Assess separation, dispersion and predictive calibration.
+- Distinguish conditional effects from predicted risk.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 9–13. Likelihood, linear predictors and regression. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 14.1 · Fit four response specifications to identical historical records
+
+<a href="../materials/chapters/14/listings/listing_14_1.py" download>Download listing 14.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Logit True -0.3671
+Probit True -0.2241
+Log True -0.1919
+Log True -0.1919
+~~~
+
+## Apply the method
+
+For a fitted count outcome, contrast predictions at two specified exposure times. Give the units and show how treating log exposure as an estimated predictor would change the substantive question.
+
+<ul class="resource-list"><li><a href="../materials/chapters/14/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/14/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch14/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P06 · Healthcare utilization and coverage](../projects/p06.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch13.html">Previous · Linear regression</a><a href="../chapters/ch15.html">Next · Causal inference</a></nav>

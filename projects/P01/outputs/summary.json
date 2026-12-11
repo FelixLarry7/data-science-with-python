@@ -1,0 +1,42 @@
+{
+  "first_target": 2015,
+  "last_target": 2024,
+  "total_years": 30,
+  "vintage_updated": "2026-11-11",
+  "scored_origins": 10,
+  "full_sample": [
+    {
+      "period": "2015\u20132024",
+      "model": "Last observation",
+      "n": 10,
+      "mae": 2.4180241544880583,
+      "rmse": 3.0768620210804976,
+      "bias": 0.29912283794949895,
+      "covered": 8,
+      "coverage": 0.8,
+      "mean_width": 9.509544313889439
+    },
+    {
+      "period": "2015\u20132024",
+      "model": "Expanding mean",
+      "n": 10,
+      "mae": 2.0095168633075495,
+      "rmse": 2.5037475926069486,
+      "bias": -1.1392594407396723,
+      "covered": 8,
+      "coverage": 0.8,
+      "mean_width": 7.320065715837257
+    },
+    {
+      "period": "2015\u20132024",
+      "model": "AR(1)",
+      "n": 10,
+      "mae": 1.980465595995193,
+      "rmse": 2.4958290045925984,
+      "bias": -0.5523144041352709,
+      "covered": 9,
+      "coverage": 0.9,
+      "mean_width": 7.680238815279066
+    }
+  ]
+}

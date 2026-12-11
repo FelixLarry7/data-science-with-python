@@ -1,0 +1,2 @@
+rows after failure: 0
+[(2019, 65), (2020, 5)]

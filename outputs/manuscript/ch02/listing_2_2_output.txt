@@ -1,0 +1,2 @@
+['A', 'B', 'E'] [('C', 'missing amount'), ('D', 'invalid size')]
+20001 7

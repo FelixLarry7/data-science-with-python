@@ -1,0 +1,4 @@
+group,estimate,lower_95,upper_95,unit
+Any private,6.037955086,5.731398441,6.344511732,annual visits per working-age adult
+Public only,6.186235388,5.487493736,6.884977041,annual visits per working-age adult
+Uninsured all year,1.53237119,1.162962364,1.901780017,annual visits per working-age adult

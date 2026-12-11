@@ -1,0 +1,15 @@
+measure,level,count,source
+planting_crop_records,all,15363,F28
+planting_field_crop_records,all,14275,F28
+planting_crop_records,maize,2712,F28
+harvest_field_crop_records,all,14197,F70
+harvest_crop_records,maize,2695,F70
+field_seed_type,improved,1051,F28
+field_seed_type,traditional,13224,F28
+certification,yes,721,F28
+certification,no,110,F28
+certification,unknown,220,F28
+certification,system_missing,14312,F28
+gps_area_status,yes,6872,F92
+gps_area_status,no,1488,F92
+gps_area_status,system_missing,2716,F92

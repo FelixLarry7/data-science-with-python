@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 136" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Monthly losses beyond the risk threshold</title>
+<desc id="chart-desc">breaches in 300 forecasts. historical 25; gaussian 27. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="136" fill="white"/>
+<path d="M 220.000 8 V 75" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">historical</text>
+<rect x="220.000" y="16" width="430.556" height="16" fill="#22586a"/>
+<text class="val" x="699" y="29">25</text>
+<text text-anchor="end" x="208" y="67">gaussian</text>
+<rect x="220.000" y="54" width="465.000" height="16" fill="#22586a"/>
+<text class="val" x="699" y="67">27</text>
+<path d="M 220 81 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="101">0</text>
+<text class="small" x="685" y="101" text-anchor="end">27</text>
+</svg>

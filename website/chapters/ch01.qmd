@@ -1,0 +1,44 @@
+---
+title: Chapter 1. Introduction to Data Science, Statistical Reasoning, and the Python
+  Research Ecosystem
+---
+
+Part I · Printed pages 2–10
+
+Frame a Ghana growth-data inquiry and distinguish the decision, population, comparison and information available at the decision date.
+
+<div class="actions"><a href="../materials/chapters/01/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-01.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Classify descriptive, explanatory, predictive and causal questions.
+- Specify population, unit, horizon and estimand.
+- Quantify the effect of one bad observation on a mean.
+- Rebuild a small table from a script and raw data.
+- Evaluate what a descriptive comparison can establish.
+
+## Work through the laboratory
+
+**Preparation.** No programming assumed. Algebra, percentages and spreadsheet familiarity. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 1.1 · Rebuild and challenge the Ghana growth summary
+
+<a href="../materials/chapters/01/listings/listing_1_1.py" download>Download listing 1.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Mean: 3.975 percent
+Equivalent: 3.951 percent
+Shift: 1.125 points
+~~~
+
+## Apply the method
+
+Rebuild the growth table under both ways of averaging the annual observations. Deliver one sentence for a reader who asks about a typical year and another for a reader who asks about the change over the full period. Name the release date attached to each input.
+
+<ul class="resource-list"><li><a href="../materials/chapters/01/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/01/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch01/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters.html">All chapters</a><a href="../chapters/ch02.html">Next · Python fundamentals</a></nav>

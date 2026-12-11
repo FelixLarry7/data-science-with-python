@@ -1,0 +1,8 @@
+Project,Field,Meaning or units,Construction and missingness
+P08,hhid,Anonymous household key,One observation per round in household-level files. Panel membership needs two verified keys.
+P08,s8q6,Any household food runout in the previous 30 days owing to insufficient money or other resources,"Yes=1, no=2; keep missing separate. The Round 13 frequency follow-up s8q6a measures a different outcome."
+P08,select_s8,Round 13 module selection,"1 yes, 2 no, missing otherwise. The realised file marginals require reconciliation with the item and interview status."
+P08,s12q5,Outcome of interview attempt,1 complete; 2 partially complete. Partial or unselected item respondents are not silently treated as completed/eligible.
+P08,wt_p2round6 / wt_p2round13,Round-specific household cross-sectional survey weights,Verify positive for included records and whether item-specific assignment probabilities are incorporated.
+P08,"strata, cluster, sector",Survey design and residence,"Original stratum and primary sampling unit; sector 1 urban, 2 rural."
+P08,"W_Y, W_N, W_M","Total eligible weight for yes, no and missing","Bounds require a valid base weight for all eligible units, including nonrespondents."

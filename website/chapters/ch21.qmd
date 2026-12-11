@@ -1,0 +1,48 @@
+---
+title: Chapter 21. Classification, Imbalanced Data, Probability Calibration, and Decision
+  Thresholds
+---
+
+Part VI · Printed pages 205–214
+
+Make the cost of a missed event and an unnecessary intervention explicit. Calibrate probabilities and choose thresholds inside development data.
+
+<div class="actions"><a href="../materials/chapters/21/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-21.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Select metrics for rare-event decisions.
+- Implement out-of-fold probability calibration.
+- Derive a cost-based threshold for calibrated risks.
+- Compare ROC and precision–recall behavior by prevalence.
+- Evaluate threshold stability across populations.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 14 and 17–20. Binary outcomes and validation. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 21.1 · Fit a sigmoid using out-of-fold development scores
+
+<a href="../materials/chapters/21/listings/listing_21_1.py" download>Download listing 21.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+0.0503 0.2092
+0.0505 0.2226
+~~~
+
+## Apply the method
+
+Start from a capacity or loss assumption and write down a threshold before evaluating the test records. Show the policy's confusion counts and expected cost under two plausible deployment prevalences.
+
+<ul class="resource-list"><li><a href="../materials/chapters/21/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/21/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch21/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P03 · Borrower risk and calibration](../projects/p03.qmd)
+- [P10 · Marketing response and contact costs](../projects/p10.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch20.html">Previous · Tree ensembles</a><a href="../chapters/ch22.html">Next · Unsupervised learning</a></nav>

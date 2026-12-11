@@ -1,0 +1,36 @@
+---
+title: P09 · Customer segmentation and demand
+---
+
+Can stable customer segments inform aggregate weekly demand forecasts? Use UCI Online Retail II transaction dates, product, customer, quantities, returns and values.
+
+<div class="actions"><a href="../materials/projects/P09/report/index.html">Read the generated report</a><a href="../downloads/project-p09.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Use last year's corresponding week as the merchant’s starting forecast for gross units. Across 52 one-week origins its mean absolute error was 16,966 units, compared with 20,975 from the frozen customer groups. At four weeks the respective errors were 17,272 and 21,797 units. Use the profiles to explain the order book and test operational alerts before committing overtime.
+
+UCI Online Retail II contains 1,067,371 transaction lines for a UK non-store gift retailer, including wholesale customers, from 1 December 2009 to 9 December 2011. The analysis covers 104 complete Monday–Sunday weeks, 7 December 2009 through 4 December 2011. To avoid counting the workbook overlap twice, use the first sheet before 1 December 2010 and the second sheet thereafter. Sequential exclusions remove 22,523 overlapping-sheet rows, 32,112 partial-edge-week rows, 83,093 non-UK rows, 3,623 non-merchandise code patterns and 5,846 non-positive-price or zero-quantity rows. Of the remaining 920,174 rows, 905,162 positive sales and 15,012 cancellation credits are accounted for separately. This is one merchant’s recorded volume.
+
+## Evidence and limits
+
+**What is available.** Original transaction workbook analysed; anonymous fixed-roster aggregates and offline reproduction supplied.
+
+The historical file-based forecasting and stability target is met. Customer thresholds apply to this merchant’s recorded purchases. Lost orders, true stockouts, holiday operating status, cash margin and staff capacity are unavailable. Actual capacity savings and transfer to another merchant remain unmeasured.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P09
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P09/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P09/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P09/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P09/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P09/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P09/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P09/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P09/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P09/outputs/capacity_alerts.csv" download>capacity_alerts.csv</a></li><li><a href="../materials/projects/P09/outputs/horizon_scores.csv" download>horizon_scores.csv</a></li><li><a href="../materials/projects/P09/outputs/origin_predictions.csv" download>origin_predictions.csv</a></li><li><a href="../materials/projects/P09/outputs/paired_loss_bootstrap.csv" download>paired_loss_bootstrap.csv</a></li><li><a href="../materials/projects/P09/outputs/segment_profiles.csv" download>segment_profiles.csv</a></li><li><a href="../materials/projects/P09/outputs/stability.csv" download>stability.csv</a></li><li><a href="../materials/projects/P09/outputs/summary.json" download>summary.json</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 29 · Business analytics](../chapters/ch29.qmd)
+- [Chapter 22 · Unsupervised learning](../chapters/ch22.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

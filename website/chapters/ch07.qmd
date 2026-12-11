@@ -1,0 +1,45 @@
+---
+title: Chapter 7. Data Cleaning, Missingness, Measurement Error, and Quality Assurance
+---
+
+Part II · Printed pages 57–66
+
+Study missing expenditure and mismeasured plot area. Run rival cleaning rules on the same starting sample and inspect which households are lost.
+
+<div class="actions"><a href="../materials/chapters/07/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-07.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish MCAR, MAR and MNAR assumptions.
+- Implement duplicate, range and consistency checks.
+- Quantify how a departure from MAR shifts an estimate.
+- Compare complete-case and imputed estimates.
+- Reproduce every change to the analytical sample.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 5–6. Tabular transformation and sampling concepts. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 7.1 · Recover the target mean under an explicit departure
+
+<a href="../materials/chapters/07/listings/listing_7_1.py" download>Download listing 7.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+67.5 60.0
+~~~
+
+## Apply the method
+
+Identify which source fields distinguish an inapplicable question from nonresponse. Put the complete-case result beside an analysis under one explicit missingness departure. Specify the follow-up observation that would narrow the difference.
+
+<ul class="resource-list"><li><a href="../materials/chapters/07/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/07/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch07/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P08 · Food hardship and vulnerability](../projects/p08.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch06.html">Previous · SQL and pipelines</a><a href="../chapters/ch08.html">Next · Exploratory analysis</a></nav>

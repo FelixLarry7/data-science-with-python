@@ -1,0 +1,17 @@
+{
+  "assigned_per_arm_with_10pct_loss": 840,
+  "assignment": "1:1 blocked by weekly intake and prior outcome, fixed before contact",
+  "assumed_contact_probability": 0.4,
+  "assumed_control_probability": 0.3,
+  "cost_eur": 2,
+  "evaluable_per_arm": 756,
+  "nonzero_margin": 0.04,
+  "one_sided_alpha": 0.05,
+  "outcome": "term deposit within 30 days recorded in identical administrative systems for both arms",
+  "proposed_assigned_per_arm": 900,
+  "target_power": 0.8,
+  "unit": "eligible unique consenting prospect",
+  "value_eur": 50,
+  "weekly_calls": 150,
+  "weeks": 6
+}

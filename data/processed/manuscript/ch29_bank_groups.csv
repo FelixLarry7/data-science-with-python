@@ -1,0 +1,4 @@
+prior_outcome,train,train_yes,score,test,test_yes,top,top_yes
+failure,2107,125,0.05974395,2145,480,0,0
+nonexistent,30675,1912,0.06235942,4888,1229,0,0
+success,168,63,0.37647059,1205,831,823,580

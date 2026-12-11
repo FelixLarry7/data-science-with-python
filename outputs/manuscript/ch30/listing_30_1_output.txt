@@ -1,0 +1,2 @@
+Incumbent coverage 50% inclusion 16.7%, exclusion 50%
+Fitted coverage 60% inclusion 0.0%, exclusion 40%

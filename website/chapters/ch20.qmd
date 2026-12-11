@@ -1,0 +1,46 @@
+---
+title: Chapter 20. Decision Trees, Random Forests, Gradient Boosting, and Ensemble
+  Learning
+---
+
+Part V · Printed pages 194–203
+
+Compare trees, bagging, random forests and gradient boosting with a regularized baseline. Report model improvement and its computational cost.
+
+<div class="actions"><a href="../materials/chapters/20/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-20.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Explain impurity reduction and terminal predictions.
+- Fit bagged, random-forest and boosted predictors.
+- Derive one squared-loss boosting update.
+- Compare out-of-sample risk and resource use.
+- Diagnose unstable importance under correlated features.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 17–19. Loss functions, transformations and validation. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 20.1 · Compare five predictors on identical held-out rows
+
+<a href="../materials/chapters/20/listings/listing_20_1.py" download>Download listing 20.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+45.36
+49.75
+45.80
+45.62
+46.82
+~~~
+
+## Apply the method
+
+Change one tree-control parameter at a time on a fixed set of splits. Record how flexible the base learners become and whether their held-out errors move together. Use paired case errors to support any preference between ensembles.
+
+<ul class="resource-list"><li><a href="../materials/chapters/20/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/20/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch20/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch19.html">Previous · Regularisation</a><a href="../chapters/ch21.html">Next · Classification decisions</a></nav>

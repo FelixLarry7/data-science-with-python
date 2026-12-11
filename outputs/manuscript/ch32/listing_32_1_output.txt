@@ -1,0 +1,2 @@
+row and household rates: 2/3 1/2
+deliberate negative test: grain changed

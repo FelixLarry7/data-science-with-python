@@ -1,0 +1,59 @@
+---
+title: Chapter 25. Python Data Science for Economic Research and Development Economics
+---
+
+Part VII · Printed pages 250–262
+
+Connect Ghana macroeconomic forecasting to household welfare measurement. Design separate analytical samples so national growth cannot stand in for distributional change.
+
+<div class="actions"><a href="../materials/chapters/25/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-25.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish GDP growth from household welfare.
+- Build a dated macro series and a survey welfare sample.
+- Compute weighted FGT headcount, gap and severity.
+- Assess forecast error and survey uncertainty separately.
+- Interpret growth and poverty for a policy reader.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 6–11, 13 and 16. National accounts and welfare aggregates. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 25.1 · Household and person poverty measures
+
+<a href="../materials/chapters/25/listings/listing_25_1.py" download>Download listing 25.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[0.375   0.14375 0.06531]
+[0.33333 0.08889 0.03278]
+~~~
+
+### Listing 25.2 · Rebuild direct and chained Fisher volume measures
+
+<a href="../materials/chapters/25/listings/listing_25_2.py" download>Download listing 25.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Current values: [40, 43, 42]
+First and second growth: 15.92%, -1.17%
+Last-year index, start 100: chained 114.56, direct 114.31
+~~~
+
+## Apply the method
+
+Reconcile the nominal totals and the two volume links in the constructed economy, then identify the units, price basis and vintage of the Ghana series. Explain which comparison can be supported using published aggregates alone.
+
+<ul class="resource-list"><li><a href="../materials/chapters/25/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/25/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch25/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P01 · Ghana macroeconomic forecast](../projects/p01.qmd)
+- [P02 · Household poverty and welfare](../projects/p02.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch24.html">Previous · Responsible machine learning</a><a href="../chapters/ch26.html">Next · Finance and banking</a></nav>

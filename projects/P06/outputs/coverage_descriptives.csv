@@ -1,0 +1,4 @@
+coverage,n,crude_visits,fraction_any,mean_among_users,smallest_case_mix_cell
+Any private,8242,6.058680210,0.739176174,8.196530705,1188
+Public only,2638,6.340274121,0.631337183,10.042611602,254
+Uninsured all year,1321,1.369470860,0.302333017,4.529676827,182

@@ -1,0 +1,5 @@
+Outer fold,Ridge alpha and MAE,Lasso alpha and MAE,Inner rule selects
+1,"30, 43.27","0.5, 43.07",Ridge
+2,"1, 48.22","0.5, 48.53",Ridge
+3,"1, 43.30","2, 43.13",Ridge
+4,"1, 41.84","0.5, 41.98",Lasso

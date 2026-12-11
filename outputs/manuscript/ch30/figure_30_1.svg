@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="360" viewBox="0 0 660 360" role="img" aria-labelledby="title desc">
+<title id="title">Figure 30.1. Real monthly consumption in the Ghana LEAP 1000 study</title><desc id="desc">Two labelled series slope downward from 2015 to 2017. Treatment moves from 113.160 to 82.295 cedis and comparison from 120.581 to 81.194.</desc>
+<rect width="660" height="360" fill="white"/>
+<g font-family="DINish" font-size="15" fill="#151515">
+<text x="20" y="25">GH¢ per adult equivalent per month, August 2017 Greater Accra prices</text>
+<g stroke="#b6b6b6" stroke-width="0.8"><path d="M88 82H450M88 133H450M88 184H450M88 235H450M88 286H450"/></g>
+<g text-anchor="end"><text x="77" y="87">120</text><text x="77" y="138">110</text><text x="77" y="189">100</text><text x="77" y="240">90</text><text x="77" y="291">80</text></g>
+<path d="M88 54V300H450" stroke="#222" fill="none"/>
+<path d="M140 116.884L420 274.2955" fill="none" stroke="#171717" stroke-width="3.4"/>
+<path d="M140 79.0369L420 279.9106" fill="none" stroke="#585858" stroke-width="2.8" stroke-dasharray="8 5"/>
+<g stroke="#171717" stroke-width="2" fill="white"><circle cx="140" cy="116.884" r="5"/><circle cx="420" cy="274.2955" r="5"/></g>
+<g fill="#585858"><rect x="136" y="75.0369" width="8" height="8"/><rect x="416" y="275.9106" width="8" height="8"/></g>
+<path d="M426 273L458 245H470M425 281L455 287H470" stroke="#444" fill="none"/>
+<text x="476" y="249">Treatment 82.295</text><text x="476" y="292">Comparison 81.194</text>
+<text x="151" y="73">120.581</text><text x="150" y="145">113.160</text>
+<g text-anchor="middle"><text x="140" y="325">2015 baseline</text><text x="420" y="325">2017 endline</text></g></g></svg>

@@ -1,0 +1,91 @@
+﻿Project,Field,Meaning or units,Construction and missingness
+P01,year,Calendar year,"Unique and consecutive, 1995–2024."
+P01,growth_pct,"Annual real GDP growth, percent",One original annual WDI value per year; no missing values or imputation.
+P01,origin / target,Last training year / forecast year,A target is one year after its origin.
+P01,error_pp,"Observed growth minus forecast, percentage points",Positive values mean the model underpredicted growth.
+P01,calibration_origins,Number of previous out-of-sample errors,Excludes the target year; starts at 12 for the first scored year.
+P01,lower_pct / upper_pct / covered,Interval endpoints in percent and inclusion indicator,Endpoints entered before scoring; boundaries count as covered.
+P02,hh_id,One anonymised key per household,Constructed keys in the fixture. The private adapter rejects repeated or missing keys.
+P02,welfare,Annual consumption per adult equivalent in the price basis of its line,Ghana welfare requires the provider’s spatial and temporal deflators and equivalence scale. The fixture uses arbitrary units.
+P02,"weight, size",Household survey weight and household members,"Use weight for households and weight times size for persons. Nonpositive, missing or fractional sizes fail validation."
+P02,"stratum, psu",Sampling stratum and first-stage enumeration area,Required in private mode. The joint stratum/PSU key identifies variance clusters. A singleton requires a documented variance convention.
+P02,"p0, p1, p2","Person or household FGT index, output multiplied by 100",P0 compares welfare strictly below the line. P1 averages positive proportional shortfalls and P2 averages their squares.
+P02,"lower95_pct, upper95_pct",Provider-reported lower and upper direct-survey confidence limits for headcount,Source is the GSS mapping brief. Blank gap and severity interval evidence is never inferred from headcount.
+P03,laufkont,"Checking-account status, original categorical codes 1–4","One-hot encoding fitted on training rows. Codes denote no account, negative balance, 0 to below 200 DM, and at least 200 DM or qualifying salary history."
+P03,moral,"Recorded history of performance on other credit contracts, categorical codes 0–4",One-hot encoding preserves the corrected German codebook. All five levels occur. Numeric ordering is not imposed.
+P03,laufzeit,Contract duration in months,Observed range 4–72 months. Standardisation uses only the 600 fitting loans.
+P03,kredit and analytical event,Original 0 means noncompliant and 1 compliant,"Recode to event indicator one for kredit=0. No missing labels among 1,000 loans."
+P03,target_prior and target_mass,Stipulated noncompliance probability and implied share of a score band,"Class-conditional weights project the holdout to 5%, 10% or 30% noncompliance."
+P03,scenario_cost,Expected classification cost per hypothetical target loan,C_FN × π × false-negative rate + C_FP × (1−π) × false-positive rate. Lower is better.
+P03,holdout_flagged and target_flag_share,Count among 200 test loans and weighted target referral proportion,Distinguish the observed sample count from the rate implied by the target-prior scenario.
+P04,"Cnsmr, Manuf, HiTec, Hlth, Other","Five monthly value-weighted industry returns, percentage points",Select the monthly value-weighted panel by its exact heading. Negative sentinels −99.99 and −999 indicate missing provider values. No selected value was missing.
+P04,portfolio loss,Negative of the arithmetic mean of the five industry returns divided by 100,One-month decimal loss. Rebalance to fixed weights of 0.20 each month. A positive value denotes negative investment performance.
+P04,historical_var and gaussian_var,One-month 95% loss quantile,Computed before the forecast month using 60 past observations. Frozen quarterly diagnostics store the sum of the three monthly forecasts in each quarter.
+P04,historical_es,Average of the three largest past losses,Quarterly diagnostics sum the three monthly ES estimates. The published average divides the sum by the number of forecasts.
+P04,historical_hit and gaussian_hit,Indicator that realised loss strictly exceeds the corresponding forecast,The public monthly evidence contains only date and two 0/1 indicators. Quarterly records store sums of the indicators.
+P04,historical_loss and gaussian_loss,0.95 quantile or pinball loss in decimal units,Multiply realised loss minus forecast by 0.95 if nonnegative and −0.05 otherwise. Frozen quarterly records store sums.
+P04,bin_25bp and replicates,Rounded histogram bin index and number of resampled estimates in that bin,"A bin of 32 corresponds to an 8.00% monthly loss. Counts sum to 2,000 per block length and tail measure."
+P05,SEQN,Public participant sequence number,Unique per component; used only to join the two matching public NHANES files. No identifiers appear in distributed outputs.
+P05,RIDSTATR,Interview/examination participation,Keep examined status 2 and a positive examination weight.
+P05,RIDAGEYR,Age in years at screening,"Define adult and age domains 18–39, 40–59 and 60 or older; top-coded older ages belong to the final group."
+P05,WTMEC2YR,Two-year examination weight,Use once per eligible person; do not substitute the interview weight.
+P05,SDMVSTRA; SDMVPSU,Masked variance stratum and primary sampling unit,Nest units in strata; retain the complete examination design for all domain variances.
+P05,BPXSY1–BPXSY3,First three systolic values (mmHg),"Require positive finite measured values, valid first and at least one subsequent reading; average available eligible readings."
+P05,Repeat / first threshold,Binary person-level outcomes,One when the relevant pressure is at least 130 mmHg; missing measurement eligibility is retained as a separate audit count.
+P05,weight_den; *_weight_num,Weighted domain size and weighted event totals,Aggregate within age domains. The joint linearised covariance contains only eight whole-domain ratios.
+P06,DUPERSID,Full-year public-use person key,Test uniqueness in HC-243. The reader package contains no respondent keys.
+P06,AGE22X,"Edited or imputed age on 31 December 2022, in years","Keep 18–64. Define 18–34, 35–49 and 50–64 before standardisation."
+P06,SEX,Released sex classification,Use valid codes 1 and 2 as supplied. Together with age band these define six composition cells.
+P06,INSCOV22,Mutually exclusive annual coverage history,"1 represents any private during the year, including military cover as coded by AHRQ. 2 represents public only, and 3 uninsured throughout the year."
+P06,OBTOTV22,Total count of 2022 office-based provider visits,"Retain nonnegative counts. A true zero represents no office-based visits. Other settings, expenditure and person-days are separate measures."
+P06,PERWT22F,Final annual person weight,"Require a positive weight in the study domain. Apply it to counts, cell shares and every estimating equation."
+P06,VARSTR; VARPSU,Variance estimation stratum and unit,Nest PSUs within stratum. Preserve all sampled design units for Taylor domain estimation and within-stratum jackknife refitting.
+P06,Cell moments,"Count, sum of weights, weighted visits, weighted squared visits and weighted count of users",Freeze only 18 broad cells. These suffice to refit the four point estimators. Separate final covariance matrices retain whole-survey precision for offline replay.
+P06,Standardised marginal difference,Difference in annual mean visits under a pooled age and sex mix,Calculate both margins on the same target and use their joint covariance. The adjusted comparison describes service use.
+P07,"hhid, plotid, cropcode","Household, plot and crop linkage; maize code 1080",Unique crop key required at both visits; never match on plot number alone.
+P07,s11fq2a / s11fq1,Pure-stand status and percentage of plot planted with crop,Require pure stand (1) and percentage 100 for the crop-specific area estimand.
+P07,s11fq3b / s11fq3aa,Seed type / conditional certification,"Improved=1, traditional=2; certification yes=1, no=2 and unknown=−98. Preserve routing."
+P07,"sa3iq6i, sa3iq6ii, sa3iq6_2, sa3iq6_conv","Harvest quantity, physical unit, condition and conversion factor",Use completed shelled maize; convert direct kg/g or verified packaged units. Deferred crops stay missing.
+P07,"s11aq4a, s11aq4c","GPS status and plot area, square metres","Use a positive reading with GPS=yes and divide by 10,000."
+P07,s11aq4aa / s11aq4b,Reported area and its unit,"Convert positive acre, hectare and square-metre readings. Local units require verified conversions."
+P07,"wt_wave4, strata, cluster",Cross-section household weight; survey stratum and primary sampling unit,Hold household design record unique and retain out-of-domain PSUs in variance calculation.
+P08,hhid,Anonymous household key,One observation per round in household-level files. Panel membership needs two verified keys.
+P08,s8q6,Any household food runout in the previous 30 days owing to insufficient money or other resources,"Yes=1, no=2; keep missing separate. The Round 13 frequency follow-up s8q6a measures a different outcome."
+P08,select_s8,Round 13 module selection,"1 yes, 2 no, missing otherwise. The realised file marginals require reconciliation with the item and interview status."
+P08,s12q5,Outcome of interview attempt,1 complete; 2 partially complete. Partial or unselected item respondents are not silently treated as completed/eligible.
+P08,wt_p2round6 / wt_p2round13,Round-specific household cross-sectional survey weights,Verify positive for included records and whether item-specific assignment probabilities are incorporated.
+P08,"strata, cluster, sector",Survey design and residence,"Original stratum and primary sampling unit; sector 1 urban, 2 rural."
+P08,"W_Y, W_N, W_M","Total eligible weight for yes, no and missing","Bounds require a valid base weight for all eligible units, including nonrespondents."
+P09,origin / target,Monday ISO dates,Origin is the decision boundary. The target is origin plus h−1 weeks.
+P09,gross_units / credit_units,"Recorded units, per week",Positive merchandise units and absolute returned units occupy separate ledgers.
+P09,R / F / M,Weeks / unique invoices / gross GBP,"13 full prior weeks, identified customers only; exclude credits and non-positive prices."
+P09,high_n / standard_n / other_n,Eligible customers at origin,"Frequent means R ≤ 4 and F ≥ 2. £1,000 divides the two frequent tiers."
+P09,group_units / remainder_units,Gross positive units in the target,Attribute target units to origin-fixed customers. Unidentified and out-of-roster units remain in the remainder.
+P09,Jaccard,Dimensionless membership similarity,Customers present on both dates divided by those present on either date.
+P09,forecast error,Units,Observed target minus forecast; positive means underforecast.
+P09,reserve_alert,"Binary decision under 100,000-unit capacity",Pre-origin year-ago forecast plus past 80th-percentile error exceeds the scenario capacity. Unavailable before eight errors mature.
+P10,calendar month,YYYY-MM,"Month field plus provider-confirmed order, starting May 2008; increment year at a rollover."
+P10,prior,Prior-campaign outcome,"success, failure or nonexistent. The last term is a substantive history category."
+P10,yes / n,Subscriptions / campaign records,"Binary final outcome counts, aggregated within period and prior group."
+P10,score,Estimated contacted-response probability,"Smoothed pre-2010 success proportion, frozen for the 2010 holdout."
+P10,k / selected_yes,Contact slots / observed subscriptions,Rank the frozen scores and use an outcome-independent deterministic tie lottery.
+P10,Brier / AUC,Squared probability loss / rank discrimination,Score original held-out outcomes at their actual prevalence. Tied AUC pairs earn half.
+P10,cost / value,EUR per attempted contact / EUR per extra subscription,Hypothetical scenario inputs. Neither is provided by UCI.
+P10,incremental risk difference,Percentage-point increase caused by contact,Requires randomized or otherwise credible untreated counterfactual outcomes.
+P11,"area, rural",Artificial geography and settlement flags,One area contains twenty households. Labels create geographic blocks and test subgroups; neither administrative map nor Ghanaian location is used.
+P11,"crowd, roof, walk","Constructed crowding count, binary roof indicator and walking time in minutes",Predetermined predictors in the teaching generator. The test-set perturbation adds 15 minutes uniformly.
+P11,poor,Artificial binary reference condition,Generated separately by a Bernoulli draw using observable characteristics plus a latent area shock. No observed Ghanaian poverty indicator is represented.
+P11,weight,Hypothetical represented household mass,"Alternates between 1 and 1.5. Used for training, validation and performance; never used to fractionalise appointment slots."
+P11,"capacity, reserved",Total integer assessment places and places accessible through a request,"Capacity is 18, 30 or 42; reserve is 0, 3 or 6. A reserved place reduces initial direct appointments by one."
+P11,"coverage, exclusion, inclusion","Weighted TP/(TP+FN), FN/(TP+FN) and FP/(TP+FP)",Rates in capstone output are fractions. Printed tables show percentages. No individual predictions or ranks are exported.
+P11,"requests, appeal_appointments, waiting_requests","Unweighted counts of simulated requests, allocated appointments and requests left without an appointment in that round",A separate fixed random stream sets potential filings and lottery order. A request records no claim about an actual appeal or its adjudication.
+P12,eligibility_side,Household's assigned group relative to its pre-intake proxy means test,Lower scores qualified conditional on categorical criteria; exact equality and file-scale crosswalk require custodian confirmation.
+P12,total,"Monthly real consumption per adult equivalent, in Ghana cedis",August 2017 Greater Accra prices; the provider trimmed bottom and top 1% within each survey wave.
+P12,"adjusted_did, adjusted_se",Reported assignment-by-time coefficient and community-clustered standard error,"From 2018 endline Table 4.4.1, p. 57; never reconstructed from the four means."
+P12,"baseline, retained",Household interview counts at baseline and in both waves,"From endline Table 4.1.1, p. 33. A retained household may lack an eligible consumption observation."
+P12,trend_advantage,Assumed counterfactual growth advantage for eligible households,Explicit sensitivity value in monthly real GH¢ per adult equivalent; unobserved and fixed within each scenario.
+P12,"wave, progresa1","Mexican survey wave 1–5 and early-village assignment 1, delayed 0","Calendar labels follow Lee and Shaikh: Oct 1997, Mar 1998, Oct 1998, May 1999, Nov 1999. Village assignment is constant across rows."
+P12,"poor1, school",Eligibility at baseline and current school enrolment (both binary),All deposited rows have poor1=1. School enrolment records 0 or 1 with no missing cell on retained rows. Absent waves remain absent.
+P12,"sooloca, sooind_id, age1","Source locality ID, child ID and recorded age",Private linkage uses the village-child tuple; the 6–16 age sensitivity uses the October 1997 value only. Records at later dates have different age ranges.
+P12,"n, y, sum_n2, sum_ny, sum_y2","Arm totals and sums of squared cluster sizes, size×outcome sums and squared outcome sums",Arm-level sufficient statistics reconstitute child-weighted cluster variance for binary outcomes or individual changes without exposing identifiers.
+P12,"sum_village_mean, sum_village_mean2",Sums of village outcome means and squared means in an arm,These moments reproduce the alternative equal-village estimand and its sampling variance.

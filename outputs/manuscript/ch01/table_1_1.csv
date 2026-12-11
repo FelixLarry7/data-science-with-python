@@ -1,0 +1,4 @@
+Data treatment,Years used,Mean annual growth (%)
+As published,4,3.975
+Replace 0.5 with 5.0,4,5.100
+Exclude the 0.5 observation,3,5.133

@@ -1,0 +1,36 @@
+---
+title: P11 · Beneficiary targeting under a budget
+---
+
+At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy on GLSS7? Build the welfare label separately and use only pre-application features.
+
+<div class="actions"><a href="../materials/projects/P11/report/index.html">Read the generated report</a><a href="../downloads/project-p11.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.
+
+The original Chapter 34 generator creates 600 distinct artificial households in 30 artificial areas, with 20 households in each area. The first 18 areas train the model, the next six select its penalty, and the last six form a locked test set. There are 360, 120 and 120 households respectively. Test records comprise 40 simulated urban and 80 simulated rural households. Thirty-seven have positive synthetic labels. Their weights sum to 46.5 of 150 total test weight. All 600 records have three complete pre-decision features. No real Ghanaian households, applicants, welfare payments, reporting period or appeal records enter the study.
+
+## Evidence and limits
+
+**What is available.** Executed, geographically blocked synthetic targeting comparison and appeals-capacity simulation. Ghana applicant and GLSS7 performance are unmeasured.
+
+The approved operational question is addressed as a reproducible simulation only. GSS’s GLSS7 download route requires sign-in. No approved local transfer of welfare/design modules, consent for linkage, dated pre-application asset fields, current applicant cohort or observed appeals were supplied. A historical household survey alone cannot establish current applicant access or the effectiveness of an appeals service. The loss ratio, tie rule, budget assumptions, simulated file propensity and lottery are scenario parameters.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P11
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P11/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P11/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P11/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P11/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P11/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P11/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P11/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P11/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P11/outputs/appeal_capacity_scenarios.csv" download>appeal_capacity_scenarios.csv</a></li><li><a href="../materials/projects/P11/outputs/budget_comparison.csv" download>budget_comparison.csv</a></li><li><a href="../materials/projects/P11/outputs/capstone_results.json" download>capstone_results.json</a></li><li><a href="../materials/projects/P11/outputs/settlement_at_30.csv" download>settlement_at_30.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 30 · Social protection](../chapters/ch30.qmd)
+- [Chapter 34 · Integrated capstone](../chapters/ch34.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

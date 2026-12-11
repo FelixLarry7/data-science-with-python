@@ -1,0 +1,320 @@
+{
+  "fixture": "synthetic-3411-v1",
+  "seed": 3411,
+  "splits": {
+    "train": {
+      "households": 360,
+      "areas": 18,
+      "positives": 121,
+      "weight": 450.0,
+      "positive_weight": 147.5
+    },
+    "validation": {
+      "households": 120,
+      "areas": 6,
+      "positives": 46,
+      "weight": 150.0,
+      "positive_weight": 58.0
+    },
+    "test": {
+      "households": 120,
+      "areas": 6,
+      "positives": 37,
+      "weight": 150.0,
+      "positive_weight": 46.5
+    }
+  },
+  "validation_log_loss": {
+    "0.1": 0.6152886581147426,
+    "1.0": 0.6140713065951421,
+    "10.0": 0.6139762759271825
+  },
+  "selected_C": 10.0,
+  "diagnostics": {
+    "mean_score": 0.33075075249238556,
+    "observed": 0.31,
+    "brier": 0.21776154245919283,
+    "log_loss": 0.627493315203933,
+    "bins": [
+      {
+        "low": 0.0,
+        "high": 0.3,
+        "n": 59,
+        "mean_score": 0.19235745744388574,
+        "observed": 0.22972972972972974
+      },
+      {
+        "low": 0.3,
+        "high": 0.5,
+        "n": 46,
+        "mean_score": 0.4157030419353541,
+        "observed": 0.3620689655172414
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 11,
+        "mean_score": 0.5909473916501784,
+        "observed": 0.48148148148148145
+      },
+      {
+        "low": 0.7,
+        "high": 1.0,
+        "n": 4,
+        "mean_score": 0.7310210674405196,
+        "observed": 0.4444444444444444
+      }
+    ]
+  },
+  "rules": {
+    "learned": {
+      "18": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 18,
+        "poor_chosen_count": 8,
+        "weight": 150.0,
+        "tp_w": 10.0,
+        "fp_w": 11.5,
+        "fn_w": 36.5,
+        "tn_w": 92.0,
+        "coverage": 0.21505376344086022,
+        "exclusion": 0.7849462365591398,
+        "inclusion": 0.5348837209302325,
+        "harm": 0.8066666666666666
+      },
+      "30": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 30,
+        "poor_chosen_count": 13,
+        "weight": 150.0,
+        "tp_w": 16.5,
+        "fp_w": 21.0,
+        "fn_w": 30.0,
+        "tn_w": 82.5,
+        "coverage": 0.3548387096774194,
+        "exclusion": 0.6451612903225806,
+        "inclusion": 0.56,
+        "harm": 0.74
+      },
+      "42": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 42,
+        "poor_chosen_count": 16,
+        "weight": 150.0,
+        "tp_w": 20.0,
+        "fp_w": 33.5,
+        "fn_w": 26.5,
+        "tn_w": 70.0,
+        "coverage": 0.43010752688172044,
+        "exclusion": 0.5698924731182796,
+        "inclusion": 0.6261682242990654,
+        "harm": 0.7533333333333333
+      }
+    },
+    "points": {
+      "18": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 18,
+        "poor_chosen_count": 7,
+        "weight": 150.0,
+        "tp_w": 9.0,
+        "fp_w": 13.5,
+        "fn_w": 37.5,
+        "tn_w": 90.0,
+        "coverage": 0.1935483870967742,
+        "exclusion": 0.8064516129032258,
+        "inclusion": 0.6,
+        "harm": 0.84
+      },
+      "30": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 30,
+        "poor_chosen_count": 11,
+        "weight": 150.0,
+        "tp_w": 14.0,
+        "fp_w": 24.0,
+        "fn_w": 32.5,
+        "tn_w": 79.5,
+        "coverage": 0.3010752688172043,
+        "exclusion": 0.6989247311827957,
+        "inclusion": 0.631578947368421,
+        "harm": 0.81
+      },
+      "42": {
+        "households": 120,
+        "poor_count": 37,
+        "chosen_count": 42,
+        "poor_chosen_count": 14,
+        "weight": 150.0,
+        "tp_w": 18.0,
+        "fp_w": 35.0,
+        "fn_w": 28.5,
+        "tn_w": 68.5,
+        "coverage": 0.3870967741935484,
+        "exclusion": 0.6129032258064516,
+        "inclusion": 0.660377358490566,
+        "harm": 0.8033333333333333
+      }
+    }
+  },
+  "subgroups_at_30": {
+    "urban": {
+      "learned": {
+        "households": 40,
+        "poor_count": 11,
+        "chosen_count": 3,
+        "poor_chosen_count": 1,
+        "weight": 50.0,
+        "tp_w": 1.5,
+        "fp_w": 2.5,
+        "fn_w": 13.0,
+        "tn_w": 33.0,
+        "coverage": 0.10344827586206896,
+        "exclusion": 0.896551724137931,
+        "inclusion": 0.625,
+        "harm": 0.83
+      },
+      "points": {
+        "households": 40,
+        "poor_count": 11,
+        "chosen_count": 6,
+        "poor_chosen_count": 2,
+        "weight": 50.0,
+        "tp_w": 3.0,
+        "fp_w": 5.5,
+        "fn_w": 11.5,
+        "tn_w": 30.0,
+        "coverage": 0.20689655172413793,
+        "exclusion": 0.7931034482758621,
+        "inclusion": 0.6470588235294118,
+        "harm": 0.8
+      }
+    },
+    "rural": {
+      "learned": {
+        "households": 80,
+        "poor_count": 26,
+        "chosen_count": 27,
+        "poor_chosen_count": 12,
+        "weight": 100.0,
+        "tp_w": 15.0,
+        "fp_w": 18.5,
+        "fn_w": 17.0,
+        "tn_w": 49.5,
+        "coverage": 0.46875,
+        "exclusion": 0.53125,
+        "inclusion": 0.5522388059701493,
+        "harm": 0.695
+      },
+      "points": {
+        "households": 80,
+        "poor_count": 26,
+        "chosen_count": 24,
+        "poor_chosen_count": 9,
+        "weight": 100.0,
+        "tp_w": 11.0,
+        "fp_w": 18.5,
+        "fn_w": 21.0,
+        "tn_w": 49.5,
+        "coverage": 0.34375,
+        "exclusion": 0.65625,
+        "inclusion": 0.6271186440677966,
+        "harm": 0.815
+      }
+    }
+  },
+  "overlap_at_30": 22,
+  "points_tie_at_30": {
+    "score": 2.0,
+    "at_boundary": 32,
+    "accepted_at_boundary": 14
+  },
+  "mean_raw_walk_effect_logit": 0.01154918343642923,
+  "stress_plus_15_minutes": {
+    "enter": 0,
+    "exit": 0,
+    "mean_score_change": 0.03467033421908934,
+    "diagnostics": {
+      "mean_score": 0.36542108671147494,
+      "observed": 0.31,
+      "brier": 0.22118754283576939,
+      "log_loss": 0.6340698833762817,
+      "bins": [
+        {
+          "low": 0.0,
+          "high": 0.3,
+          "n": 54,
+          "mean_score": 0.21058216215651845,
+          "observed": 0.22962962962962963
+        },
+        {
+          "low": 0.3,
+          "high": 0.5,
+          "n": 40,
+          "mean_score": 0.422389994373448,
+          "observed": 0.36633663366336633
+        },
+        {
+          "low": 0.5,
+          "high": 0.7,
+          "n": 20,
+          "mean_score": 0.5649699640765687,
+          "observed": 0.4117647058823529
+        },
+        {
+          "low": 0.7,
+          "high": 1.0,
+          "n": 6,
+          "mean_score": 0.7479135786684028,
+          "observed": 0.3076923076923077
+        }
+      ]
+    },
+    "at_30": {
+      "households": 120,
+      "poor_count": 37,
+      "chosen_count": 30,
+      "poor_chosen_count": 13,
+      "weight": 150.0,
+      "tp_w": 16.5,
+      "fp_w": 21.0,
+      "fn_w": 30.0,
+      "tn_w": 82.5,
+      "coverage": 0.3548387096774194,
+      "exclusion": 0.6451612903225806,
+      "inclusion": 0.56,
+      "harm": 0.74
+    }
+  },
+  "held_decision_leave_area_out": [
+    {
+      "omitted": 24,
+      "learned_minus_points": -0.09599999999999997
+    },
+    {
+      "omitted": 25,
+      "learned_minus_points": -0.08799999999999997
+    },
+    {
+      "omitted": 26,
+      "learned_minus_points": -0.05999999999999994
+    },
+    {
+      "omitted": 27,
+      "learned_minus_points": -0.08399999999999996
+    },
+    {
+      "omitted": 28,
+      "learned_minus_points": -0.02400000000000002
+    },
+    {
+      "omitted": 29,
+      "learned_minus_points": -0.06800000000000006
+    }
+  ]
+}

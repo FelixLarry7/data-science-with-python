@@ -1,0 +1,55 @@
+---
+title: Chapter 18. Feature Engineering, Preprocessing Pipelines, and Data Leakage
+  Prevention
+---
+
+Part V · Printed pages 174–183
+
+Build a preprocessing pipeline for heterogeneous inputs. Include one deliberately flawed teaching example and demonstrate its optimistic evaluation.
+
+<div class="actions"><a href="../materials/chapters/18/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-18.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Identify predictors unavailable at decision time.
+- Implement fold-local imputation, encoding and scaling.
+- Quantify error inflation on a designed benchmark.
+- Audit group and temporal partitions.
+- Reproduce transformations for a new record.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 5, 7 and 17. Missingness, features and cross-validation. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 18.1 · Inspect two transformations of a newly arrived application
+
+<a href="../materials/chapters/18/listings/listing_18_1.py" download>Download listing 18.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+['b__balance', 'c__channel_app', 'c__channel_branch']
+[[0.    0.    0.   ]
+ [4.243 0.    1.   ]]
+~~~
+
+### Listing 18.2 · Compare the same communities with and without a future fee
+
+<a href="../materials/chapters/18/listings/listing_18_2.py" download>Download listing 18.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+0.25 0.1875
+0.0 0.0
+~~~
+
+## Apply the method
+
+Build three records that differ only in the date on which a feature became available. Write the value that production could see at the prediction instant for each record, then compare it with the retrospective join.
+
+<ul class="resource-list"><li><a href="../materials/chapters/18/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/18/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch18/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch17.html">Previous · Statistical learning</a><a href="../chapters/ch19.html">Next · Regularisation</a></nav>

@@ -1,0 +1,48 @@
+---
+title: Chapter 22. Unsupervised Learning, Clustering, and Dimensionality Reduction
+---
+
+Part VI · Printed pages 215–224
+
+Identify candidate customer segments from pre-cutoff purchase histories. Quantify stability before assigning a business interpretation.
+
+<div class="actions"><a href="../materials/chapters/22/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-22.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Select a distance metric and scaling rule.
+- Fit k-means, hierarchical and density-based methods.
+- Derive the first principal component objective.
+- Evaluate bootstrap cluster agreement and nonlinear embeddings.
+- Defend an interpretation with evidence and uncertainty.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4, 8 and 17–18. Geometry, scaling and resampling. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 22.1 · Compare three partitions on the same chemical measurements
+
+<a href="../materials/chapters/22/listings/listing_22_1.py" download>Download listing 22.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[46, 59, 73] 0
+[43, 45, 90] 0
+[164] 14
+0.718
+~~~
+
+## Apply the method
+
+Trace one observation through scaling and projection, then compare two partitions using a criterion invariant to relabelling. Identify a substantive feature of the original measurement scale that either representation conceals.
+
+<ul class="resource-list"><li><a href="../materials/chapters/22/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/22/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch22/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P09 · Customer segmentation and demand](../projects/p09.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch21.html">Previous · Classification decisions</a><a href="../chapters/ch23.html">Next · Neural networks</a></nav>

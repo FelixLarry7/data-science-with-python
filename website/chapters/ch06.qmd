@@ -1,0 +1,52 @@
+---
+title: Chapter 6. Data Acquisition, Databases, SQL, and Reproducible Data Pipelines
+---
+
+Part II · Printed pages 47–56
+
+Build a read-only acquisition path from an official indicator source into a versioned local analytical table. Include CSV, Excel, JSON, Parquet and a relational round trip.
+
+<div class="actions"><a href="../materials/chapters/06/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-06.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define a versioned schema and natural key.
+- Implement a constrained join using SQL and Python.
+- Calculate the effect of an unintended many-to-many join.
+- Test idempotence after an interrupted import.
+- Reconstruct a dataset from a snapshot and query.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 3 and 5. File parsing and relational keys. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 6.1 · Join observed growth to its series unit under a key constraint
+
+<a href="../materials/chapters/06/listings/listing_6_1.py" download>Download listing 6.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[(2019, 6.5, '%'), (2020, 0.5, '%'), (2021, 5.1, '%'), (2022, 3.8, '%')]
+~~~
+
+### Listing 6.2 · Force an import failure and inspect the committed state
+
+<a href="../materials/chapters/06/listings/listing_6_2.py" download>Download listing 6.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+rows after failure: 0
+[(2019, 65), (2020, 5)]
+~~~
+
+## Apply the method
+
+Interrupt the load after staging one batch and repeat it from the same input. Compare the key set, value total and audit record with a single successful load. Explain how you would detect a changed source under an old filename.
+
+<ul class="resource-list"><li><a href="../materials/chapters/06/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/06/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch06/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch05.html">Previous · Data manipulation</a><a href="../chapters/ch07.html">Next · Measurement and missingness</a></nav>

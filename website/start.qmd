@@ -1,0 +1,38 @@
+---
+title: Get started
+---
+
+Download the [full companion](downloads.qmd) and extract the ZIP before running a notebook or a case. Use the folder containing the root README and the dependency lock. The examples use CPython 3.12.
+
+## Install the edition environment
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) for your platform if it is not already available. In a terminal opened in the extracted companion folder, run:
+
+~~~sh
+uv sync --frozen --python 3.12
+~~~
+
+The initial installation requires access to the locked distributions or a populated local package cache. The default chapter examples run from the distributed files after installation.
+
+## Run a first example
+
+~~~sh
+uv run python scripts/run_chapter.py --listing 10.2
+~~~
+
+The clinic example enumerates the possible samples. Compare the reported variance of 16 with the value of 200 obtained from the diagonal terms alone. Inspect [Chapter 10](chapters/ch10.qmd) for the notebook and practice task.
+
+To run every listing in a chapter, supply the chapter number. The second command rebuilds a project’s analytical outputs and report.
+
+~~~sh
+uv run python scripts/run_chapter.py 13
+uv run python scripts/rebuild_case.py P01
+~~~
+
+## Use a notebook
+
+Open the chapter notebook in a Jupyter-compatible interface and select the Python kernel from the extracted companion’s environment. Keep the folder structure intact. Run the cells from the beginning so the checks see the correct working files. To use a terminal instead, the chapter runner executes the same numbered source files.
+
+## Reproduce safely
+
+Work in a fresh copy of the extracted companion. Observe whether each case used a licensed source file, published aggregates or synthetic teaching data. Source-mode extensions may require reader-acquired inputs, and some require permission from a data custodian. See [data and source records](resources.qmd).

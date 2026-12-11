@@ -1,0 +1,47 @@
+---
+title: Chapter 34. Complete End-to-End Data Science Project and Professional Deployment
+  Framework
+---
+
+Part VIII · Printed pages 361–375
+
+Integrate the Ghana welfare targeting study into a reproducible decision-support prototype. Keep evaluation offline, document human review and specify a monitoring response.
+
+<div class="actions"><a href="../materials/chapters/34/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-34.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define population, budget, horizon, target and stopping rule.
+- Build an end-to-end data, inference and reporting workflow.
+- Derive expected loss under differential error costs.
+- Evaluate drift, calibration, subgroup harms and rollback triggers.
+- Defend a publish, pilot or defer decision using evidence.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 15–24 and 25–33. Complete one case before starting. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 34.1 · Resolve a capacity boundary and reconcile weighted errors
+
+<a href="../materials/chapters/34/listings/listing_34_1.py" download>Download listing 34.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Weighted exclusion 0.455
+Weighted inclusion 0.250
+~~~
+
+## Apply the method
+
+Choose one operating budget for the simulated population, carry a household through the tie rule and an appeal, then reconcile selections to capacity. Name the evidence that can justify a pilot and the separate evidence needed for expanded deployment.
+
+<ul class="resource-list"><li><a href="../materials/chapters/34/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/34/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch34/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P11 · Beneficiary targeting under a budget](../projects/p11.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch33.html">Previous · Scientific reporting</a><a href="../projects.html">Applied projects</a></nav>

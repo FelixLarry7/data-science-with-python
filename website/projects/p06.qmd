@@ -1,0 +1,36 @@
+---
+title: P06 · Healthcare utilization and coverage
+---
+
+How does annual office-based use differ by insurance group in MEPS HC-243, after standardization for prespecified case-mix variables?
+
+<div class="actions"><a href="../materials/projects/P06/report/index.html">Read the generated report</a><a href="../downloads/project-p06.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+In the 2022 US MEPS working-age sample, the age- and sex-standardised estimate was 4.51 more annual office-based visits per adult with any private coverage than per adult uninsured throughout the year (95% design interval 4.05–4.96). Public-only and privately covered adults had similar adjusted means, with a difference of 0.15 visits (−0.60 to 0.90). These are descriptive service-use gaps. The data do not identify the visits a coverage expansion would generate.
+
+The target is US civilian, noninstitutionalized adults represented by the 2022 MEPS Household Component full-year file who meet the working-age definition. HC-243, released in August 2024, contains 22,431 unique person records. There are 21,747 positive annual person weights. Of these, 12,201 people were aged 18–64 on the edited year-end age variable. All 12,201 had a nonnegative office-visit count, a released sex value of 1 or 2 and one of the three coverage codes. The groups have 8,242 any-private, 2,638 public-only and 1,321 full-year uninsured records. One observation is a person with annual use measured in visits. The annual file can include people in the eligible population for part of the year.
+
+## Evidence and limits
+
+**What is available.** Public-use survey microdata analysed. The companion contains original aggregate cell statistics, four estimators and design-based uncertainty.
+
+The descriptive annual coverage study is fully executed for MEPS HC-243. Any-private status can be established during any part of the year and takes precedence over simultaneously or sequentially held public coverage under the provider definition. Timing, selection into insurance and unmeasured case mix prevent a causal interpretation or a prediction of local programme effects.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P06
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P06/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P06/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P06/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P06/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P06/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P06/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P06/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P06/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P06/outputs/case_mix.csv" download>case_mix.csv</a></li><li><a href="../materials/projects/P06/outputs/coverage_descriptives.csv" download>coverage_descriptives.csv</a></li><li><a href="../materials/projects/P06/outputs/diagnostics.json" download>diagnostics.json</a></li><li><a href="../materials/projects/P06/outputs/sample_flow.csv" download>sample_flow.csv</a></li><li><a href="../materials/projects/P06/outputs/standardized_contrasts.csv" download>standardized_contrasts.csv</a></li><li><a href="../materials/projects/P06/outputs/standardized_margins.csv" download>standardized_margins.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 27 · Public health](../chapters/ch27.qmd)
+- [Chapter 14 · Generalized linear models](../chapters/ch14.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

@@ -1,0 +1,15 @@
+---
+title: Accessibility
+---
+
+Use the “Skip to main content” link to pass site navigation. The main navigation, search and downloads can be reached by keyboard. Chapter pages provide a text link to each numbered listing and comparable output in text form. Project pages link to accessible HTML reports, underlying tables and machine-readable results.
+
+## Charts and scientific content
+
+Figures are accompanied by alternative descriptions or data tables. The [Ghana forecast project](projects/p01.qmd) exposes the observations and competing forecasts used in its interpretation. A plot of the historical series alone does not show whether a forecast was accurate.
+
+## Other ways to read and run the material
+
+Every chapter notebook has numbered standalone Python scripts. Markdown exercises and worked checks can be read in a text editor. CSV and JSON files can be opened independently of the visual reports.
+
+For an accessibility issue, use the [publisher contact](errata.qmd) and identify the page, resource, assistive technology and the task you were trying to complete.

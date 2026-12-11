@@ -1,0 +1,2 @@
+Alarms 5759, predictive value 0.3126
+Analytical predictive value 0.3147

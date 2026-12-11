@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 136" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Yield contrast under two constructed area measurements</title>
+<desc id="chart-desc">paired difference, kg/ha. GPS area 225.00; Reported area 66.67. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="136" fill="white"/>
+<path d="M 358.570 8 V 75" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">GPS area</text>
+<path d="M 220.000 24 H 685.000 M 220.000 19 v 10 M 685.000 19 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="452.500" cy="24" r="5" fill="#143a42"/>
+<text class="val" x="699" y="29">225.00</text>
+<text text-anchor="end" x="208" y="67">Reported area</text>
+<path d="M 309.696 62 H 463.106 M 309.696 57 v 10 M 463.106 57 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="386.401" cy="62" r="5" fill="#143a42"/>
+<text class="val" x="699" y="67">66.67</text>
+<path d="M 220 81 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="101">-331.93</text>
+<text class="small" x="685" y="101" text-anchor="end">781.93</text>
+</svg>

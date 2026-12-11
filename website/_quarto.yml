@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "chapters/*.qmd"
+    - "projects/*.qmd"
+  resources:
+    - assets/
+website:
+  title: "MetricScholar"
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "MetricScholar"
+    background: "#fbfaf6"
+    foreground: "#123e43"
+    left:
+      - text: Chapters
+        href: chapters.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Get started
+        href: start.qmd
+      - text: Downloads
+        href: downloads.qmd
+  page-footer:
+    left: "MetricScholar Press Ltd. · Accra, Ghana"
+    right:
+      - text: Help
+        href: help.qmd
+      - text: Accessibility
+        href: accessibility.qmd
+      - text: Citation
+        href: citation.qmd
+      - text: Errata
+        href: errata.qmd
+format:
+  html:
+    theme: [cosmo, _includes/offline.scss]
+    css: assets/house.css
+    toc: false
+    code-copy: true
+    include-before-body: _includes/skip.html
+    anchor-sections: true
+    page-layout: article
+    grid:
+      sidebar-width: 200px
+      body-width: 810px
+      margin-width: 145px

@@ -1,0 +1,36 @@
+---
+title: P10 · Marketing response and contact costs
+---
+
+Which prospects are predicted to subscribe before a call, and how does an assumed contact cost change ranking decisions? Use the chronologically ordered UCI Bank Marketing full file.
+
+<div class="actions"><a href="../materials/projects/P10/report/index.html">Read the generated report</a><a href="../downloads/project-p10.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+At a 205-contact cap, selecting by the outcome of the previous campaign identified 157 eventual subscribers among historically contacted records, or 76.6%. Uniform selection from the same 2,058 records would yield 106.9 subscribers on average. Fund a randomized pilot before assigning incremental revenue to the selection rule.
+
+The ordered bank-additional-full.csv variant contains 41,188 records of a Portuguese bank’s telephone marketing campaigns from May 2008 through November 2010. Training uses every pre-2010 record, 39,130 observations with 3,567 subscriptions. The holdout consists of all 2,058 records in the nine observed months March through November 2010, with 1,073 subscriptions. The documented ordering and two December-to-March month rollovers establish years. January and February 2010 have no recorded observations. A row is a previously contacted campaign observation. No stable individual identifier or untreated comparison group is provided.
+
+## Evidence and limits
+
+**What is available.** Chronological source microdata analysed; offline anonymous aggregates, value scenarios and a prospective pilot design supplied.
+
+Historical contacted-response prediction is completed for the specified file. The pilot is a design. Incremental conversions, uncontacted uptake, actual contribution and per-contact costs, individual repeat-contact dependence and transport to a current population remain unverified.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P10
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P10/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P10/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P10/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P10/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P10/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P10/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P10/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P10/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P10/outputs/calendar_validation.csv" download>calendar_validation.csv</a></li><li><a href="../materials/projects/P10/outputs/calibration.csv" download>calibration.csv</a></li><li><a href="../materials/projects/P10/outputs/capacity.csv" download>capacity.csv</a></li><li><a href="../materials/projects/P10/outputs/pilot_design.json" download>pilot_design.json</a></li><li><a href="../materials/projects/P10/outputs/summary.json" download>summary.json</a></li><li><a href="../materials/projects/P10/outputs/value_scenarios.csv" download>value_scenarios.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 29 · Business analytics](../chapters/ch29.qmd)
+- [Chapter 21 · Classification decisions](../chapters/ch21.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

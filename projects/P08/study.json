@@ -1,0 +1,40 @@
+{
+  "decision": "Report the affirmative food-runout share among determinate phone-file answers as 50.97% in October 2022 and 60.86% in September–October 2024. The increase of 9.88 percentage points is descriptive of those files. Use the separate face-to-face survey to plan subgroup follow-up while the phone module's eligible population and weights are reconciled.",
+  "findings": [
+    "There were 1,257 yes and 1,209 no in Round 6 and 782 yes and 503 no in Round 13. The respective system-missing counts were 333 and 1,429. Round 6 has five more determinate item records than officially completed interviews. Round 13 has 1,196 flagged as selected, 1,286 not selected and 232 unclassified, while 1,285 item answers are determinate. Consequently at least 89 determinate item records fall outside the affirmative flag; the marginal tables cannot determine their precise routing.",
+    "The provider reports 2,174 households completed all first six interviews and 1,601 all thirteen. Round 13 panel weights concern the continuously interviewed Phase 2 panel through that round; the two-round household intersection has a different definition. The two observed margins cannot distinguish new from continuing hardship. An across-round sampling interval and empirical rural/urban phone-survey prevalence require the corresponding eligible joint records and survey-design information.",
+    "Published sector counts permit a limited NLPS subgroup calculation even without confidential records. Round 6 contains 1,110 urban and 1,689 rural attempt records. Given the national item margins, the rural yes share among determinate records could be as low as 147/1,356 (10.84%) or as high as 1,257/1,356 (92.70%); the urban range is 0–100%. In Round 13 the urban and rural counts of 1,067 and 1,647 permit 0–100% in either sector. These are sharp arithmetic identification ranges for the unweighted files, distinct from sampling intervals and from bounds on eligible but missing outcomes.",
+    "The separate NBS 2023/24 GHS Wave 5 report places 30-day food runout at 44.4% overall, 47.8% in urban and 42.8% in rural households, and 55.2% in female-headed versus 41.3% in male-headed households. These are provider-reported face-to-face subgroup estimates. Their differences direct follow-up questions and cannot fill the missing telephone-survey cells. In a constructed equal-weight-total demonstration with 20% eligible missing in each domain, rural and urban bounds are 50–70% and 20–40%; these invented values measure no Nigerian subgroup."
+  ],
+  "action": "Publish the item-specific file shares, interview dates and denominators in the monitoring note. Keep the national trend, phone-survey subgroup intervals and transitions unreported until role of the selection codes, eligibility, the weight for the item, and overlapping sample are verified. In a subsequent intake examine real field date, interview status, sector, baseline phone coverage and outcome availability before comparing vulnerable groups.",
+  "population": "Nigeria National Longitudinal Phone Survey (NLPS) Phase 2, release NGA_2021-2024_NLPS_v10_M. Round 6 ran 7–25 October 2022 and Round 13 ran 15 September–6 October 2024. The unit is one household in a round. The provider reports 2,799 and 2,714 attempted households, with 2,461 and 2,475 completed interviews. The hardship item has 2,466 and 1,285 yes/no records. These are two marginal file populations, with potentially overlapping individuals and different module assignment; they are not a paired panel or weighted national series.",
+  "sources": [
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F28/V1268?name=s8q6"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/data-dictionary/F71"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/download/62493"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/download/213891"
+    },
+    {
+      "url": "https://www.nigerianstat.gov.ng/pdfuploads/GHS-Panel%20Wave%205%20-%20Survey%20Report.pdf"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F71/V3228?name=select_s8"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F28/V1217?name=sector"
+    },
+    {
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F71/V3177?name=sector"
+    }
+  ]
+}

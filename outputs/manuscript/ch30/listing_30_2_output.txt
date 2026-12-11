@@ -1,0 +1,5 @@
+Difference of changes 8.522
+Published adjusted value 8.466
+Normal limits 2.78 14.15
+T retained 93.9%
+C retained 92.8%

@@ -1,0 +1,7 @@
+Project,Field,Meaning or units,Construction and missingness
+P01,year,Calendar year,"Unique and consecutive, 1995–2024."
+P01,growth_pct,"Annual real GDP growth, percent",One original annual WDI value per year; no missing values or imputation.
+P01,origin / target,Last training year / forecast year,A target is one year after its origin.
+P01,error_pp,"Observed growth minus forecast, percentage points",Positive values mean the model underpredicted growth.
+P01,calibration_origins,Number of previous out-of-sample errors,Excludes the target year; starts at 12 for the first scored year.
+P01,lower_pct / upper_pct / covered,Interval endpoints in percent and inclusion indicator,Endpoints entered before scoring; boundaries count as covered.

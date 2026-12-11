@@ -1,0 +1,36 @@
+---
+title: P03 · Borrower risk and calibration
+---
+
+Can pre-decision borrower variables rank credit risk, and how sensitive is calibration to the target base rate? Use the corrected historical South German Credit sample.
+
+<div class="actions"><a href="../materials/projects/P03/report/index.html">Read the generated report</a><a href="../downloads/project-p03.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+The three-input logistic model ranked noncompliant contracts above compliant contracts with a test AUC of 0.775 (95% stratified bootstrap interval 0.700–0.842). Independent sigmoid recalibration slightly worsened the test Brier score, from 0.1695 to 0.1709. For a hypothetical target with 5% noncompliance and a missed event costing four false alerts, the recalibrated policy cost 0.204 per loan versus 0.200 for flagging none. Historical discrimination alone gives a lender insufficient evidence for an operating threshold.
+
+UCI’s corrected South German Credit record 522 contains a retrospective, outcome-stratified sample of 1,000 actual credits from 1973–1975. The published outcome is compliance with the credit contract. The data designate 700 credits good and 300 bad, deliberately oversampling bad credits. All 1,000 records have observed checking-account status, previous credit history, loan duration and compliance. The analytical unit is a loan. The file has no decision timestamps, identifiers for tracking repeated borrowers, or outcome window that would support a modern annual probability of default. Its 30% event fraction is a sample-design quantity.
+
+## Evidence and limits
+
+**What is available.** Corrected, licensed historical loan microdata analysed end to end.
+
+The historical ranking, held-out calibration and target-prior sensitivity objectives are met for the archived cohort. Population calibration, present-day external validity, subgroup fairness and the effect of acting on a flag remain unidentified. The target priors and cost ratios are stipulated scenarios.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P03
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P03/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P03/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P03/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P03/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P03/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P03/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P03/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P03/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P03/outputs/audit.json" download>audit.json</a></li><li><a href="../materials/projects/P03/outputs/cost_grid.csv" download>cost_grid.csv</a></li><li><a href="../materials/projects/P03/outputs/sample_flow.csv" download>sample_flow.csv</a></li><li><a href="../materials/projects/P03/outputs/scenario_calibration.csv" download>scenario_calibration.csv</a></li><li><a href="../materials/projects/P03/outputs/scenario_performance.csv" download>scenario_performance.csv</a></li><li><a href="../materials/projects/P03/outputs/score_performance.csv" download>score_performance.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 26 · Finance and banking](../chapters/ch26.qmd)
+- [Chapter 21 · Classification decisions](../chapters/ch21.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

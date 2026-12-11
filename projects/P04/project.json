@@ -1,0 +1,44 @@
+{
+  "id": "P04",
+  "title": "Investment risk through time",
+  "question": "How well do rolling historical risk estimates anticipate subsequent portfolio losses? Use dated monthly value-weighted industry portfolio returns from Kenneth French’s Data Library.",
+  "description": "Across 300 one-month forecasts, portfolio losses exceeded historical 95% value at risk 25 times (8.33%) and the Gaussian benchmark 27 times (9.00%). Historical value at risk produced the lower mean quantile loss, 0.005666 versus 0.005708 in decimal-return units, but only two fewer exceedances. Neither series supports treating its estimated cutoff as a hard monthly loss limit. The results describe one fixed US research portfolio and one archived return vintage.",
+  "decision": "Across 300 one-month forecasts, portfolio losses exceeded historical 95% value at risk 25 times (8.33%) and the Gaussian benchmark 27 times (9.00%). Historical value at risk produced the lower mean quantile loss, 0.005666 versus 0.005708 in decimal-return units, but only two fewer exceedances. Neither series supports treating its estimated cutoff as a hard monthly loss limit. The results describe one fixed US research portfolio and one archived return vintage.",
+  "objectives": [
+    "Compare historical and model-based one-month loss thresholds on a fixed portfolio.",
+    "Interpret exception frequency and tail uncertainty over dated evaluation windows."
+  ],
+  "chapters": [
+    26,
+    16
+  ],
+  "status": "Original empirical backtest of a reader-acquired returns archive. The distributed default reprocesses original diagnostic aggregates",
+  "limit": "The offline route reconstructs summaries from analysis diagnostics. Re-estimating rolling forecasts from raw returns requires the specified Kenneth French archive. Dated breaches are dependent observations.",
+  "chart": {
+    "file": "backtest_metrics.csv",
+    "label": "model",
+    "value": "exceedances",
+    "title": "Monthly losses beyond the risk threshold",
+    "unit": "breaches in 300 forecasts",
+    "where": {},
+    "multiplier": 1,
+    "places": 0,
+    "low": null,
+    "high": null,
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "Detail for 5 Industry Portfolios",
+      "provider": "Kenneth R. French Data Library, Dartmouth Tuck School of Business",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_5_ind_port.html",
+      "conditions": "The provider and original archive display copyright Eugene F. Fama and Kenneth R. French. The public detail and download pages supply access and construction instructions. No affirmative raw-return redistribution licence was identified. Readers may obtain the original directly for uses permitted to them. This project distributes original diagnostics, summary estimates and computing code."
+    },
+    {
+      "title": "Research Returns Data and five-industry monthly download",
+      "provider": "Kenneth R. French Data Library",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "conditions": "The library copyright notice covers the provider material. The library describes CRSP’s FIZ-to-CIZ methodology transition beginning with the January 2025 release. The live download can change. The commercial teaching package contains no provider archive or industry-return rows."
+    }
+  ]
+}

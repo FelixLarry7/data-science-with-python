@@ -1,0 +1,4 @@
+Source treatment,Rows,Distinct years,Mean growth (%)
+Four original records,4,4,3.975
+Duplicate the 2019 match,5,4,4.480
+Duplicate all four matches,8,4,3.975

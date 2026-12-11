@@ -1,0 +1,12 @@
+audit_item,records
+demographic_records,9254
+bp_records,8704
+interview_only,550
+examined,8704
+examined_under_18,3171
+examined_adults,5533
+adults_without_first,634
+adults_with_first_only,36
+paired_adults,4863
+paired_two_readings,133
+paired_three_readings,4730

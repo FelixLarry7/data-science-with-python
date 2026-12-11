@@ -1,0 +1,50 @@
+{
+  "id": "P03",
+  "title": "Borrower risk and calibration",
+  "question": "Can pre-decision borrower variables rank credit risk, and how sensitive is calibration to the target base rate? Use the corrected historical South German Credit sample.",
+  "description": "The three-input logistic model ranked noncompliant contracts above compliant contracts with a test AUC of 0.775 (95% stratified bootstrap interval 0.700–0.842). Independent sigmoid recalibration slightly worsened the test Brier score, from 0.1695 to 0.1709. For a hypothetical target with 5% noncompliance and a missed event costing four false alerts, the recalibrated policy cost 0.204 per loan versus 0.200 for flagging none. Historical discrimination alone gives a lender insufficient evidence for an operating threshold.",
+  "decision": "The three-input logistic model ranked noncompliant contracts above compliant contracts with a test AUC of 0.775 (95% stratified bootstrap interval 0.700–0.842). Independent sigmoid recalibration slightly worsened the test Brier score, from 0.1695 to 0.1709. For a hypothetical target with 5% noncompliance and a missed event costing four false alerts, the recalibrated policy cost 0.204 per loan versus 0.200 for flagging none. Historical discrimination alone gives a lender insufficient evidence for an operating threshold.",
+  "objectives": [
+    "Evaluate borrower ranking in a stratified holdout.",
+    "Recalculate calibration and error costs under an alternative deployment prevalence."
+  ],
+  "chapters": [
+    26,
+    21
+  ],
+  "status": "Corrected, licensed historical loan microdata analysed end to end",
+  "limit": "Historical German contracts support the stated held-out evaluation. Present applicants may have different risks, costs and data collection. Reweighted prevalence scenarios require the assumed transport conditions.",
+  "chart": {
+    "file": "score_performance.csv",
+    "label": "score",
+    "value": "brier",
+    "title": "Held-out probability loss on historical credits",
+    "unit": "Brier score",
+    "where": {},
+    "multiplier": 1,
+    "places": 4,
+    "low": null,
+    "high": null,
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "South German Credit, corrected record 522",
+      "provider": "UCI Machine Learning Repository",
+      "url": "https://doi.org/10.24432/C5X89F",
+      "conditions": "UCI specifies Creative Commons Attribution 4.0 International. Sharing and adaptation, including commercial use, require appropriate attribution, licence reference and identification of changes. The supplied archive is unmodified. The project documents model transformations and empirical outputs."
+    },
+    {
+      "title": "Attribution 4.0 International licence",
+      "provider": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "conditions": "The linked licence governs UCI's dataset. The preserved archived code table and data are attributed together in data/ATTRIBUTION.md."
+    },
+    {
+      "title": "South German Credit Data: Correcting a Widely Used Data Set, Report 4/2019",
+      "provider": "Ulrike Grömping, Beuth University of Applied Sciences Berlin",
+      "url": "https://www1.bht-berlin.de/FB_II/reports/Report-2019-004.pdf",
+      "conditions": "The correction report is cited and linked for the origin and interpretation of the codes. No copy of the report is distributed."
+    }
+  ]
+}

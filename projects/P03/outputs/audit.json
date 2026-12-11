@@ -1,0 +1,21 @@
+{
+  "source": "UCI South German Credit, record 522, DOI 10.24432/C5X89F, 2019",
+  "edition_archive": true,
+  "archive_sha256": "0b40d40eb7321693d559e247a556f88a6cc8df8489c3cb2ae084db7592584551",
+  "data_sha256": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+  "label": "kredit=0 (noncompliant)",
+  "units": "historical loans",
+  "missing_analysis_rows": 0,
+  "excluded_rows": 0,
+  "development_holdout_split_seed": 2601,
+  "calibration_split_seed": 2602,
+  "source_prior": 0.3,
+  "calibration_intercept": 0.2705583586532028,
+  "calibration_slope": 1.1807434438419606,
+  "strata_bootstraps": 2000,
+  "bootstrap_seed": 2604,
+  "auc_ci95": [
+    0.6998154761904761,
+    0.8416220238095237
+  ]
+}

@@ -1,0 +1,4 @@
+Target prior,Flags in 200 test records,Weighted policy cost,Cost of passing all
+0.05,20,0.204,0.200
+0.10,57,0.347,0.400
+0.30,114,0.495,1.200

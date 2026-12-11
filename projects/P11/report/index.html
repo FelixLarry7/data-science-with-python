@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beneficiary targeting under a budget · P11 · Data Science with Python</title><style>html{color:#1b333a;font:18px/1.5 Georgia,serif;background:#fff}
+body{max-width:48rem;margin:2rem auto;padding:0 1.25rem 2rem}
+header{border-bottom:2px solid #175b69;margin-bottom:1.4rem}
+h1,h2,dt,caption{font-family:system-ui,sans-serif}h1{font-size:2rem;line-height:1.15}
+h2{font-size:1.24rem;margin:1.55rem 0 .35rem}p{margin:.35rem 0 .8rem}
+a{color:#07546b;text-decoration:underline}a:focus-visible{outline:3px solid #ab4c14}
+figure{margin:1rem 0}img{width:100%;height:auto}figcaption{font-size:.92rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:1rem 0}
+caption{text-align:left;font-weight:600;margin:.5rem 0}th,td{padding:.35rem .55rem;border-bottom:1px solid #c9d4d7;text-align:right}
+th:first-child{text-align:left}thead th{background:#e1eded}header p,footer,small{font-family:system-ui,sans-serif;font-size:.89rem}
+@media(max-width:640px){html{font-size:16px}h1{font-size:1.7rem}body{padding:0 .75rem}.chart{overflow-x:auto}.chart img{min-width:545px}}</style></head><body>
+<header><p>MetricScholar Press · Data Science with Python · Project P11</p>
+<h1>Beneficiary targeting under a budget</h1><p>Felix Larry Essilfie, PhD · First edition</p></header><main>
+<h2>Research question</h2><p>At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy on GLSS7? Build the welfare label separately and use only pre-application features.</p>
+<h2>Decision</h2><p>With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.</p>
+<h2>Result</h2><figure><div class="chart"><img src="figure.svg" alt="Simulated urban exclusion at 30 appointments · percent of represented urban positives. Values appear in the table below."></div>
+<figcaption>Simulated urban exclusion at 30 appointments · percent of represented urban positives. <a href="figure-data.csv">Download the plotted values</a>.</figcaption></figure>
+<table><caption>Simulated urban exclusion at 30 appointments · percent of represented urban positives</caption><thead><tr><th scope="col">Group</th><th scope="col">Estimate</th></tr></thead><tbody><tr><th scope="row">learned</th><td>89.7</td></tr><tr><th scope="row">points</th><td>79.3</td></tr></tbody></table>
+<p><a href="../outputs/settlement_at_30.csv">Complete source table</a></p>
+<h2>Evidence and limits</h2><p>Executed, geographically blocked synthetic targeting comparison and appeals-capacity simulation. Ghana applicant and GLSS7 performance are unmeasured. The population, welfare labels, geography and operating costs are simulated. No Ghana household targeting accuracy or realised programme cost is estimated. An empirical validation requires independently observed authorised records.</p>
+<h2>Use this case</h2><ul><li>Construct and audit a geographically blocked, budget-constrained targeting comparison.</li><li>Assess exclusion, settlement disparities and the effect of reserving appeal places.</li></ul><h2>Analytical outputs</h2><ul><li><a href="../outputs/appeal_capacity_scenarios.csv">appeal_capacity_scenarios.csv</a></li><li><a href="../outputs/budget_comparison.csv">budget_comparison.csv</a></li><li><a href="../outputs/capstone_results.json">capstone_results.json</a></li><li><a href="../outputs/settlement_at_30.csv">settlement_at_30.csv</a></li></ul>
+<h2>Source records</h2><ul><li>Ghana Statistical Service · <a href="https://microdata.statsghana.gov.gh/index.php/catalog/97">Ghana Living Standard Survey (GLSS 7) 2017</a></li><li>World Bank · <a href="https://www.worldbank.org/en/topic/socialprotection/publication/a-new-look-at-old-dilemmas-revisiting-targeting-in-social-assistance">A New Look at Old Dilemmas: Revisiting Targeting in Social Assistance</a></li></ul></main><footer>MetricScholar · Advanced Data Science</footer></body></html>

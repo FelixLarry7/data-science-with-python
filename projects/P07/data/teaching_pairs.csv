@@ -1,0 +1,5 @@
+community,comparator_kg,improved_kg,comparator_gps_ha,improved_gps_ha,comparator_reported_ha,improved_reported_ha
+A,1000,1400,1,1,1,1.2
+B,1200,1300,1,1,1,1.0
+C,900,1500,1,1,1,1.5
+D,1100,900,1,1,1,0.9

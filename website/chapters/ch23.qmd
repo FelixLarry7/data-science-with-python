@@ -1,0 +1,65 @@
+---
+title: Chapter 23. Neural Networks, Deep Learning, and Contemporary Python Frameworks
+---
+
+Part VI · Printed pages 225–237
+
+Fit a small CPU neural network and a regularized baseline. Document the effect of regularization, stochastic optimization and training budgets.
+
+<div class="actions"><a href="../materials/chapters/23/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-23.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Calculate parameters and activation shapes.
+- Implement minibatch training and early stopping.
+- Derive a gradient with the chain rule.
+- Evaluate dropout, weight decay and data requirements.
+- Assess variability across independent training runs.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4 and 17–21. Derivatives, loss and validation. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 23.1 · Train a small network and restore its selected checkpoint
+
+<a href="../materials/chapters/23/listings/listing_23_1.py" download>Download listing 23.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+7 53 61 0.0180
+17 66 74 0.0158
+27 61 69 0.0197
+~~~
+
+### Listing 23.2 · Check reverse-mode differentiation by central differences
+
+<a href="../materials/chapters/23/listings/listing_23_2.py" download>Download listing 23.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+0.781589 0.682413 0.682413
+~~~
+
+### Listing 23.3 · Check a directional derivative using only forward losses
+
+<a href="../materials/chapters/23/listings/listing_23_3.py" download>Download listing 23.3 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+step 0.0100: forward 0.14555420, backward 0.14555334
+step 0.0010: forward 0.14555335, backward 0.14555334
+step 0.0001: forward 0.14555334, backward 0.14555334
+~~~
+
+## Apply the method
+
+Perturb a single parameter and a direction through parameter space. Compare the forward loss difference with the derivative supplied by the backward pass. Report the step used, the precision of the check and one source of disagreement unrelated to a coding error.
+
+<ul class="resource-list"><li><a href="../materials/chapters/23/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/23/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch23/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch22.html">Previous · Unsupervised learning</a><a href="../chapters/ch24.html">Next · Responsible machine learning</a></nav>

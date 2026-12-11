@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 174" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Office-based visits at a common age–sex distribution</title>
+<desc id="chart-desc">annual visits per working-age adult. Any private 6.04; Public only 6.19; Uninsured all year 1.53. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="174" fill="white"/>
+<path d="M 220.000 8 V 113" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">Any private</text>
+<path d="M 607.089 24 H 648.498 M 607.089 19 v 10 M 648.498 19 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="627.794" cy="24" r="5" fill="#143a42"/>
+<text class="val" x="699" y="29">6.04</text>
+<text text-anchor="end" x="208" y="67">Public only</text>
+<path d="M 590.616 62 H 685.000 M 590.616 57 v 10 M 685.000 57 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="637.808" cy="62" r="5" fill="#143a42"/>
+<text class="val" x="699" y="67">6.19</text>
+<text text-anchor="end" x="208" y="105">Uninsured all year</text>
+<path d="M 298.545 100 H 348.443 M 298.545 95 v 10 M 348.443 95 v 10" fill="none" stroke="#275666" stroke-width="2"/>
+<circle cx="323.494" cy="100" r="5" fill="#143a42"/>
+<text class="val" x="699" y="105">1.53</text>
+<path d="M 220 119 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="139">0.00</text>
+<text class="small" x="685" y="139" text-anchor="end">6.88</text>
+</svg>
