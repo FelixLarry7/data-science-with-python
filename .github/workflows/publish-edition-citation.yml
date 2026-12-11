@@ -1,0 +1,273 @@
+name: Publish the verified companion citation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-edition-citation.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    if: github.repository == 'FelixLarry7/data-science-with-python' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/v1.0.0
+          path: edition
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild the immutable baseline from its tagged sources
+        working-directory: edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python -m pip install uv==0.13.13
+          test "$(git rev-parse HEAD)" = "51734ac8adadf366a3dbabbf5c14a487abad5201"
+          uv sync --frozen
+          gh release download v1.0.0 --pattern data-science-with-python-companion-v1.0.0.zip --dir "$RUNNER_TEMP/release"
+          uv run --frozen python website/build_site.py --out "$RUNNER_TEMP/baseline" --archive "$RUNNER_TEMP/release/data-science-with-python-companion-v1.0.0.zip"
+      - name: Verify the deposit and enrich the reader citation
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/citation.py" <<'PYTHON'
+          """Stage a verified edition-specific citation locally. No external writes or credentials."""
+
+          import argparse
+          from hashlib import sha256
+          from html import escape
+          import json
+          from pathlib import Path
+          import re
+          import shutil
+          import tempfile
+          from urllib.parse import quote, urlsplit
+          from urllib.request import Request, urlopen
+          from zipfile import ZipFile
+
+          EDITION = {
+            "version": "1.0.0",
+            "repository": "https://github.com/FelixLarry7/data-science-with-python",
+            "website": "https://felixlarry7.github.io/data-science-with-python/",
+            "release": "https://github.com/FelixLarry7/data-science-with-python/releases/tag/v1.0.0",
+            "public_verification_utc": "2026-12-11T16:53:10Z",
+            "digests": {
+              "downloads/chapter-01.zip": "74ac0d2a16982fae988630514d08c576cb6147cc8d571f5c8a8f430ed960ae25",
+              "downloads/chapter-02.zip": "454ee12bfcf5c3405633561c8830c844e3a5e227a95636debbd9e127c7fca250",
+              "downloads/chapter-03.zip": "1e82f00a8617dd536282055ed29d83e856e2de64de4a5db2e6f0ab7adbd96a71",
+              "downloads/chapter-04.zip": "1fd0303285f0747d181594d869bd2efdd145e9aca1055f5285bee864de44f42d",
+              "downloads/chapter-05.zip": "a55cb98371a0fbf868ee5f3170051f509b9892ac9c4a537d768363bf1bbc006e",
+              "downloads/chapter-06.zip": "bd64bb0df3761482013fe09d0cac62faca082d10238f925b39668ca16008ad4f",
+              "downloads/chapter-07.zip": "26d3c53dba25ad4655f245a4350949beba1697bdcfa958c16c8e86cadd532653",
+              "downloads/chapter-08.zip": "14cdb75330694e26a83c2c30d239170d56bee9704e3bbd41b9891fa8215f3a05",
+              "downloads/chapter-09.zip": "99ad0bb270f49a09476d36b0aefeee51665b8757382d9575930af3a189219376",
+              "downloads/chapter-10.zip": "4d5c43c44168a4e3deeff664e065fd3802acc7862cebde529232b1e0d2d6f4bc",
+              "downloads/chapter-11.zip": "f748e14a1bd6f1a1182265e44e31256071f37713bd90f66ff507495ae813003c",
+              "downloads/chapter-12.zip": "8f2e31fb030168e22e98931c0f5f9d50919dec24702ea5cf293f696f795b57aa",
+              "downloads/chapter-13.zip": "394096e71cd8aeb9e05be5c3a7877c1097bebb5fd4680a51e3a24bd55f4c7244",
+              "downloads/chapter-14.zip": "40c47998f2829db29a853a6dca90457d55eb90a35054a275b5720e7b7bb3fe22",
+              "downloads/chapter-15.zip": "aded506d644c382636a11b30e5475218960b5f010ad8e5fdd03cccb1fb818b52",
+              "downloads/chapter-16.zip": "7c79c99e7189027f5b566429c66e93fe61407eeceb0775cd43faa76951b5bd80",
+              "downloads/chapter-17.zip": "20dd9136045fea676bafd1727a318d5e8cc3fe7285fbed388ad3760fe87d56a3",
+              "downloads/chapter-18.zip": "8b5787b58ed73c605d6d681f3e422874908032a64a5863168f347229ccda45de",
+              "downloads/chapter-19.zip": "26c14327d6d761c8d93591c3f3e0f315e0c0da8988a1ee4c86cc1e06423b455d",
+              "downloads/chapter-20.zip": "941d31dd7defe6b6d64df78b22898dbccc8d060f9c7f02ff3468f4a7eeed97c5",
+              "downloads/chapter-21.zip": "22bd8126cdf3bfdc616dcde946066cba28dbea29889c49977a49dac87bfd5e08",
+              "downloads/chapter-22.zip": "806917a6d2e3d03b39943754edc490e8440e3594a95742cf0885b61c15814c1d",
+              "downloads/chapter-23.zip": "965b687ac8d938fcbf1b39324c4a81d8d42a3c8d8b5d3a871148f06a578ec95a",
+              "downloads/chapter-24.zip": "18b7b8c18c3c5b88b82176022d3dd0691605bf6d22a7fe01a735d9b67ee59e73",
+              "downloads/chapter-25.zip": "0c95d1ddf01fd8e817f790b792fbdff939e7ffe1d12a7c6f5596d028a44be8a1",
+              "downloads/chapter-26.zip": "a7ad7b99024f42e44fc811002f33addbbaad33ecf036cfc0ab7be9f8ee000171",
+              "downloads/chapter-27.zip": "c697368e69abbefdf1da164c56f8a73356c85e3caa0a872fb99b9fc601ebdea0",
+              "downloads/chapter-28.zip": "5265518a3bbc8211dd8bc48da2c6a89155fa1136dd3c3e95f9968eed945ef11b",
+              "downloads/chapter-29.zip": "755ed6a3c5c51826f6d515cb72bfac076624ca709b80da3170c070acd156cbe2",
+              "downloads/chapter-30.zip": "1e0f124d1b02930588a869bd56488d9c286c99b5b8ca5d230d1466b9f31ac646",
+              "downloads/chapter-31.zip": "e6d7498fa45fbcd66a0aedf42986763feefa0fa7144590145024611b4e733b79",
+              "downloads/chapter-32.zip": "887b38852ce9a1ce6d6c7df6117f44e0e51cf92601112032f7ecc8df900baf6b",
+              "downloads/chapter-33.zip": "42b0bb63ae954851b643b10c5d003ccb5e1b0a214539e596bf6152573180bcfd",
+              "downloads/chapter-34.zip": "2888c9015dff4812db95e1b0625639e8e85ce40c72271c3f31c36e8b9352f4d9",
+              "downloads/data-science-with-python-companion-v1.0.0.zip": "3b619aeb24ef1d3d85dacbd98ff3b6c433500c7b75bda26d1eb63772c0152fdd",
+              "downloads/data-science-with-python-companion-v1.0.0.zip.sha256": "7e1133466835c4746990efd29f1f446e8a5609b2e6713d30114eaa35d4e269f6",
+              "downloads/project-p01.zip": "81584a4449fd5bca1b15f76cffe5ce4023e42d4b71bfe334948230f0f2efb845",
+              "downloads/project-p02.zip": "39cdfea9f2b5a3736f975a0b9cb6fadc1fe60a53f27d821bba7d771065a9db8c",
+              "downloads/project-p03.zip": "5131dadfe136fe6bbb0f908415bc98f8146fcf282c56efc564f39112bc613d91",
+              "downloads/project-p04.zip": "bcae3c99f3a10898efc32ea876c87403ddda7e5cc0e9b3b406ba51e400c67681",
+              "downloads/project-p05.zip": "71fe7d0e81a23d3baf29aa30f32488549454df15e20c41893d6a33656bd8604e",
+              "downloads/project-p06.zip": "b2966a3538e4361378a9fa02d0c93a5483365ef951a19833eb12e4851383263a",
+              "downloads/project-p07.zip": "960c1640bf844c1fa3802171393202a03f198468d645eaf90df983d96c025121",
+              "downloads/project-p08.zip": "11d6b2a54cdc77677075f1fa64087216275f4330924f846d86c774e9c34805c5",
+              "downloads/project-p09.zip": "cc58f8b7d84a9f54bed960fafeb7cc739acda679bc60dd041613ded52f99d923",
+              "downloads/project-p10.zip": "59b22f9938b4d66690e63c7092d161137412c13d7c2289629d9756d82c82a629",
+              "downloads/project-p11.zip": "bb93b8177e94c43b83e2ea6deb93f9aa6659ddb751203f088a4546fc1021bbad",
+              "downloads/project-p12.zip": "6f2c25ed87ed87470388d06f433adaaa04d59dee3c51f39421fbea79d77ab576",
+              "downloads/resource-checksums.csv": "f1b10eea036202652e00dd1bb7f3f3d555b6af0afaad27d807acf7af865b80b5"
+            }
+          }
+          ARCHIVE = "data-science-with-python-companion-v1.0.0.zip"
+          ARCHIVE_ROUTE = "downloads/" + ARCHIVE
+          CFF_PATH = "materials/CITATION.cff"
+          PENDING = " A version DOI is included in an edition citation after the corresponding archive record has been issued and verified."
+          SECTION = "citation.html#companion-software-and-teaching-materials"
+          EXAMPLE = "citation.html#cite-an-example"
+
+
+          def require(condition, message):
+              if not condition:
+                  raise ValueError(message)
+
+
+          def read_public(url):
+              request = Request(url, headers={"User-Agent": "MetricScholar-citation-verification/1.0"})
+              with urlopen(request, timeout=45) as response:
+                  require(response.status == 200, "The public record returned HTTP " + str(response.status))
+                  return response.geturl(), response.read()
+
+
+          def issued_doi(record_id):
+              require(re.fullmatch(r"[1-9][0-9]*", record_id), "Supply the issued numeric version record ID")
+              _, body = read_public(f"https://zenodo.org/api/records/{record_id}")
+              record = json.loads(body)
+              require(str(record["id"]) == record_id, "Zenodo returned a different record")
+              require(record.get("is_published", True) and not record.get("deletion_status", {}).get("is_deleted"),
+                      "The record is unpublished or deleted")
+              metadata = record["metadata"]
+              require(metadata.get("version", "").removeprefix("v") == EDITION["version"], "Zenodo version differs")
+              doi = record.get("doi") or record.get("pids", {}).get("doi", {}).get("identifier")
+              require(doi == "10.5281/zenodo." + record_id, "The issued DOI does not identify the supplied record")
+              parent = record.get("conceptdoi") or record.get("parent", {}).get("pids", {}).get("doi", {}).get("identifier")
+              require(parent and parent != doi, "Cannot distinguish the version DOI from the concept DOI")
+              files = record.get("files", [])
+              if isinstance(files, dict):
+                  files = files.get("entries", {}).values()
+              matches = [f for f in files if f.get("key") == ARCHIVE]
+              require(len(matches) == 1, "Zenodo does not list the uniquely named edition archive")
+              _, deposit = read_public(f"https://zenodo.org/records/{record_id}/files/{quote(ARCHIVE)}?download=1")
+              require(sha256(deposit).hexdigest() == EDITION["digests"][ARCHIVE_ROUTE],
+                      "The publicly downloadable Zenodo ZIP differs from the signed-out GitHub/Pages copy")
+              landing, _ = read_public("https://doi.org/" + doi)
+              destination = urlsplit(landing)
+              require(destination.scheme == "https" and destination.hostname in {"zenodo.org", "www.zenodo.org"}
+                      and destination.path.rstrip("/") in {"/records/" + record_id, "/record/" + record_id},
+                      "The version DOI does not resolve to the matching public Zenodo landing page")
+              return doi
+
+
+          def check_downloads(site):
+              published = EDITION["digests"]
+              found = {p.relative_to(site).as_posix() for p in (site / "downloads").iterdir() if p.is_file()}
+              require(found == set(published), "Download inventory differs from the 47 verified ZIPs and their registers")
+              for relative, expected in published.items():
+                  require(sha256((site / relative).read_bytes()).hexdigest() == expected,
+                          "Edition digest differs for " + relative)
+
+
+          def citation_changes(source, doi):
+              html = (source / "citation.html").read_text(encoding="utf-8")
+              index = json.loads((source / "search.json").read_text(encoding="utf-8"))
+              current = (source / CFF_PATH).read_text(encoding="utf-8")
+              preexisting = re.findall(r'^doi:\s*"?([^"\s]+)"?\s*$', current, re.MULTILINE)
+              require(not preexisting or preexisting == [doi], "The source already cites a different DOI")
+
+              resolver = "https://doi.org/" + doi
+              repository, website = EDITION["repository"], EDITION["website"]
+              safe = lambda value: escape(value, quote=True)
+              endpoint = " [Software and teaching materials]. MetricScholar Press Ltd."
+              citation_end = f'{endpoint} <a href="{safe(resolver)}">{safe(resolver)}</a></p>'
+              if citation_end not in html:
+                  require(html.count(endpoint + "</p>") == 1, "The expected Quarto edition citation is missing or ambiguous")
+                  html = html.replace(endpoint + "</p>", citation_end, 1)
+              resources = '<ul class="resource-list">'
+              start = '<section id="companion-software-and-teaching-materials"'
+              a, b = html.index(start), html.index("</section>", html.index(start))
+              section = html[a:b]
+              links = (f'<p class="edition-locations"><a href="{safe(repository)}">Source repository</a>'
+                       f' · <a href="{safe(website)}">Companion website</a></p>\n')
+              if links not in section:
+                  require(section.count(resources) == 1, "The edition citation resource list is missing or ambiguous")
+                  section = section.replace(resources, links + resources, 1)
+                  html = html[:a] + section + html[b:]
+              html = html.replace(PENDING, "")
+
+              accepted = {entry["href"]: entry for entry in index if entry["href"] in {SECTION, EXAMPLE}}
+              require(len(accepted) == 2, "The Quarto citation search entries are missing")
+              text = accepted[SECTION]["text"]
+              if resolver not in text:
+                  require(text.count(endpoint) == 1, "The indexed edition citation is missing")
+                  accepted[SECTION]["text"] = text.replace(endpoint, endpoint + " " + resolver +
+                                                            "\nSource repository: " + repository +
+                                                            "\nCompanion website: " + website)
+              accepted[EXAMPLE]["text"] = accepted[EXAMPLE]["text"].replace(PENDING, "")
+
+              with ZipFile(source / ARCHIVE_ROUTE) as archive:
+                  base = archive.read("CITATION.cff").decode("utf-8").rstrip()
+              require(not re.search(r"^(doi|repository-code|url):", base, re.MULTILINE), "Unexpected citation in immutable archive")
+              cff = base + "\n" + "".join(f"{key}: {json.dumps(value)}\n" for key, value in
+                                           [("doi", doi), ("repository-code", repository), ("url", website)])
+              return {"citation.html": html, CFF_PATH: cff, "search.json": json.dumps(index, ensure_ascii=False, indent=2) + "\n"}
+
+
+          def stage(source, out, doi):
+              require(source.is_dir() and not out.is_relative_to(source) and not source.is_relative_to(out),
+                      "Choose separate source and output directories")
+              check_downloads(source)
+              changes = citation_changes(source, doi)
+              out.parent.mkdir(parents=True, exist_ok=True)
+              if out.exists():
+                  check_downloads(out)
+                  require(all((out / name).read_text(encoding="utf-8") == body for name, body in changes.items()),
+                          "Output directory exists and contains a different staging result")
+                  return
+              with tempfile.TemporaryDirectory(dir=out.parent, prefix=".citation-stage-") as tmp:
+                  copy = Path(tmp) / "site"
+                  shutil.copytree(source, copy)
+                  for name, text in changes.items():
+                      (copy / name).write_text(text, encoding="utf-8")
+                  check_downloads(copy)
+                  copy.rename(out)
+
+
+          def main():
+              parser = argparse.ArgumentParser(description=__doc__)
+              parser.add_argument("--record-id", required=True, help="Issued public Zenodo version record identifier")
+              parser.add_argument("--site", required=True, type=Path, help="Complete rendered site for the verified edition")
+              parser.add_argument("--out", required=True, type=Path, help="New local staging directory")
+              args = parser.parse_args()
+              doi = issued_doi(args.record_id)
+              stage(args.site.resolve(), args.out.resolve(), doi)
+              print(f"Staged {doi}; the 47 ZIPs and both checksum registers retain their verified bytes.")
+
+
+          if __name__ == "__main__":
+              main()
+          PYTHON
+          for delay in 0 20 40; do
+            sleep "$delay"
+            if python "$RUNNER_TEMP/citation.py" --record-id 25098467 --site "$RUNNER_TEMP/baseline" --out "$RUNNER_TEMP/site"; then
+              exit 0
+            fi
+          done
+          exit 1
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+  publish:
+    needs: stage
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
