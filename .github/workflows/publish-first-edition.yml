@@ -1,0 +1,99 @@
+name: Publish the verified first edition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-first-edition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'FelixLarry7/data-science-with-python' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify the transferred Git objects
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git rev-parse --verify -q refs/tags/v1.0.0 >/dev/null; then
+            test "$(git rev-parse 'v1.0.0^{commit}')" = 51734ac8adadf366a3dbabbf5c14a487abad5201
+          elif test -f companion-history.bundle; then
+            cp companion-history.bundle "$RUNNER_TEMP/edition.bundle"
+          else
+            base64 --decode companion-history.bundle.b64 > "$RUNNER_TEMP/edition.bundle"
+          fi
+          if test -f "$RUNNER_TEMP/edition.bundle"; then
+            echo "8a9cd293d584a7b92458b98123c32e3043657c43a0f7f6dd5976dc25c524cf5b  $RUNNER_TEMP/edition.bundle" | sha256sum --check
+            git bundle verify "$RUNNER_TEMP/edition.bundle"
+            git fetch "$RUNNER_TEMP/edition.bundle" refs/tags/v1.0.0:refs/tags/v1.0.0
+          fi
+          test "$(git cat-file -t v1.0.0)" = tag
+          test "$(git rev-parse 'v1.0.0^{commit}')" = 51734ac8adadf366a3dbabbf5c14a487abad5201
+          git worktree add --detach "$RUNNER_TEMP/edition" v1.0.0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the source and reader site
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/edition"
+          python -m pip install uv==0.13.13
+          uv sync --frozen
+          uv run python scripts/validate_release.py
+          uv run pytest -q
+          uv run python scripts/package_release.py --out "$RUNNER_TEMP/dist/data-science-with-python-companion-v1.0.0.zip"
+          cd "$RUNNER_TEMP/dist"
+          echo '3b619aeb24ef1d3d85dacbd98ff3b6c433500c7b75bda26d1eb63772c0152fdd  data-science-with-python-companion-v1.0.0.zip' | sha256sum --check
+          cd "$RUNNER_TEMP/edition"
+          uv run python website/build_site.py --out "$RUNNER_TEMP/site" --archive "$RUNNER_TEMP/dist/data-science-with-python-companion-v1.0.0.zip"
+      - name: Publish the original annotated tag and release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git push origin refs/tags/v1.0.0:refs/tags/v1.0.0
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            mkdir -p "$RUNNER_TEMP/previous"
+            gh release download v1.0.0 --pattern 'data-science-with-python-companion-v1.0.0.zip*' --dir "$RUNNER_TEMP/previous"
+            for f in "$RUNNER_TEMP"/dist/*; do cmp "$f" "$RUNNER_TEMP/previous/$(basename "$f")"; done
+          else
+            gh release create v1.0.0 "$RUNNER_TEMP"/dist/* --verify-tag --title 'Data Science with Python · First-edition companion 1.0.0' --notes 'Verified resources for all 34 chapters and 12 projects. The original companion is free to download and use in the classroom. All other rights are reserved. Individual source notices govern third-party assets.'
+          fi
+      - name: Make the teaching materials available on the default branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          current="$(git rev-parse HEAD)"
+          target="$(git rev-parse 'v1.0.0^{commit}')"
+          if ! git merge-base --is-ancestor "$target" "$current"; then
+            git read-tree "$target^{tree}"
+            git show "$current:.github/workflows/publish-first-edition.yml" | git hash-object -w --stdin > "$RUNNER_TEMP/workflow-blob"
+            git update-index --add --cacheinfo "100644,$(cat "$RUNNER_TEMP/workflow-blob"),.github/workflows/publish-first-edition.yml"
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            next="$(git write-tree | xargs -I TREE git commit-tree TREE -p "$current" -p "$target" -m 'Publish the verified first-edition companion')"
+            git push origin "$next:refs/heads/main"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    runs-on: ubuntu-latest
+    needs: publish
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages
