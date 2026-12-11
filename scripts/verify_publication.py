@@ -44,6 +44,34 @@ def match_metadata(record, doi):
     if not custom or not all(word in (terms + " " + description) for word in ("download", "classroom", "reserved")):
         raise ValueError("The deposited record must identify the publisher’s custom terms and reserved rights.")
 
+def publication_metadata(record, doi, number):
+    """Resolve custom licence terms omitted by Zenodo's legacy JSON representation."""
+    legacy_metadata = record["metadata"]
+    if legacy_metadata.get("rights") or legacy_metadata.get("license"):
+        match_metadata(record, doi)
+        return "Zenodo record API"
+
+    url = "https://zenodo.org/records/" + number + "/export/json"
+    modern = json.loads(read(url))
+    if not modern.get("is_published") or modern.get("is_draft"):
+        raise ValueError("The Zenodo export is not a public version record.")
+    if str(modern["id"]) != number or str(record["id"]) != number:
+        raise ValueError("The two Zenodo representations identify different records.")
+    if modern.get("parent", {}).get("pids", {}).get("doi", {}).get("identifier") == doi:
+        raise ValueError("A concept DOI cannot identify this edition.")
+    match_metadata(modern, doi)
+    for key in ("title", "version"):
+        if modern["metadata"][key] != legacy_metadata[key]:
+            raise ValueError("The Zenodo records disagree on " + key)
+    legacy_files = {f["key"]: (f["size"], f["checksum"]) for f in record["files"]}
+    modern_files = {f["key"]: (f["size"], f["checksum"]) for f in modern["files"]["entries"].values()}
+    if modern_files != legacy_files:
+        raise ValueError("The Zenodo records disagree on the deposited files.")
+    # Check legacy DOI, author and edition independently using the agreed public rights record.
+    joined = dict(record, metadata=dict(legacy_metadata, rights=modern["metadata"]["rights"]))
+    match_metadata(joined, doi)
+    return url
+
 def observe(site,doi,source):
     if not site.startswith("https://"):raise ValueError("An actual HTTPS edition landing URL is required.")
     found=re.fullmatch(r"10\.5281/zenodo\.(\d+)",doi,re.I)
@@ -54,12 +82,13 @@ def observe(site,doi,source):
     direct=urllib.parse.urljoin(endpoint,"downloads/"+ZIPNAME)
     if read(direct)!=raw:raise ValueError("Pages ZIP digest differs from the tagged release.")
     record=json.loads(read("https://zenodo.org/api/records/"+found.group(1)))
-    match_metadata(record,doi)
+    rights_record=publication_metadata(record,doi,found.group(1))
     candidates=[e for e in record.get("files",[]) if e["key"].lower().endswith(".zip")]
     for item in candidates:
-        try:agreement=match_archive(raw,read(item["links"].get("content") or item["links"]["self"]))
+        deposited=read(item["links"].get("content") or item["links"]["self"])
+        try:agreement=match_archive(raw,deposited)
         except (ValueError,zipfile.BadZipFile):continue
-        return dict(site=endpoint,version_doi=doi,record=record.get("id"),file=item["key"],agreement=agreement,source_sha256=hashlib.sha256(raw).hexdigest())
+        return dict(site=endpoint,version_doi=doi,record=record.get("id"),file=item["key"],agreement=agreement,rights_evidence=rights_record,deposited_bytes=len(deposited),deposited_sha256=hashlib.sha256(deposited).hexdigest(),source_sha256=hashlib.sha256(raw).hexdigest())
     raise ValueError("No deposited ZIP matched this edition.")
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--site",required=True);p.add_argument("--doi",required=True);p.add_argument("--source-zip",type=Path,required=True);p.add_argument("--out",type=Path)
