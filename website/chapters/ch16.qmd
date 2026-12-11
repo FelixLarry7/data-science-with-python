@@ -1,0 +1,47 @@
+---
+title: Chapter 16. Time-Series Analysis, Forecasting, and Model Evaluation
+---
+
+Part IV · Printed pages 153–163
+
+Build a forecasting exercise around a dated data vintage. Benchmark a fitted forecast against the information a forecaster actually held at each origin.
+
+<div class="actions"><a href="../materials/chapters/16/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-16.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Diagnose trend, seasonality, autocorrelation and breaks.
+- Implement naive and seasonal-naive benchmarks.
+- Derive a one-step autoregressive forecast and error.
+- Compare ARIMA or dynamic regression with baselines.
+- Evaluate revision risk and performance instability.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 9–14. Regression, autocorrelation and ordered data. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 16.1 · Compare forecasts at identical expanding origins
+
+<a href="../materials/chapters/16/listings/listing_16_1.py" download>Download listing 16.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+1 28 [0.4464 0.4309 0.399  0.9643]
+4 28 [0.6058 0.5373 0.5298 0.9286]
+~~~
+
+## Apply the method
+
+Keep a ledger with forecast origin, horizon, information cutoff, prediction and realised outcome. Align the two models on identical origin–horizon pairs and explain how adjacent errors might share observations.
+
+<ul class="resource-list"><li><a href="../materials/chapters/16/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/16/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch16/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P01 · Ghana macroeconomic forecast](../projects/p01.qmd)
+- [P04 · Investment risk through time](../projects/p04.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch15.html">Previous · Causal inference</a><a href="../chapters/ch17.html">Next · Statistical learning</a></nav>

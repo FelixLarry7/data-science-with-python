@@ -1,0 +1,20 @@
+{
+  "alpha": 3.148297466,
+  "mean": 5.65352873,
+  "variance": 129.768208118,
+  "observed_zero": 0.321475721,
+  "poisson_zero": 0.034278969,
+  "nb_zero": 0.413776354,
+  "two_part_zero": 0.321475721,
+  "source": "AHRQ MEPS HC-243, 2022 full-year consolidated, August 2024",
+  "input_sha256": {
+    "h243dta.zip": "7fc534de09eff5fd81facb74d61511d322ebe8bc45af7b75441204fcaf9fb454"
+  },
+  "design_strata": 105,
+  "design_psus": 364,
+  "df": 259,
+  "direct_private_minus_uninsured_se_taylor": 0.232982853,
+  "direct_private_minus_uninsured_se_jackknife": 0.233676614,
+  "sampling": "Annual positive-weight survey domain; descriptive case-mix standardization",
+  "interpretation": "Descriptive margins; cover was measured across the same year as visits."
+}

@@ -1,0 +1,38 @@
+Web component notices
+Data Science with Python, first edition
+
+The rendered web pages include the following components from Quarto. Retain
+their notices with copies of the pages and web assets. The publisher licence
+applies to the original authored teaching materials. Font notices are located
+in the neighbouring fonts directory.
+
+Quarto 1.8.27. Posit Software, PBC. See quarto-COPYRIGHT.txt.
+https://github.com/quarto-dev/quarto-cli
+
+Bootstrap CSS and JavaScript 5.3.1. See bootstrap-LICENSE.txt.
+https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.1.tgz
+
+Bootstrap Icons CSS and font 1.13.1. See bootstrap-icons-LICENSE.txt.
+https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.1.tgz
+
+clipboard.js 2.0.11. See clipboard-LICENSE.txt.
+https://registry.npmjs.org/clipboard/-/clipboard-2.0.11.tgz
+
+AnchorJS 5.0.0. See anchor-js-LICENSE.txt.
+https://registry.npmjs.org/anchor-js/-/anchor-js-5.0.0.tgz
+
+Popper 2.11.7. See popperjs-core-LICENSE.txt.
+https://registry.npmjs.org/@popperjs/core/-/core-2.11.7.tgz
+
+headroom.js 0.12.0. See headroom.js-LICENSE.txt.
+https://registry.npmjs.org/headroom.js/-/headroom.js-0.12.0.tgz
+
+Algolia Autocomplete 1.19.1. See algolia-autocomplete-js-LICENSE.txt.
+https://registry.npmjs.org/@algolia/autocomplete-js/-/autocomplete-js-1.19.1.tgz
+
+Fuse.js 6.6.2. See fuse.js-LICENSE.txt.
+https://registry.npmjs.org/fuse.js/-/fuse.js-6.6.2.tgz
+
+Tippy.js 6.3.7. See tippy.js-LICENSE.txt.
+https://registry.npmjs.org/tippy.js/-/tippy.js-6.3.7.tgz
+

@@ -1,0 +1,8 @@
+Project,Field,Meaning or units,Construction and missingness
+P11,"area, rural",Artificial geography and settlement flags,One area contains twenty households. Labels create geographic blocks and test subgroups; neither administrative map nor Ghanaian location is used.
+P11,"crowd, roof, walk","Constructed crowding count, binary roof indicator and walking time in minutes",Predetermined predictors in the teaching generator. The test-set perturbation adds 15 minutes uniformly.
+P11,poor,Artificial binary reference condition,Generated separately by a Bernoulli draw using observable characteristics plus a latent area shock. No observed Ghanaian poverty indicator is represented.
+P11,weight,Hypothetical represented household mass,"Alternates between 1 and 1.5. Used for training, validation and performance; never used to fractionalise appointment slots."
+P11,"capacity, reserved",Total integer assessment places and places accessible through a request,"Capacity is 18, 30 or 42; reserve is 0, 3 or 6. A reserved place reduces initial direct appointments by one."
+P11,"coverage, exclusion, inclusion","Weighted TP/(TP+FN), FN/(TP+FN) and FP/(TP+FP)",Rates in capstone output are fractions. Printed tables show percentages. No individual predictions or ranks are exported.
+P11,"requests, appeal_appointments, waiting_requests","Unweighted counts of simulated requests, allocated appointments and requests left without an appointment in that round",A separate fixed random stream sets potential filings and lottery order. A request records no claim about an actual appeal or its adjudication.

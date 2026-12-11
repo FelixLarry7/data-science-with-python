@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 525" width="940" height="525" role="img" aria-labelledby="title desc">
+  <title id="title">Ghana LEAP 1000 eligibility and follow-up</title>
+  <desc id="desc">Baseline resources influence the proxy means score and later consumption. Conditional on categorical eligibility, crossing the poverty-score threshold changes the programme offer. The offer can change receipt of cash and health insurance, then 2017 consumption. Baseline circumstances and later welfare may affect whether a second interview is observed. No plotted quantity estimates a threshold effect.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#344756"/></marker>
+    <marker id="maybe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#697582"/></marker>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#102837}.head{font-size:26px;font-weight:700}.sub{font-size:17px}.node{font-size:18px;font-weight:700}.small{font-size:14px}.flow{fill:none;stroke:#344756;stroke-width:2.6;marker-end:url(#arrow)}.select{fill:none;stroke:#697582;stroke-width:2.2;stroke-dasharray:7 5;marker-end:url(#maybe)}.box{fill:#f2f5f7;stroke:#566a77;stroke-width:1.6}.treatment{fill:#e6f2ef;stroke:#286253;stroke-width:2}</style>
+  </defs>
+  <rect x="0" y="0" width="940" height="525" fill="#fff"/>
+  <text x="28" y="40" class="head">Ghana LEAP 1000 eligibility and follow-up</text>
+  <text x="28" y="70" class="sub">2015 applicants in the five evaluation districts who met the pregnancy or infant criterion</text>
+  <rect x="28" y="105" width="230" height="81" rx="5" class="box"/>
+  <text x="143" y="139" text-anchor="middle" class="node">Baseline resources</text>
+  <text x="143" y="164" text-anchor="middle" class="small">Household characteristics</text>
+  <rect x="353" y="105" width="230" height="81" rx="5" class="box"/>
+  <text x="468" y="139" text-anchor="middle" class="node">Pre-intake score S</text>
+  <text x="468" y="164" text-anchor="middle" class="small">Lower score qualifies</text>
+  <rect x="679" y="105" width="230" height="81" rx="5" class="treatment"/>
+  <text x="794" y="139" text-anchor="middle" class="node">Eligibility offer Z</text>
+  <text x="794" y="164" text-anchor="middle" class="small">Exposure of interest</text>
+  <rect x="679" y="278" width="230" height="81" rx="5" class="treatment"/>
+  <text x="794" y="312" text-anchor="middle" class="node">Package receipt D</text>
+  <text x="794" y="337" text-anchor="middle" class="small">Cash and insurance access</text>
+  <rect x="353" y="278" width="230" height="81" rx="5" class="box"/>
+  <text x="468" y="312" text-anchor="middle" class="node">Real consumption Y</text>
+  <text x="468" y="337" text-anchor="middle" class="small">2017 monthly GH¢ per AE</text>
+  <rect x="28" y="278" width="230" height="81" rx="5" class="box"/>
+  <text x="143" y="312" text-anchor="middle" class="node">Follow-up observed R</text>
+  <text x="143" y="337" text-anchor="middle" class="small">Selection into measurement</text>
+  <path class="flow" d="M258 145H344"/>
+  <path class="flow" d="M583 145H670"/>
+  <path class="flow" d="M794 186V270"/>
+  <path class="flow" d="M679 318H592"/>
+  <path class="flow" d="M245 186L380 270"/>
+  <path class="select" d="M353 318H266"/>
+  <path class="select" d="M143 186V270"/>
+  <path d="M28 390H909" stroke="#a9b6bd" stroke-width="1"/>
+  <text x="28" y="421" class="sub">The local offer effect compares the two one-sided 2017 outcome limits at the score boundary.</text>
+  <text x="28" y="452" class="sub">The published two-wave analysis compares changes across the sampled eligibility groups.</text>
+  <text x="28" y="482" class="small">Dashed arrows mark possible selection mechanisms. AE = adult equivalent. Original diagram based on the 2016 and 2018 evaluation reports.</text>
+</svg>

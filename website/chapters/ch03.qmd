@@ -1,0 +1,51 @@
+---
+title: Chapter 3. Advanced Python Programming and Research Software Engineering
+---
+
+Part I · Printed pages 20–28
+
+Refactor a survey cleaner so a collaborator can test transformations separately and diagnose changes in the analytical sample.
+
+<div class="actions"><a href="../materials/chapters/03/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-03.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define typed inputs, outputs and failure conditions.
+- Implement a function that preserves raw observations.
+- Compare the cost of repeated scans and keyed lookup.
+- Diagnose why a duplicate key changes an aggregate.
+- Evaluate whether a fresh project can call the module.
+
+## Work through the laboratory
+
+**Preparation.** Chapter 2. Functions, modules and basic file handling. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 3.1 · Protect the original interview when deriving a rate
+
+<a href="../materials/chapters/03/listings/listing_3_1.py" download>Download listing 3.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[('A', '20'), ('B', '10')]
+~~~
+
+### Listing 3.2 · Detect an accidental change of linkage grain
+
+<a href="../materials/chapters/03/listings/listing_3_2.py" download>Download listing 3.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+110 70 2
+~~~
+
+## Apply the method
+
+Use two small files with one repeated identifier in each. Predict the number of linked rows on paper before running a join. Include one test that would catch a wrong match even if the output row count stayed the same.
+
+<ul class="resource-list"><li><a href="../materials/chapters/03/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/03/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch03/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch02.html">Previous · Python fundamentals</a><a href="../chapters/ch04.html">Next · Numerical computing</a></nav>

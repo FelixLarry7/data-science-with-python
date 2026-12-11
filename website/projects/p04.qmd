@@ -1,0 +1,36 @@
+---
+title: P04 · Investment risk through time
+---
+
+How well do rolling historical risk estimates anticipate subsequent portfolio losses? Use dated monthly value-weighted industry portfolio returns from Kenneth French’s Data Library.
+
+<div class="actions"><a href="../materials/projects/P04/report/index.html">Read the generated report</a><a href="../downloads/project-p04.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Across 300 one-month forecasts, portfolio losses exceeded historical 95% value at risk 25 times (8.33%) and the Gaussian benchmark 27 times (9.00%). Historical value at risk produced the lower mean quantile loss, 0.005666 versus 0.005708 in decimal-return units, but only two fewer exceedances. Neither series supports treating its estimated cutoff as a hard monthly loss limit. The results describe one fixed US research portfolio and one archived return vintage.
+
+Kenneth R. French’s Five Industry Portfolios file supplies monthly value-weighted returns for consumer, manufacturing, high-technology, health and other US equity industries. The provider assigns eligible NYSE, AMEX and NASDAQ stocks to industries at the end of June using SIC classifications and calculates returns from July through the following June. The privately acquired edition archive identifies the September 2026 CRSP database, with 1,203 months from July 1926 to September 2026. The analysis selects the 360 consecutive months from January 1995 through December 2024, excluding 843 months outside the predeclared period. No selected month or industry value is missing. The first 60 months initialise the forecasts. The following 300 months, January 2000–December 2024, comprise the evaluation sample.
+
+## Evidence and limits
+
+**What is available.** Original empirical backtest of a reader-acquired returns archive. The distributed default reprocesses original diagnostic aggregates.
+
+The historical rolling-forecast and uncertainty objectives are met for the September 2026 archive and specified portfolio. The retrospective series may include corrections unavailable in real time. There is no genuine historical-vintage reconstruction and no national, household-portfolio or future-loss inference. Raw-provider access is required to refit the forecasts, alter industry weights or investigate event dates with actual returns.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P04
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P04/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P04/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P04/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P04/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P04/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P04/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P04/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P04/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P04/outputs/audit.json" download>audit.json</a></li><li><a href="../materials/projects/P04/outputs/backtest_metrics.csv" download>backtest_metrics.csv</a></li><li><a href="../materials/projects/P04/outputs/five_year_periods.csv" download>five_year_periods.csv</a></li><li><a href="../materials/projects/P04/outputs/time_block_intervals.csv" download>time_block_intervals.csv</a></li><li><a href="../materials/projects/P04/outputs/window_tail_uncertainty.csv" download>window_tail_uncertainty.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 26 · Finance and banking](../chapters/ch26.qmd)
+- [Chapter 16 · Forecasting](../chapters/ch16.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

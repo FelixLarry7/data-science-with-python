@@ -1,0 +1,57 @@
+---
+title: Chapter 10. Sampling Theory, Estimation, and Sampling Distributions
+---
+
+Part III · Printed pages 86–96
+
+Estimate a poverty proportion under simple and clustered designs. Preserve sampling weights, strata and primary sampling units through the variance stage.
+
+<div class="actions"><a href="../materials/chapters/10/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-10.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish target, frame and observed sample.
+- Implement a weighted ratio estimator.
+- Derive the variance of an independent sample mean.
+- Compare cluster-aware and naive intervals.
+- Interpret bias, precision and interval coverage.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4 and 9. Probability, expectation and simulation. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 10.1 · Enumerate eight unequal-probability samples
+
+<a href="../materials/chapters/10/listings/listing_10_1.py" download>Download listing 10.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Target 0.6667, expected raw mean 0.6250
+~~~
+
+### Listing 10.2 · Enumerate possible samples before estimating design uncertainty
+
+<a href="../materials/chapters/10/listings/listing_10_2.py" download>Download listing 10.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Pair estimates: [30, 30, 40]
+Design mean, variance, diagonal: 32 16 200
+~~~
+
+## Apply the method
+
+For the clinic example, submit all possible pair totals and their probabilities. Withhold the unsampled clinic count from your data analyst, then identify which quantities the analyst could still estimate given only the documented design.
+
+<ul class="resource-list"><li><a href="../materials/chapters/10/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/10/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch10/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P02 · Household poverty and welfare](../projects/p02.qmd)
+- [P05 · Population blood pressure](../projects/p05.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch09.html">Previous · Probability</a><a href="../chapters/ch11.html">Next · Hypothesis testing</a></nav>

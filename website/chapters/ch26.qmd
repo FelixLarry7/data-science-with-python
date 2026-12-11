@@ -1,0 +1,48 @@
+---
+title: Chapter 26. Data Science Applications in Finance, Banking, and Investment Analysis
+---
+
+Part VII · Printed pages 263–274
+
+Pair a historical borrower-risk study with a rolling investment-risk exercise. Make decision time, sample selection and return conventions explicit.
+
+<div class="actions"><a href="../materials/chapters/26/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-26.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Specify a credit event and an investment loss horizon.
+- Fit and calibrate an application-time model.
+- Estimate volatility, a loss quantile and expected shortfall.
+- Assess decision loss and tail exceedance behavior.
+- Evaluate transportability of an older borrower sample.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 13–14, 16 and 19–21. Returns, losses and probabilities. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 26.1 · Transport a probability and calculate an illustrative flag threshold
+
+<a href="../materials/chapters/26/listings/listing_26_1.py" download>Download listing 26.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+0.05 0.109 False
+0.10 0.206 True
+0.30 0.500 True
+~~~
+
+## Apply the method
+
+Retain a chronology of each forecast threshold and realised loss. Report the number of violations and the distribution of their timing. Distinguish a low average loss from evidence that losses are limited in the tail.
+
+<ul class="resource-list"><li><a href="../materials/chapters/26/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/26/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch26/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P03 · Borrower risk and calibration](../projects/p03.qmd)
+- [P04 · Investment risk through time](../projects/p04.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch25.html">Previous · Development economics</a><a href="../chapters/ch27.html">Next · Public health</a></nav>

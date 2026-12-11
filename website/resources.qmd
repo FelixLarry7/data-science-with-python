@@ -1,0 +1,21 @@
+---
+title: Data and evidence
+---
+
+The companion distinguishes survey records, published summaries and constructed teaching examples. A script can reproduce a calculation only for the data and population it receives.
+
+## Evidence by project
+
+The [project directory](projects.qmd) describes each target population, the available evidence and the remaining access limits. Five projects have original estimands requiring additional permissions or data.
+
+- [P02 · Household poverty](projects/p02.qmd) combines published Ghanaian estimates with a constructed threshold exercise. Household-level reconstructions require authorised welfare, weight and design variables.
+- [P07 · Crop productivity](projects/p07.qmd) requires linked plot, agricultural input and harvest records for the original Nigerian farmer comparison.
+- [P08 · Food hardship](projects/p08.qmd) distinguishes public round-level information from weighted estimates requiring the household telephone records and design details.
+- [P11 · Beneficiary targeting](projects/p11.qmd) uses a constructed population to examine allocation. A Ghana population targeting claim requires independently observed welfare and authorised household inputs.
+- [P12 · Programme evaluation](projects/p12.qmd) distinguishes published Ghana comparisons and the unexecuted Ghana threshold analysis from the separate Mexican PROGRESA reconstruction.
+
+## Source and verification registers
+
+<ul class="resource-list"><li><a href="materials/data/metadata/source-rights.csv" download>Source and rights records (CSV)</a></li><li><a href="materials/data/metadata/project-evidence.csv" download>Evidence by project (CSV)</a></li><li><a href="materials/reproducibility/exhibits.csv" download>Manuscript exhibit crosswalk (CSV)</a></li></ul>
+
+The individual project pages link to provider notes and variable dictionaries. MetricScholar’s original companion code, notebooks and teaching materials are available for free download and classroom use. All other rights are reserved. Third-party data, fonts and software carry their own terms and attribution notices. [Read the companion licence](materials/LICENSE.txt) and [third-party website notices](assets/notices/index.txt).

@@ -1,0 +1,8 @@
+Project,Field,Meaning or units,Construction and missingness
+P07,"hhid, plotid, cropcode","Household, plot and crop linkage; maize code 1080",Unique crop key required at both visits; never match on plot number alone.
+P07,s11fq2a / s11fq1,Pure-stand status and percentage of plot planted with crop,Require pure stand (1) and percentage 100 for the crop-specific area estimand.
+P07,s11fq3b / s11fq3aa,Seed type / conditional certification,"Improved=1, traditional=2; certification yes=1, no=2 and unknown=−98. Preserve routing."
+P07,"sa3iq6i, sa3iq6ii, sa3iq6_2, sa3iq6_conv","Harvest quantity, physical unit, condition and conversion factor",Use completed shelled maize; convert direct kg/g or verified packaged units. Deferred crops stay missing.
+P07,"s11aq4a, s11aq4c","GPS status and plot area, square metres","Use a positive reading with GPS=yes and divide by 10,000."
+P07,s11aq4aa / s11aq4b,Reported area and its unit,"Convert positive acre, hectare and square-metre readings. Local units require verified conversions."
+P07,"wt_wave4, strata, cluster",Cross-section household weight; survey stratum and primary sampling unit,Hold household design record unique and retain out-of-domain PSUs in variance calculation.

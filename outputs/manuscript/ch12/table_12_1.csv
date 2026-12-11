@@ -1,0 +1,6 @@
+Quantity,Baseline model result,Interpretation
+Posterior mean of uptake,0.2667,Parameter summary
+Posterior standard deviation,0.0794,Parameter uncertainty
+Probability uptake exceeds 0.30,0.3214,Posterior tail area
+Probability 6 or more of 10 attend,0.0481,Future session tail
+Expected count among 10,2.6667,Predictive mean

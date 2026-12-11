@@ -1,0 +1,36 @@
+---
+title: P12 · Ghana LEAP 1000 policy evaluation
+---
+
+What is the local effect of crossing the documented eligibility-score threshold on a prespecified household outcome? Start from the 2015 and 2017 LEAP 1000 guides and authorized files.
+
+<div class="actions"><a href="../materials/projects/P12/report/index.html">Read the generated report</a><a href="../downloads/project-p12.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+The Ghana evaluation team estimated that assigned households’ monthly real consumption fell GH¢8.466 less per adult equivalent than in the comparison group from 2015 to 2017 (community-clustered SE 2.90). Public group means support a descriptive difference of GH¢8.522; the local effect at the Ghana eligibility boundary remains unestimated. In a separate, independently calculated Mexican comparison, early PROGRESA villages had 2.98 percentage points higher school enrolment in October 1998 than delayed villages (95% cluster interval 0.68–5.28). The populations, treatments, outcomes and identifying designs differ.
+
+The evaluation covered 2015 and 2017. A frame of 8,058 applicants from 189 communities in five of ten pilot districts included households meeting the relevant pregnancy or infant criterion. The evaluation sought households closest to the proxy means test threshold on either side, with sampling restrictions on communities and reserves for replacement. It interviewed 1,262 eligible and 1,235 comparison households at baseline and retained 1,185 and 1,146, respectively. The primary consumption specification used 4,566 household-wave observations after excluding the lowest and highest 1% within each wave, comprising 1,157 and 1,127 baseline observations and 1,166 and 1,116 endline observations. These counts do not represent a national survey or the entire LEAP population. The independent Mexican alternative uses Lee and Shaikh’s eligible-child extract from PROGRESA’s original rural evaluation. The original design assigned 320 of 506 localities to early rollout and 186 to delayed rollout. The deposit contains 74,031 child-wave observations for 15,669 distinct village–child pairs in 491 represented villages (308 early, 183 delayed). The October 1998 outcome is observed on 9,672 early and 5,783 delayed children. There are no missing enrolment fields in the supplied rows, but not all children appear in each wave. No claims are made about the omitted localities or children absent from the deposited sample.
+
+## Evidence and limits
+
+**What is available.** Ghana published panel-DID evidence and sensitivity; separate Mexican PROGRESA child-file reanalysis; private Ghana threshold computation demonstrated only on a synthetic test.
+
+Original Ghana causal target partly met: the assignment direction, an independently reported standardised threshold, population and outcome are documented. No approved unit-level extract or file-specific score mapping was available to re-estimate a near-threshold effect, balance, take-up jump or clustered uncertainty. The rounded four-mean reconstruction and reported adjusted DID cannot replace the missing local RD. The Mexican alternative is met for the documented release and reported separately. Counterfactual Ghana trends and the representativeness of pupils absent from the Mexican extract remain unverified.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P12
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P12/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P12/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P12/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P12/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P12/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P12/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P12/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P12/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P12/outputs/ghana_effects.csv" download>ghana_effects.csv</a></li><li><a href="../materials/projects/P12/outputs/ghana_sample_flow.csv" download>ghana_sample_flow.csv</a></li><li><a href="../materials/projects/P12/outputs/ghana_trend_sensitivity.csv" download>ghana_trend_sensitivity.csv</a></li><li><a href="../materials/projects/P12/outputs/mexico_enrollment.csv" download>mexico_enrollment.csv</a></li><li><a href="../materials/projects/P12/figures/casebook.svg" download>Original casebook figure</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 30 · Social protection](../chapters/ch30.qmd)
+- [Chapter 15 · Causal inference](../chapters/ch15.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

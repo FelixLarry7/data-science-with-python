@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrower risk and calibration · P03 · Data Science with Python</title><style>html{color:#1b333a;font:18px/1.5 Georgia,serif;background:#fff}
+body{max-width:48rem;margin:2rem auto;padding:0 1.25rem 2rem}
+header{border-bottom:2px solid #175b69;margin-bottom:1.4rem}
+h1,h2,dt,caption{font-family:system-ui,sans-serif}h1{font-size:2rem;line-height:1.15}
+h2{font-size:1.24rem;margin:1.55rem 0 .35rem}p{margin:.35rem 0 .8rem}
+a{color:#07546b;text-decoration:underline}a:focus-visible{outline:3px solid #ab4c14}
+figure{margin:1rem 0}img{width:100%;height:auto}figcaption{font-size:.92rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:1rem 0}
+caption{text-align:left;font-weight:600;margin:.5rem 0}th,td{padding:.35rem .55rem;border-bottom:1px solid #c9d4d7;text-align:right}
+th:first-child{text-align:left}thead th{background:#e1eded}header p,footer,small{font-family:system-ui,sans-serif;font-size:.89rem}
+@media(max-width:640px){html{font-size:16px}h1{font-size:1.7rem}body{padding:0 .75rem}.chart{overflow-x:auto}.chart img{min-width:545px}}</style></head><body>
+<header><p>MetricScholar Press · Data Science with Python · Project P03</p>
+<h1>Borrower risk and calibration</h1><p>Felix Larry Essilfie, PhD · First edition</p></header><main>
+<h2>Research question</h2><p>Can pre-decision borrower variables rank credit risk, and how sensitive is calibration to the target base rate? Use the corrected historical South German Credit sample.</p>
+<h2>Decision</h2><p>The three-input logistic model ranked noncompliant contracts above compliant contracts with a test AUC of 0.775 (95% stratified bootstrap interval 0.700–0.842). Independent sigmoid recalibration slightly worsened the test Brier score, from 0.1695 to 0.1709. For a hypothetical target with 5% noncompliance and a missed event costing four false alerts, the recalibrated policy cost 0.204 per loan versus 0.200 for flagging none. Historical discrimination alone gives a lender insufficient evidence for an operating threshold.</p>
+<h2>Result</h2><figure><div class="chart"><img src="figure.svg" alt="Held-out probability loss on historical credits · Brier score. Values appear in the table below."></div>
+<figcaption>Held-out probability loss on historical credits · Brier score. <a href="figure-data.csv">Download the plotted values</a>.</figcaption></figure>
+<table><caption>Held-out probability loss on historical credits · Brier score</caption><thead><tr><th scope="col">Group</th><th scope="col">Estimate</th></tr></thead><tbody><tr><th scope="row">development constant</th><td>0.2100</td></tr><tr><th scope="row">logistic</th><td>0.1695</td></tr><tr><th scope="row">sigmoid recalibrated</th><td>0.1709</td></tr></tbody></table>
+<p><a href="../outputs/score_performance.csv">Complete source table</a></p>
+<h2>Evidence and limits</h2><p>Corrected, licensed historical loan microdata analysed end to end. Historical German contracts support the stated held-out evaluation. Present applicants may have different risks, costs and data collection. Reweighted prevalence scenarios require the assumed transport conditions.</p>
+<h2>Use this case</h2><ul><li>Evaluate borrower ranking in a stratified holdout.</li><li>Recalculate calibration and error costs under an alternative deployment prevalence.</li></ul><h2>Analytical outputs</h2><ul><li><a href="../outputs/audit.json">audit.json</a></li><li><a href="../outputs/cost_grid.csv">cost_grid.csv</a></li><li><a href="../outputs/sample_flow.csv">sample_flow.csv</a></li><li><a href="../outputs/scenario_calibration.csv">scenario_calibration.csv</a></li><li><a href="../outputs/scenario_performance.csv">scenario_performance.csv</a></li><li><a href="../outputs/score_performance.csv">score_performance.csv</a></li></ul>
+<h2>Source records</h2><ul><li>UCI Machine Learning Repository · <a href="https://doi.org/10.24432/C5X89F">South German Credit, corrected record 522</a></li><li>Creative Commons · <a href="https://creativecommons.org/licenses/by/4.0/">Attribution 4.0 International licence</a></li><li>Ulrike Grömping, Beuth University of Applied Sciences Berlin · <a href="https://www1.bht-berlin.de/FB_II/reports/Report-2019-004.pdf">South German Credit Data: Correcting a Widely Used Data Set, Report 4/2019</a></li></ul></main><footer>MetricScholar · Advanced Data Science</footer></body></html>

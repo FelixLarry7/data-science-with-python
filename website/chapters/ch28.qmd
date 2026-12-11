@@ -1,0 +1,47 @@
+---
+title: Chapter 28. Agricultural Economics, Food Security, and Rural Development Applications
+---
+
+Part VII · Printed pages 288–299
+
+Pair plot productivity with a household food-access application. Join agricultural modules at their true grain and examine recall, season and nonresponse.
+
+<div class="actions"><a href="../materials/chapters/28/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-28.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define plot yield, adoption status and food-access items.
+- Join plot, harvest and household modules with validated keys.
+- Estimate a yield contrast with clustered uncertainty.
+- Assess weighted food hardship and differential nonresponse.
+- Evaluate what observed adoption and hardship can explain.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 5–11, 13–15 and 17. Plot, household and survey units. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 28.1 · Paired yield differences by area measurement
+
+<a href="../materials/chapters/28/listings/listing_28_1.py" download>Download listing 28.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Difference 225.00; SE 175.00
+Difference 66.67; SE 57.74
+~~~
+
+## Apply the method
+
+Draw a plot-to-household map and document the units before calculating a productivity contrast. Show how an invalid harvested-area value is handled and which inference still requires linked, permissioned records.
+
+<ul class="resource-list"><li><a href="../materials/chapters/28/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/28/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch28/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P07 · Crop productivity and adoption](../projects/p07.qmd)
+- [P08 · Food hardship and vulnerability](../projects/p08.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch27.html">Previous · Public health</a><a href="../chapters/ch29.html">Next · Business analytics</a></nav>

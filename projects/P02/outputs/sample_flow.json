@@ -1,0 +1,21 @@
+{
+  "ghana_provider_fieldwork": {
+    "allocated_households": 15000,
+    "interviewed_households": 14009,
+    "allocated_areas": 1000,
+    "welfare_complete_records_in_tables": null
+  },
+  "ghana_release_mode": {
+    "unit_records_read": 0,
+    "published_profile_rows": 6,
+    "published_headcount_ci_rows": 4,
+    "nationally_representative_claim": "provider's person estimates only"
+  },
+  "constructed_fixture": {
+    "households_read": 4,
+    "households_retained": 4,
+    "household_weight_mass": 8.0,
+    "person_weight_mass": 18.0,
+    "geographical_inference": false
+  }
+}

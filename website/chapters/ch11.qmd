@@ -1,0 +1,42 @@
+---
+title: Chapter 11. Hypothesis Testing, Effect Sizes, Statistical Power, and Multiple
+  Comparisons
+---
+
+Part III · Printed pages 97–105
+
+Plan a programme trial with a meaningful effect size and several outcomes. Estimate the power and error consequences of competing analysis plans.
+
+<div class="actions"><a href="../materials/chapters/11/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-11.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Formulate an estimand, null and substantive effect size.
+- Implement a design-respecting permutation test.
+- Derive or simulate detectable effects at fixed sample size.
+- Evaluate family-wise and false-discovery controls.
+- Translate effect sizes and intervals into a research conclusion.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 9–10. Sampling distributions and estimators. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 11.1 · Enumerate a randomisation distribution without rounding ties
+
+<a href="../materials/chapters/11/listings/listing_11_1.py" download>Download listing 11.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Difference 8.667, p 0.100, upper 0.050
+~~~
+
+## Apply the method
+
+Predict which declarations will change under a multiplicity correction and justify the family of claims. Preserve the primary effect estimate and interval alongside the corrected decision. Record any decision to inspect data before the planned stopping point.
+
+<ul class="resource-list"><li><a href="../materials/chapters/11/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/11/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch11/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch10.html">Previous · Survey sampling</a><a href="../chapters/ch12.html">Next · Bayesian inference</a></nav>

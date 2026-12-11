@@ -1,0 +1,5 @@
+round,sector,sector_attempt_rows,minimum_file_yes_pct,maximum_file_yes_pct,scope
+6,Urban,1110,0.0,100.0,"arithmetic limits on valid-answer share, not a survey interval"
+6,Rural,1689,10.8407,92.6991,"arithmetic limits on valid-answer share, not a survey interval"
+13,Urban,1067,0.0,100.0,"arithmetic limits on valid-answer share, not a survey interval"
+13,Rural,1647,0.0,100.0,"arithmetic limits on valid-answer share, not a survey interval"

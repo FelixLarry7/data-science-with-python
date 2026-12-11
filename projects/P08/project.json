@@ -1,0 +1,89 @@
+{
+  "id": "P08",
+  "title": "Food hardship and vulnerability",
+  "question": "Which households report a specified food hardship in Nigeria’s longitudinal phone survey? Use a documented food-security round and a comparable round only if wording and denominators match.",
+  "description": "Report the affirmative food-runout share among determinate phone-file answers as 50.97% in October 2022 and 60.86% in September–October 2024. The increase of 9.88 percentage points is descriptive of those files. Use the separate face-to-face survey to plan subgroup follow-up while the phone module's eligible population and weights are reconciled.",
+  "decision": "Report the affirmative food-runout share among determinate phone-file answers as 50.97% in October 2022 and 60.86% in September–October 2024. The increase of 9.88 percentage points is descriptive of those files. Use the separate face-to-face survey to plan subgroup follow-up while the phone module's eligible population and weights are reconciled.",
+  "objectives": [
+    "Identify the eligible respondent and reference period for each hardship item.",
+    "Calculate nonresponse bounds and distinguish cross-sectional changes from transitions."
+  ],
+  "chapters": [
+    28,
+    7
+  ],
+  "status": "Published phone-file aggregates, official independent subgroup benchmarks and constructed nonresponse sensitivity; controlled-input pathway supplied",
+  "limit": "The two phone-file denominators cover determinate responses under different module and selection rules. National prevalence, within-household change and weighted subgroup risk require the eligible microdata and design variables.",
+  "chart": {
+    "file": "unweighted_file_diagnostics.csv",
+    "label": "round",
+    "value": "yes_pct_valid",
+    "title": "Food-runout reports among determinate file responses",
+    "unit": "percent of valid responses, unweighted",
+    "where": {},
+    "multiplier": 1,
+    "places": 2,
+    "low": null,
+    "high": null,
+    "labels": {
+      "6": "Round 6",
+      "13": "Round 13"
+    }
+  },
+  "sources": [
+    {
+      "title": "Nigeria National Longitudinal Phone Survey 2021–2024, Phase 2, release 10",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444",
+      "conditions": "Public metadata or documentation. This product reproduces selected numeric facts and original calculations. Unit-record access requires provider login. No household file, identity or questionnaire is redistributed."
+    },
+    {
+      "title": "Round 6 household food-runout item dictionary",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F28/V1268?name=s8q6",
+      "conditions": "Public metadata or documentation. This product reproduces selected numeric facts and original calculations. Unit-record access requires provider login. No household file, identity or questionnaire is redistributed."
+    },
+    {
+      "title": "Round 13 food-runout and selection dictionaries",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/data-dictionary/F71",
+      "conditions": "Public metadata or documentation. This product reproduces selected numeric facts and original calculations. Unit-record access requires provider login. No household file, identity or questionnaire is redistributed."
+    },
+    {
+      "title": "Round 6 household questionnaire, Section 8",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/download/62493",
+      "conditions": "Public metadata or documentation. This product reproduces selected numeric facts and original calculations. Unit-record access requires provider login. No household file, identity or questionnaire is redistributed."
+    },
+    {
+      "title": "Round 13 household questionnaire, Section 8",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/download/213891",
+      "conditions": "Public metadata or documentation. This product reproduces selected numeric facts and original calculations. Unit-record access requires provider login. No household file, identity or questionnaire is redistributed."
+    },
+    {
+      "title": "General Household Survey–Panel Wave 5, Appendix Table 4.12",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://www.nigerianstat.gov.ng/pdfuploads/GHS-Panel%20Wave%205%20-%20Survey%20Report.pdf",
+      "conditions": "Public NBS survey report. Selected attributed statistics are transcribed, without redistribution of the report or its graphics."
+    },
+    {
+      "title": "Round 13 food module flag: select_s8",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F71/V3228?name=select_s8",
+      "conditions": "Public file counts are attributed. No microdata or questionnaire reproduction."
+    },
+    {
+      "title": "Phase 2 Round 6: sector counts in household attempt file",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F28/V1217?name=sector",
+      "conditions": "Public numeric margins are attributed. Access to underlying household records requires provider login."
+    },
+    {
+      "title": "Phase 2 Round 13: sector counts in household attempt file",
+      "provider": "Nigeria National Bureau of Statistics and World Bank",
+      "url": "https://microdata.worldbank.org/catalog/4444/variable/F71/V3177?name=sector",
+      "conditions": "Public numeric margins are attributed. Access to underlying household records requires provider login."
+    }
+  ]
+}

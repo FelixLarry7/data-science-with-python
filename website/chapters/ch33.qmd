@@ -1,0 +1,53 @@
+---
+title: Chapter 33. Quarto, Jupyter, Scientific Reporting, and Research Publication
+---
+
+Part VIII · Printed pages 348–360
+
+Generate a scientific report, accessible web page and submission package from one analysis. Inspect table provenance, math reading order and citation completeness.
+
+<div class="actions"><a href="../materials/chapters/33/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-33.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Select semantic headings, cross-references and metadata.
+- Render a notebook from a clean kernel with pinned inputs.
+- Quantify rounding error in tables and captions.
+- Evaluate links, figures, reading order and APA entries.
+- Reproduce citation and output lineage for each claim.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 8, 31–32. Generated outputs and bibliographic sources. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 33.1 · Execute a new notebook and inspect its rendered report
+
+<a href="../materials/chapters/33/listings/listing_33_1.py" download>Download listing 33.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Channel A accounted for 3 of 5 distinct cases.
+~~~
+
+### Listing 33.2 · Compare nearest and fixed-total reporting rules
+
+<a href="../materials/chapters/33/listings/listing_33_2.py" download>Download listing 33.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+A 66.7 66.7
+B 16.7 16.7
+C 16.7 16.6
+~~~
+
+## Apply the method
+
+Use the exported report to locate a table by keyboard. Record its destination, header associations and units, whether there is a total note, and how focus returns. Retain the tested rendition with the results.
+
+<ul class="resource-list"><li><a href="../materials/chapters/33/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/33/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch33/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch32.html">Previous · Testing and validation</a><a href="../chapters/ch34.html">Next · Integrated capstone</a></nav>

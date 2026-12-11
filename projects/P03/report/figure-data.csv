@@ -1,0 +1,4 @@
+group,estimate,lower_95,upper_95,unit
+development constant,0.21,,,Brier score
+logistic,0.1695079433,,,Brier score
+sigmoid recalibrated,0.1709102816,,,Brier score

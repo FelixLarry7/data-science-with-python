@@ -1,0 +1,23 @@
+{
+  "auc_ties_half": 0.633663858151868,
+  "brier": {
+    "historical_pooled": 0.434616145711881,
+    "preceding_year": 0.3561917631028483,
+    "prior_outcome": 0.3062343993729917
+  },
+  "historical_pooled_score": 0.09117857507921906,
+  "holdout_calendar_months": 9,
+  "holdout_n": 2058,
+  "holdout_rate": 0.5213799805636541,
+  "holdout_yes": 1073,
+  "monthly_prevalence_range": [
+    0.453125,
+    0.5754716981132075
+  ],
+  "monthly_top_n": 202,
+  "monthly_top_yes": 156,
+  "previous_year_score": 0.19480859989512322,
+  "train_n": 39130,
+  "train_rate": 0.09115767952977255,
+  "train_yes": 3567
+}

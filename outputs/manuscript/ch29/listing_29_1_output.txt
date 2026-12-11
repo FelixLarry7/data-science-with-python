@@ -1,0 +1,4 @@
+Gross units 108703
+Credit units 1865
+Known-ID units outside lookback 10615
+Missing-ID share 18.7%

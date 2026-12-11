@@ -1,0 +1,50 @@
+{
+  "id": "P09",
+  "title": "Customer segmentation and demand",
+  "question": "Can stable customer segments inform aggregate weekly demand forecasts? Use UCI Online Retail II transaction dates, product, customer, quantities, returns and values.",
+  "description": "Use last year's corresponding week as the merchant’s starting forecast for gross units. Across 52 one-week origins its mean absolute error was 16,966 units, compared with 20,975 from the frozen customer groups. At four weeks the respective errors were 17,272 and 21,797 units. Use the profiles to explain the order book and test operational alerts before committing overtime.",
+  "decision": "Use last year's corresponding week as the merchant’s starting forecast for gross units. Across 52 one-week origins its mean absolute error was 16,966 units, compared with 20,975 from the frozen customer groups. At four weeks the respective errors were 17,272 and 21,797 units. Use the profiles to explain the order book and test operational alerts before committing overtime.",
+  "objectives": [
+    "Build customer segments using information available at the forecast origin.",
+    "Assess segment stability and demand error at two planning horizons."
+  ],
+  "chapters": [
+    29,
+    22
+  ],
+  "status": "Original transaction workbook analysed; anonymous fixed-roster aggregates and offline reproduction supplied",
+  "limit": "The online-retail comparison uses a specific retailer and fixed time windows. The paired bootstrap intervals include zero. Stock shortages and returns can change the relevant target in another operation.",
+  "chart": {
+    "file": "horizon_scores.csv",
+    "label": "method",
+    "value": "mae",
+    "title": "One-week demand forecast errors across matched origins",
+    "unit": "mean absolute error, units",
+    "where": {
+      "horizon": "1"
+    },
+    "multiplier": 1,
+    "places": 0,
+    "low": null,
+    "high": null,
+    "labels": {
+      "last": "Last week",
+      "seasonal": "Year-ago week",
+      "rfm": "RFM forecast"
+    }
+  },
+  "sources": [
+    {
+      "title": "Online Retail II [dataset]",
+      "provider": "Daqing Chen; UCI Machine Learning Repository",
+      "url": "https://doi.org/10.24432/C5CG6D",
+      "conditions": "UCI identifies CC BY 4.0. Attribution, a licence link and an indication of modifications are required. Retail records were filtered and transformed into non-identifying group and week aggregates; the original transaction workbook is acquired separately."
+    },
+    {
+      "title": "Online Retail II: dataset description, variables and download",
+      "provider": "UCI Machine Learning Repository",
+      "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+      "conditions": "UCI provides the source workbook and records the CC BY 4.0 dataset licence. No individual purchase histories are distributed with the case."
+    }
+  ]
+}

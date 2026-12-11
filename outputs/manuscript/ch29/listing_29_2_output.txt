@@ -1,0 +1,2 @@
+Jaccard 0.342
+Percentile interval 0.315 0.368

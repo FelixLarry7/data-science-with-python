@@ -1,0 +1,13 @@
+{
+  "source": "CDC/NCHS, NHANES 2017–2018, DEMO_J and BPX_J, February 2020",
+  "input_sha256": {
+    "DEMO_J.XPT": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+    "BPX_J.XPT": "f98f1d9a4c18173e715c749b4294f6f1525140d5ad5751316bb17cc038fb3423"
+  },
+  "strata": 15,
+  "psus": 30,
+  "df": 15,
+  "sampling": "Probability sample with examination weights; complete-reading domain",
+  "ci": "95% t interval on logit scale; paired differences use design covariance",
+  "missingness_bounds": "Missing outcome assignments, without sampling uncertainty"
+}

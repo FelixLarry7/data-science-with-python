@@ -1,0 +1,50 @@
+{
+  "id": "P10",
+  "title": "Marketing response and contact costs",
+  "question": "Which prospects are predicted to subscribe before a call, and how does an assumed contact cost change ranking decisions? Use the chronologically ordered UCI Bank Marketing full file.",
+  "description": "At a 205-contact cap, selecting by the outcome of the previous campaign identified 157 eventual subscribers among historically contacted records, or 76.6%. Uniform selection from the same 2,058 records would yield 106.9 subscribers on average. Fund a randomized pilot before assigning incremental revenue to the selection rule.",
+  "decision": "At a 205-contact cap, selecting by the outcome of the previous campaign identified 157 eventual subscribers among historically contacted records, or 76.6%. Uniform selection from the same 2,058 records would yield 106.9 subscribers on average. Fund a randomized pilot before assigning incremental revenue to the selection rule.",
+  "objectives": [
+    "Exclude predictors observed after the contact decision.",
+    "Evaluate precision at capacity and design a randomized test of incremental return."
+  ],
+  "chapters": [
+    29,
+    21
+  ],
+  "status": "Chronological source microdata analysed; offline anonymous aggregates, value scenarios and a prospective pilot design supplied",
+  "limit": "Historical subscriptions among those called do not identify incremental subscriptions due to a call. A prospective comparison needs a valid no-call control or a justified alternative causal design.",
+  "chart": {
+    "file": "capacity.csv",
+    "label": "k",
+    "value": "precision",
+    "title": "Historical subscription share among ranked contacts",
+    "unit": "percent who subscribed",
+    "where": {},
+    "multiplier": 100,
+    "places": 1,
+    "low": null,
+    "high": null,
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "Bank Marketing [dataset]",
+      "provider": "Sérgio Moro, Paulo Rita and Paulo Cortez; UCI Machine Learning Repository",
+      "url": "https://doi.org/10.24432/C5K306",
+      "conditions": "The provider identifies CC BY 4.0, permitting sharing and adaptation with credit, licence link and change notice. The full additional-variable file was transformed into chronological and ranking aggregates. Individual records are omitted from the reader package."
+    },
+    {
+      "title": "Bank Marketing: full-file variants, design and chronology",
+      "provider": "UCI Machine Learning Repository",
+      "url": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+      "conditions": "The provider distinguishes the 41,188-row additional-variable file from the 45,211-row older file and its random 10% subsets. Credit the originating dataset authors."
+    },
+    {
+      "title": "A data-driven approach to predict the success of bank telemarketing",
+      "provider": "S. Moro, P. Cortez and P. Rita; Decision Support Systems",
+      "url": "https://doi.org/10.1016/j.dss.2014.03.001",
+      "conditions": "Bibliographic credit requested in the source documentation. The analysis uses the UCI dataset; the article’s text and exhibits are not redistributed."
+    }
+  ]
+}

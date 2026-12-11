@@ -1,0 +1,42 @@
+---
+title: Chapter 8. Exploratory Data Analysis and Publication-Quality Statistical Visualization
+---
+
+Part II · Printed pages 67–75
+
+Design a two-panel chart and companion table comparing household distributions. Preserve the denominator, uncertainty and accessibility in each edition.
+
+<div class="actions"><a href="../materials/chapters/08/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-08.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Select summaries robust to skew and extreme values.
+- Create a labelled vector figure from grouped data.
+- Calculate how group weights reverse a comparison.
+- Evaluate bars and intervals under unequal group sizes.
+- Defend a descriptive claim and its scope.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4–5 and 7. Distribution summaries and missing values. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 8.1 · Reconstruct threshold shares from expenditure frequencies
+
+<a href="../materials/chapters/08/listings/listing_8_1.py" download>Download listing 8.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+A 100 50 32 18 0.5
+B 100 30 6 64 0.7
+~~~
+
+## Apply the method
+
+Recreate one comparison using a common scale and label the denominators on the figure. Explain how the message changes when group shares are combined using a common population mix. Give the chart alternative text that preserves the comparison.
+
+<ul class="resource-list"><li><a href="../materials/chapters/08/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/08/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch08/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch07.html">Previous · Measurement and missingness</a><a href="../chapters/ch09.html">Next · Probability</a></nav>

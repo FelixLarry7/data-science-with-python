@@ -1,0 +1,23 @@
+{
+  "source": "Kenneth R. French Data Library, Five Industry Portfolios",
+  "provider_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_5_ind_port.html",
+  "file_sha256": "670f7f8db81fb7668564f4bffbe6261e334efc97277f11b3dba15060e8f4a3ad",
+  "crsp_vintage": "202609",
+  "source_start": "1926-07",
+  "source_end": "2026-09",
+  "available_months": 1203,
+  "selected_months": 360,
+  "excluded_outside_interval": 843,
+  "excluded_within_interval": 0,
+  "input_start": "1995-01",
+  "input_end": "2024-12",
+  "seed_months": 60,
+  "testing_start": "2000-01",
+  "testing_end": "2024-12",
+  "last_forecast": "2024-12",
+  "last_window_start": "2019-12",
+  "last_window_end": "2024-11",
+  "last_historical_var": 0.07956,
+  "last_historical_es": 0.09656666666666668,
+  "last_gaussian_var": 0.07203346494777246
+}

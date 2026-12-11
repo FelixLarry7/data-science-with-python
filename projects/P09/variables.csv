@@ -1,0 +1,9 @@
+Project,Field,Meaning or units,Construction and missingness
+P09,origin / target,Monday ISO dates,Origin is the decision boundary. The target is origin plus h−1 weeks.
+P09,gross_units / credit_units,"Recorded units, per week",Positive merchandise units and absolute returned units occupy separate ledgers.
+P09,R / F / M,Weeks / unique invoices / gross GBP,"13 full prior weeks, identified customers only; exclude credits and non-positive prices."
+P09,high_n / standard_n / other_n,Eligible customers at origin,"Frequent means R ≤ 4 and F ≥ 2. £1,000 divides the two frequent tiers."
+P09,group_units / remainder_units,Gross positive units in the target,Attribute target units to origin-fixed customers. Unidentified and out-of-roster units remain in the remainder.
+P09,Jaccard,Dimensionless membership similarity,Customers present on both dates divided by those present on either date.
+P09,forecast error,Units,Observed target minus forecast; positive means underforecast.
+P09,reserve_alert,"Binary decision under 100,000-unit capacity",Pre-origin year-ago forecast plus past 80th-percentile error exceeds the scenario capacity. Unavailable before eight errors mature.

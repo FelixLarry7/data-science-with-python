@@ -1,0 +1,87 @@
+{
+  "P01": {
+    "projects/P01/outputs/origins.csv": "0fe65be46d903c622b37c194d947089afa5e69a463591f4ed5e55d1e0e873230",
+    "projects/P01/outputs/scores.csv": "3fff5733e228ee81e69b04e4d2b08cf9ae5f0fbbe2f390daae5665615f35f44e",
+    "projects/P01/outputs/summary.json": "58512dce66bdcc2d72a68c609a513b016524de59a8626038187275bc5f3cd556"
+  },
+  "P02": {
+    "projects/P02/outputs/constructed_threshold_sensitivity.csv": "b1c21ab7f9d2e6c59fe97b241a7781ee8eab4a2382021d7d949c243136801d9d",
+    "projects/P02/outputs/published_comparisons.csv": "15bd816cda7191dec41e47e4f0d62ba3b70507e91ec0239822dc34192d4c8f1b",
+    "projects/P02/outputs/reported_uncertainty.csv": "848c782fed96614ccfcb94cb23a303d13bb22ba11d22fabf54eb5a80c0fc907b",
+    "projects/P02/outputs/sample_flow.json": "db265c061b8826450001f7c7b440987454017f6ae3b869d00f8a2dd16739c743"
+  },
+  "P03": {
+    "projects/P03/outputs/audit.json": "3665f5d51d1deac0c48537297afb457bdeabb8b4e0fd0f2b24ef3aac1ff2585e",
+    "projects/P03/outputs/cost_grid.csv": "466444cd2213024acc3961498f9c9645a80e24db0ea90d2e9d90fd54388b8c29",
+    "projects/P03/outputs/sample_flow.csv": "49a747fef0a0e46b0e26779a41766b09d1268bda9985953f2b9ae9058aa4e592",
+    "projects/P03/outputs/scenario_calibration.csv": "ae0081eccb99b9247ad051a448d12484f0c288aa6ef01a023a8c22c54f2895c5",
+    "projects/P03/outputs/scenario_performance.csv": "03a08fdc3195c67fad5dd0d78b33b202cec37703e4c75c4efa33deb64bbb3ed2",
+    "projects/P03/outputs/score_performance.csv": "f6ef7f97a2f7d01504696e91979aa2dee77244d54cf21319eaa786e575abc1b2"
+  },
+  "P04": {
+    "projects/P04/outputs/audit.json": "8e40a9db04106eec505a97c1aabd0d75711759b3482d64cdd5ca0499418f1703",
+    "projects/P04/outputs/backtest_metrics.csv": "33bb68b4f1a63ecd9845084af18551b961c053c40fea81158cf3630ba1224932",
+    "projects/P04/outputs/five_year_periods.csv": "a490c96bbded686bdfca5cb00c7e4d0dd87d50b21839f3fdb5c456c7801117f0",
+    "projects/P04/outputs/time_block_intervals.csv": "359b8cf6eeb1e3165a256960b44aa1763a27eea09149516d678f9fb62eac3fe0",
+    "projects/P04/outputs/window_tail_uncertainty.csv": "905e12b5628410b34d99664127ff1d20eae69c33b1ca73437577c10ced2023d1"
+  },
+  "P05": {
+    "projects/P05/outputs/contrasts.csv": "462eda66e5bceeec7083f808530b88e675b20ec423857f69f6fbeaf938e88b4d",
+    "projects/P05/outputs/method.json": "ccddbf7335e2aab52b9c4e4976542c0a24163ae4e084723bd753e31d81b584ca",
+    "projects/P05/outputs/missingness.csv": "6c9ef5079f05f3a38124a6d8042360d6c35ac6294500099d682878bbaa8ba5a8",
+    "projects/P05/outputs/prevalence.csv": "faa2b9fabd2b7a1841ae5bf5766bc4fa1a443aa4d66c01ef795a093d4708105c",
+    "projects/P05/outputs/sample_flow.csv": "917f41669e657593a99164b9fdbebddf14af43e2b3851b297482958e7a9b2a38"
+  },
+  "P06": {
+    "projects/P06/outputs/case_mix.csv": "901996b4e8bb304ad6f2fe987a0d4f7b49c91d7d92c744b069809c28475f3312",
+    "projects/P06/outputs/coverage_descriptives.csv": "5738357993c2a1d6ab5a1c2aa52fc245d57e8e929cc1c5983ef382c8ace56be7",
+    "projects/P06/outputs/diagnostics.json": "394c3d60ee87c277a7c641644ebbba7fc4f3a73377de680d7ba204d620c5fa12",
+    "projects/P06/outputs/sample_flow.csv": "5b738893c7e73ef124d50020ff750ea6b5f5d64448d1aed9dad03d444abfc221",
+    "projects/P06/outputs/standardized_contrasts.csv": "c7944c1f5c00c0ebe623b07488b7aae108537069d5538b540743031ea17d9b04",
+    "projects/P06/outputs/standardized_margins.csv": "4b721c73a9ce9090f9c0f18fd8f88ddc2ed6c1c00ab9f96aba6a82953b7ae890"
+  },
+  "P07": {
+    "projects/P07/outputs/attrition.svg": "e0a09f5d8a1843a0a7737bb7e8f6ad22b0be490bd0791d2308cec3c74b379590",
+    "projects/P07/outputs/constructed_area_sensitivity.csv": "bc1693135397476423eb721538a4eb49f8878e1ec6aba383b06bc0963079a734",
+    "projects/P07/outputs/extension_note.md": "a54dac649354680b9c8ea8fa04f83422e155521c466e2f3ff332d7e833b9d752",
+    "projects/P07/outputs/public_sample_flow.csv": "7b67df87f78dcd6e89829dd189ca51615ab2fb1727461ce7ca26b7912c35bae0",
+    "projects/P07/outputs/release_diagnostics.csv": "8d924f475002947c17154a42e94683518212c92c8aa98c966ffc7b1b89fd9ffe",
+    "projects/P07/outputs/summary.json": "271262234b45dae34e37bf836072baeeefbe268c6411c236ceff624bed6e886d"
+  },
+  "P08": {
+    "projects/P08/outputs/constructed_eligible_bounds.csv": "2536a10952aced21f7c6dccbb8b90a8f7122d1878947f0d646b2ee2000a492fa",
+    "projects/P08/outputs/monitoring_brief.md": "8dd67e6f2276b2f4fd4f121fb348d0fbe8aaf6c91e451bc1eda642a1e208daeb",
+    "projects/P08/outputs/nlps_sector_identification_ranges.csv": "66cd7c3eff818cbd0d5bd4e7b44de336a9505f30c8330f708f93f0cf3a5894f9",
+    "projects/P08/outputs/summary.json": "a737fe970332f71f7b81fe5eb06f1e4cb2f420e92a303110a94b466e2e07f828",
+    "projects/P08/outputs/unweighted_file_diagnostics.csv": "b075c799a464ccd706da221567422b31ec3be1d98391ce8a211762a853b9fdbf"
+  },
+  "P09": {
+    "projects/P09/outputs/capacity_alerts.csv": "fbd1c4094905dfedb9733a4b09892f36817ead454be3fde8f0db72c752c420e8",
+    "projects/P09/outputs/horizon_scores.csv": "a31bed3b13e764c9216595471f25e56254f71613dbd1d47145a08d4d28efc020",
+    "projects/P09/outputs/origin_predictions.csv": "a5e286e12325dcf9f51242682457bddcefa3016a3c015364bad5c978803202d9",
+    "projects/P09/outputs/paired_loss_bootstrap.csv": "73aba112c6e67c51b0ab731b38d986b72c6da0551425e9a8d9bc7b12af41b68e",
+    "projects/P09/outputs/segment_profiles.csv": "a83ab78ed575edcb8a72371ed45c7720756235b222a89fc7b3354e5dd6cf4038",
+    "projects/P09/outputs/stability.csv": "1935485c3677da0c7cafbcb8d6ae8456fa10202e64851a438b178d2f09930c06",
+    "projects/P09/outputs/summary.json": "a171a25b121975187dbd97a78b2dfa166fcb52f0f6e80dbaa94c09e55e7db0f3"
+  },
+  "P10": {
+    "projects/P10/outputs/calendar_validation.csv": "2c3cd04cf1739187b9f00be26c812fd8d461bc0035cf89af9379fcb96e5e1169",
+    "projects/P10/outputs/calibration.csv": "69f53d248a9e45a5b078b4476b5fc10aeaaa172c9eb2c1d08010b52700dc4abd",
+    "projects/P10/outputs/capacity.csv": "97ade15d21b76788d640566d10609ad8bcf4b376b5a2dae81bc8f0f7741c180a",
+    "projects/P10/outputs/pilot_design.json": "ebb9d705e3d9ec6c46b7ef089178e23705a2781cd477a3c499cc7565762400c2",
+    "projects/P10/outputs/summary.json": "691f66f6f04d3643053d24b56b87f442dc907821293f1fbc088468ad2833fac8",
+    "projects/P10/outputs/value_scenarios.csv": "779238125567ef4a31cc79524e0dfefc28c9c393fa82a9b60dd221759421185f"
+  },
+  "P11": {
+    "projects/P11/outputs/appeal_capacity_scenarios.csv": "aff14b43212fc6acf5ba76d7115efaf45af45927cdda2ed89615093a677b8fbf",
+    "projects/P11/outputs/budget_comparison.csv": "1d02cceacc062abb51130b29f6f26bacdf71fc7959e06b70b6f32ce3f210fd46",
+    "projects/P11/outputs/capstone_results.json": "67019498fb7df757dc78d91938dae181afe389ad3d9ca722a1f977dcaad228d7",
+    "projects/P11/outputs/settlement_at_30.csv": "af8f19f01fefb0b7d294a6774fffed32b6b89a90287c2011c9063edefd45c742"
+  },
+  "P12": {
+    "projects/P12/outputs/ghana_effects.csv": "da3857224257cffdaf1717c43c566d0da541e6b1efc7339df2e787ac39bd116f",
+    "projects/P12/outputs/ghana_sample_flow.csv": "df4974b5c416d6d6f650ec45f7f43eb237f6219d888b6c4fda45ce8aff691f18",
+    "projects/P12/outputs/ghana_trend_sensitivity.csv": "0df062a2b2c747e5d905136a053cd69db4e4939bc24ee164a1f3854e27833d4b",
+    "projects/P12/outputs/mexico_enrollment.csv": "07c20c706a191fb86427b3e3cf2c418e0fb91d187e4f5174367ecdc03892ca4c"
+  }
+}

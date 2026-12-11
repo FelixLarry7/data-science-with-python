@@ -1,0 +1,661 @@
+{
+  "chapters_tested": 34,
+  "output_comparisons": 83,
+  "python": "3.12.16",
+  "execution": "Separate subprocess with an IPython Jupyter kernel per chapter, sequential execution of every code cell, exact stdout and listing-source checks",
+  "notebooks": [
+    {
+      "chapter": 1,
+      "notebook_sha256": "ff0de45d9b59645b3bbebd643c1d22a7751b0987882d559af6bccacad4aeb270",
+      "elapsed_seconds": 0.17,
+      "comparisons": [
+        {
+          "id": "1.1",
+          "observed_stdout": "Mean: 3.975 percent\nEquivalent: 3.951 percent\nShift: 1.125 points",
+          "matched": true
+        },
+        {
+          "id": "LAB-01",
+          "observed_stdout": "Arithmetic mean 2.5%; total change 0.0%",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "notebook_sha256": "3d177ef6a7efac1027abbf17fa2f83ebdcc47bfd934e5bcdb8d848f0d57ce91c",
+      "elapsed_seconds": 0.19,
+      "comparisons": [
+        {
+          "id": "2.1",
+          "observed_stdout": "10000/3 pesewas per resident-week",
+          "matched": true
+        },
+        {
+          "id": "2.2",
+          "observed_stdout": "['A', 'B', 'E'] [('C', 'missing amount'), ('D', 'invalid size')]\n20001 7",
+          "matched": true
+        },
+        {
+          "id": "LAB-02",
+          "observed_stdout": "Observed households 2; mean 5.00",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "notebook_sha256": "262227b034d7a581cc3d375ca477bdca242499f7b0724d59fcc74b2fc8799b70",
+      "elapsed_seconds": 0.19,
+      "comparisons": [
+        {
+          "id": "3.1",
+          "observed_stdout": "[('A', '20'), ('B', '10')]",
+          "matched": true
+        },
+        {
+          "id": "3.2",
+          "observed_stdout": "110 70 2",
+          "matched": true
+        },
+        {
+          "id": "LAB-03",
+          "observed_stdout": "True True ['a', 'b']",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "notebook_sha256": "b59b874daaedacb9b4ea17c23293068015b86a9f8346ae3497d26d02f5b3fe7d",
+      "elapsed_seconds": 0.29,
+      "comparisons": [
+        {
+          "id": "4.1",
+          "observed_stdout": "[3.0, 2.5] 2 1.5",
+          "matched": true
+        },
+        {
+          "id": "4.2",
+          "observed_stdout": "Mean=0.33400; estimated SE=0.00474\nTheoretical SE=0.00471",
+          "matched": true
+        },
+        {
+          "id": "LAB-04",
+          "observed_stdout": "[0.001, 0.1]",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "notebook_sha256": "e4dd076783aec0b3420b11cadc60d91b742511a1e489a6041bcca426a656fab7",
+      "elapsed_seconds": 0.25,
+      "comparisons": [
+        {
+          "id": "5.1",
+          "observed_stdout": "50 90\n10",
+          "matched": true
+        },
+        {
+          "id": "LAB-05",
+          "observed_stdout": "7",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "notebook_sha256": "4ddc1f4f290160f6cb38a7be2e1ce6bb29ef671106a45428eae11fc89be9bd5c",
+      "elapsed_seconds": 0.16,
+      "comparisons": [
+        {
+          "id": "6.1",
+          "observed_stdout": "[(2019, 6.5, '%'), (2020, 0.5, '%'), (2021, 5.1, '%'), (2022, 3.8, '%')]",
+          "matched": true
+        },
+        {
+          "id": "6.2",
+          "observed_stdout": "rows after failure: 0\n[(2019, 65), (2020, 5)]",
+          "matched": true
+        },
+        {
+          "id": "LAB-06",
+          "observed_stdout": "(5, 4.0)",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "notebook_sha256": "5c30ec881633e44f6e9ce12d2a814a8e629883d31ff6604fce382f1e517b2f1e",
+      "elapsed_seconds": 0.17,
+      "comparisons": [
+        {
+          "id": "7.1",
+          "observed_stdout": "67.5 60.0",
+          "matched": true
+        },
+        {
+          "id": "LAB-07",
+          "observed_stdout": "All-eligible proportion: 0.3 to 0.5",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "notebook_sha256": "4fe6408897d0bf81e3e256fbc93ca5246184465518fcf17543f64863238b9596",
+      "elapsed_seconds": 0.15,
+      "comparisons": [
+        {
+          "id": "8.1",
+          "observed_stdout": "A 100 50 32 18 0.5\nB 100 30 6 64 0.7",
+          "matched": true
+        },
+        {
+          "id": "LAB-08",
+          "observed_stdout": "[0.4, 0.2] 1.0",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "notebook_sha256": "a336fe4a3768307591e8882727ea4aca4996d7e2b5c69eb617550f4e8d882f6a",
+      "elapsed_seconds": 0.2,
+      "comparisons": [
+        {
+          "id": "9.1",
+          "observed_stdout": "Alarms 5759, predictive value 0.3126\nAnalytical predictive value 0.3147",
+          "matched": true
+        },
+        {
+          "id": "LAB-09",
+          "observed_stdout": "0.05: 0.296\n0.20: 0.667",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "notebook_sha256": "927aa74b81b797c20a13cf1e110f1bc7efc3904c0a0b74d8d20ad3398ac90da3",
+      "elapsed_seconds": 0.17,
+      "comparisons": [
+        {
+          "id": "10.1",
+          "observed_stdout": "Target 0.6667, expected raw mean 0.6250",
+          "matched": true
+        },
+        {
+          "id": "10.2",
+          "observed_stdout": "Pair estimates: [30, 30, 40]\nDesign mean, variance, diagonal: 32 16 200",
+          "matched": true
+        },
+        {
+          "id": "LAB-10",
+          "observed_stdout": "Design mean 3.0; variance 1.667",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "notebook_sha256": "18694c4f1880ab661d57a8d9867e4727169a77c8954326dad1ddc46793693d6c",
+      "elapsed_seconds": 0.15,
+      "comparisons": [
+        {
+          "id": "11.1",
+          "observed_stdout": "Difference 8.667, p 0.100, upper 0.050",
+          "matched": true
+        },
+        {
+          "id": "LAB-11",
+          "observed_stdout": "20 0.05",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "notebook_sha256": "cf212619f63afde963db47abf1c8ca2a4b2c1efb6efc60ef91efcec8ac41c984",
+      "elapsed_seconds": 0.48,
+      "comparisons": [
+        {
+          "id": "12.1",
+          "observed_stdout": "Mean 0.2667, simulated 0.2669\nMCSE 0.00025, interval 0.1273 0.4354",
+          "matched": true
+        },
+        {
+          "id": "LAB-12",
+          "observed_stdout": "Beta(5,8); next-ten expectation 3.846",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "notebook_sha256": "c8e6979a35de989dfff4292e8a69649eef922943e24843d14e8cb01422dd5c99",
+      "elapsed_seconds": 1.3,
+      "comparisons": [
+        {
+          "id": "13.1",
+          "observed_stdout": "[0.4 2.4] 1.2 2",
+          "matched": true
+        },
+        {
+          "id": "13.2",
+          "observed_stdout": "[147.48  48.52] [59.96  6.64]",
+          "matched": true
+        },
+        {
+          "id": "13.3",
+          "observed_stdout": "138 48.52 54.65",
+          "matched": true
+        },
+        {
+          "id": "LAB-13",
+          "observed_stdout": "Mean SE 2.00; prediction SD 3.61",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "notebook_sha256": "b573e58667763a190bd95c849fd91de2580415e00efb86dd5b13c6511b9c9283",
+      "elapsed_seconds": 1.36,
+      "comparisons": [
+        {
+          "id": "14.1",
+          "observed_stdout": "Logit True -0.3671\nProbit True -0.2241\nLog True -0.1919\nLog True -0.1919",
+          "matched": true
+        },
+        {
+          "id": "LAB-14",
+          "observed_stdout": "[0.96, 1.92]",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "notebook_sha256": "92bce14e6dc01c3ec0d6dfae0988e13f78b0847db326274f8f942c84f9fd3c69",
+      "elapsed_seconds": 0.14,
+      "comparisons": [
+        {
+          "id": "15.1",
+          "observed_stdout": "0 14.0 30.0\n1 17.0 30.0\nRaw difference 7.0",
+          "matched": true
+        },
+        {
+          "id": "15.2",
+          "observed_stdout": "Defier share 0.00: complier effect [0.200, 0.200]\nDefier share 0.05: complier effect [0.029, 0.314]\nDefier share 0.10: complier effect [-0.100, 0.400]",
+          "matched": true
+        },
+        {
+          "id": "LAB-15",
+          "observed_stdout": "Offer contrast 0.08; Wald ratio 0.20",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "notebook_sha256": "b3197f6c7b04ef238d943336c4ba2c828291c340a3e9b135424e1ef1d4f8d48c",
+      "elapsed_seconds": 0.54,
+      "comparisons": [
+        {
+          "id": "16.1",
+          "observed_stdout": "1 28 [0.4464 0.4309 0.399  0.9643]\n4 28 [0.6058 0.5373 0.5298 0.9286]",
+          "matched": true
+        },
+        {
+          "id": "LAB-16",
+          "observed_stdout": "[[1, 1, 4], [1, 1, 1]] [2, 1]",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "notebook_sha256": "10af1b7736a2b5001123b3e7c4517ed79882dce4aea0fb25c47d778347db580b",
+      "elapsed_seconds": 0.67,
+      "comparisons": [
+        {
+          "id": "17.1",
+          "observed_stdout": "1 89 21.91\n2 89 21.95\n3 88 20.9\n4 88 14.55\n5 88 22.33\nPooled MAE [65.07 44.73]",
+          "matched": true
+        },
+        {
+          "id": "LAB-17",
+          "observed_stdout": "Equal-fold 3.5; pooled 2.0",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "notebook_sha256": "171a02f1ea5b05703589ba177ee24abb5b5fe36ceec4b6f61bb8e4fde6238397",
+      "elapsed_seconds": 0.7,
+      "comparisons": [
+        {
+          "id": "18.1",
+          "observed_stdout": "['b__balance', 'c__channel_app', 'c__channel_branch']\n[[0.    0.    0.   ]\n [4.243 0.    1.   ]]",
+          "matched": true
+        },
+        {
+          "id": "18.2",
+          "observed_stdout": "0.25 0.1875\n0.0 0.0",
+          "matched": true
+        },
+        {
+          "id": "LAB-18",
+          "observed_stdout": "(6, 6, 91)",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "notebook_sha256": "84e7bb0eb005a4bcaf9eb954096ca86a9e3e80a28867346d3dc6040928195f41",
+      "elapsed_seconds": 0.73,
+      "comparisons": [
+        {
+          "id": "19.1",
+          "observed_stdout": "1 ridge 30 45.78 43.27\n1 lasso 0.5 45.84 43.07\n2 ridge 1 43.57 48.22\n2 lasso 0.5 43.59 48.53\n3 ridge 1 45.83 43.3\n3 lasso 2 45.87 43.13\n4 ridge 1 44.96 41.84\n4 lasso 0.5 44.72 41.98",
+          "matched": true
+        },
+        {
+          "id": "LAB-19",
+          "observed_stdout": "[1.1, -0.5, 0.0]",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "notebook_sha256": "35729aabb9cf6addb339559e4dbbcbf48121765a3c3491bc1f3754f7385d25eb",
+      "elapsed_seconds": 0.92,
+      "comparisons": [
+        {
+          "id": "20.1",
+          "observed_stdout": "45.36\n49.75\n45.80\n45.62\n46.82",
+          "matched": true
+        },
+        {
+          "id": "LAB-20",
+          "observed_stdout": "1 29\n2 22\n4 24",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "notebook_sha256": "347c4d1b329518545ae4d692aef9652693d3e05ae0da2973e7ff8a51a1174282",
+      "elapsed_seconds": 0.62,
+      "comparisons": [
+        {
+          "id": "21.1",
+          "observed_stdout": "0.0503 0.2092\n0.0505 0.2226",
+          "matched": true
+        },
+        {
+          "id": "LAB-21",
+          "observed_stdout": "p=0.1: act 1.8, wait 0.8\np=0.3: act 1.4, wait 2.4",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "notebook_sha256": "e8ccd6791877b142653816f156ef994e297fabc0e93f4efbd5146d9a14c2c99f",
+      "elapsed_seconds": 0.83,
+      "comparisons": [
+        {
+          "id": "22.1",
+          "observed_stdout": "[46, 59, 73] 0\n[43, 45, 90] 0\n[164] 14\n0.718",
+          "matched": true
+        },
+        {
+          "id": "LAB-22",
+          "observed_stdout": "Distance 3; extra within-cluster sum of squares 10.8",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "notebook_sha256": "075bee2e8db892eb5a559bd39acfc044c2540ec4d64b9f7a52cd6f22924767f7",
+      "elapsed_seconds": 1.07,
+      "comparisons": [
+        {
+          "id": "23.1",
+          "observed_stdout": "7 53 61 0.0180\n17 66 74 0.0158\n27 61 69 0.0197",
+          "matched": true
+        },
+        {
+          "id": "23.2",
+          "observed_stdout": "0.781589 0.682413 0.682413",
+          "matched": true
+        },
+        {
+          "id": "23.3",
+          "observed_stdout": "step 0.0100: forward 0.14555420, backward 0.14555334\nstep 0.0010: forward 0.14555335, backward 0.14555334\nstep 0.0001: forward 0.14555334, backward 0.14555334",
+          "matched": true
+        },
+        {
+          "id": "LAB-23",
+          "observed_stdout": "Observed errors 0/30; upper error proportion 0.095",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "notebook_sha256": "f8b64d793101bb5d946a16719287acf947f5c9471ed2316cd04a7689ecfc964b",
+      "elapsed_seconds": 0.73,
+      "comparisons": [
+        {
+          "id": "24.1",
+          "observed_stdout": "MSE 0.0 0.25 1.0\n0 0.25 0.50\n1 0.75 0.50",
+          "matched": true
+        },
+        {
+          "id": "LAB-24",
+          "observed_stdout": "Estimated positive count 16; sensitivity 0.75",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "notebook_sha256": "85e19ff9f7c11e50120203f032341f24b3ec262d72d4a3511c95fa8f160d9609",
+      "elapsed_seconds": 0.2,
+      "comparisons": [
+        {
+          "id": "25.1",
+          "observed_stdout": "[0.375   0.14375 0.06531]\n[0.33333 0.08889 0.03278]",
+          "matched": true
+        },
+        {
+          "id": "25.2",
+          "observed_stdout": "Current values: [40, 43, 42]\nFirst and second growth: 15.92%, -1.17%\nLast-year index, start 100: chained 114.56, direct 114.31",
+          "matched": true
+        },
+        {
+          "id": "LAB-25",
+          "observed_stdout": "Households 0.50; people 0.25",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "notebook_sha256": "5daa2ec7fb2ca2136c0545aa4e92bddcd56b1c9b6ce16d0a9c74b898d46404f9",
+      "elapsed_seconds": 0.14,
+      "comparisons": [
+        {
+          "id": "26.1",
+          "observed_stdout": "0.05 0.109 False\n0.10 0.206 True\n0.30 0.500 True",
+          "matched": true
+        },
+        {
+          "id": "LAB-26",
+          "observed_stdout": "Tail mean 11.0",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "notebook_sha256": "fa3a9b84ea754d7745348215c060c0e41302721e48e4b5270bcdd07bb3938df1",
+      "elapsed_seconds": 0.17,
+      "comparisons": [
+        {
+          "id": "27.1",
+          "observed_stdout": "Proportion 0.500\nDesign standard error 0.177",
+          "matched": true
+        },
+        {
+          "id": "LAB-27",
+          "observed_stdout": "0.18\n0.28",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 28,
+      "notebook_sha256": "98c8392a6b105718d4c6188f7d3b42c85e4b4fb63e4f1d35c910b579521b9981",
+      "elapsed_seconds": 0.16,
+      "comparisons": [
+        {
+          "id": "28.1",
+          "observed_stdout": "Difference 225.00; SE 175.00\nDifference 66.67; SE 57.74",
+          "matched": true
+        },
+        {
+          "id": "LAB-28",
+          "observed_stdout": "Mean plot yield 300; pooled yield 250 kg/ha",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 29,
+      "notebook_sha256": "72f7c67b6fc6159469a97d1f50b1424d1d6ba7ee722746999f3e0d31adae88f6",
+      "elapsed_seconds": 0.21,
+      "comparisons": [
+        {
+          "id": "29.1",
+          "observed_stdout": "Gross units 108703\nCredit units 1865\nKnown-ID units outside lookback 10615\nMissing-ID share 18.7%",
+          "matched": true
+        },
+        {
+          "id": "29.2",
+          "observed_stdout": "Jaccard 0.342\nPercentile interval 0.315 0.368",
+          "matched": true
+        },
+        {
+          "id": "LAB-29",
+          "observed_stdout": "Order 0: expected cost 4.4\nOrder 1: expected cost 1.4\nOrder 2: expected cost 0.9",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "notebook_sha256": "204d7ff0a53e4df256864333ccf59d5df33ba8ff39790487e5b06f87b167c64f",
+      "elapsed_seconds": 0.14,
+      "comparisons": [
+        {
+          "id": "30.1",
+          "observed_stdout": "Incumbent coverage 50% inclusion 16.7%, exclusion 50%\nFitted coverage 60% inclusion 0.0%, exclusion 40%",
+          "matched": true
+        },
+        {
+          "id": "30.2",
+          "observed_stdout": "Difference of changes 8.522\nPublished adjusted value 8.466\nNormal limits 2.78 14.15\nT retained 93.9%\nC retained 92.8%",
+          "matched": true
+        },
+        {
+          "id": "LAB-30",
+          "observed_stdout": "BC 10",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 31,
+      "notebook_sha256": "0fc242afea0e6be24d078a752c8600f2faabfaa2ced94c89de339187adaebea7",
+      "elapsed_seconds": 0.2,
+      "comparisons": [
+        {
+          "id": "31.1",
+          "observed_stdout": "f639ff87911c 2 5.0\n0b1df1926448 2 6.0\nb525311ac3d8 2 5.0",
+          "matched": true
+        },
+        {
+          "id": "LAB-31",
+          "observed_stdout": "False True",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "notebook_sha256": "af2f65fccda34072e09a705104a266b7c84d36f5994b617544abc895b50bf82c",
+      "elapsed_seconds": 0.12,
+      "comparisons": [
+        {
+          "id": "32.1",
+          "observed_stdout": "row and household rates: 2/3 1/2\ndeliberate negative test: grain changed",
+          "matched": true
+        },
+        {
+          "id": "LAB-32",
+          "observed_stdout": "Pooled 0.333; mean site rate 0.438",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 33,
+      "notebook_sha256": "137fefb72d4c76c0003135dbdd8d26f0049b523c7996f0bbe7385604586d1294",
+      "elapsed_seconds": 1.05,
+      "comparisons": [
+        {
+          "id": "33.1",
+          "observed_stdout": "Channel A accounted for 3 of 5 distinct cases.",
+          "matched": true
+        },
+        {
+          "id": "33.2",
+          "observed_stdout": "A 66.7 66.7\nB 16.7 16.7\nC 16.7 16.6",
+          "matched": true
+        },
+        {
+          "id": "LAB-33",
+          "observed_stdout": "['33.4', '33.3', '33.3'] 100.0",
+          "matched": true
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "notebook_sha256": "51b82f64e8a9b3ba53d811983934417f5092f8fa8018fed2c8b99a66756c6f8f",
+      "elapsed_seconds": 0.16,
+      "comparisons": [
+        {
+          "id": "34.1",
+          "observed_stdout": "Weighted exclusion 0.455\nWeighted inclusion 0.250",
+          "matched": true
+        },
+        {
+          "id": "LAB-34",
+          "observed_stdout": "Individual 0.40; both of a given pair 0.15",
+          "matched": true
+        }
+      ]
+    }
+  ]
+}

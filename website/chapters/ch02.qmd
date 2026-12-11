@@ -1,0 +1,52 @@
+---
+title: Chapter 2. Python Programming Fundamentals for Scientific Research
+---
+
+Part I · Printed pages 11–19
+
+Turn a small expenditure file into a tested per-person summary. Distinguish a genuine zero, an unavailable input and an invalid denominator.
+
+<div class="actions"><a href="../materials/chapters/02/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-02.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Trace branches, loops and exceptions on edge cases.
+- Implement a reusable per-person transformation.
+- Calculate the effect of rounding before aggregation.
+- Validate imported types and handle missing entries.
+- Reproduce the workflow using a new input file.
+
+## Work through the laboratory
+
+**Preparation.** Chapter 1. Arithmetic and the distinction between values and missing records. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 2.1 · Calculate an exact household rate and preserve zero
+
+<a href="../materials/chapters/02/listings/listing_2_1.py" download>Download listing 2.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+10000/3 pesewas per resident-week
+~~~
+
+### Listing 2.2 · Audit the five rows from an in-memory CSV
+
+<a href="../materials/chapters/02/listings/listing_2_2.py" download>Download listing 2.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+['A', 'B', 'E'] [('C', 'missing amount'), ('D', 'invalid size')]
+20001 7
+~~~
+
+## Apply the method
+
+Submit a parser test for three records that arrive from a single-pass reader. Include a true zero and a missing input. State which records enter each denominator and show how a second iteration over the reader changes your result.
+
+<ul class="resource-list"><li><a href="../materials/chapters/02/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/02/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch02/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch01.html">Previous · Research questions</a><a href="../chapters/ch03.html">Next · Research software</a></nav>

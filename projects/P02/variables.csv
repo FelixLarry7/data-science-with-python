@@ -1,0 +1,7 @@
+Project,Field,Meaning or units,Construction and missingness
+P02,hh_id,One anonymised key per household,Constructed keys in the fixture. The private adapter rejects repeated or missing keys.
+P02,welfare,Annual consumption per adult equivalent in the price basis of its line,Ghana welfare requires the provider’s spatial and temporal deflators and equivalence scale. The fixture uses arbitrary units.
+P02,"weight, size",Household survey weight and household members,"Use weight for households and weight times size for persons. Nonpositive, missing or fractional sizes fail validation."
+P02,"stratum, psu",Sampling stratum and first-stage enumeration area,Required in private mode. The joint stratum/PSU key identifies variance clusters. A singleton requires a documented variance convention.
+P02,"p0, p1, p2","Person or household FGT index, output multiplied by 100",P0 compares welfare strictly below the line. P1 averages positive proportional shortfalls and P2 averages their squares.
+P02,"lower95_pct, upper95_pct",Provider-reported lower and upper direct-survey confidence limits for headcount,Source is the GSS mapping brief. Blank gap and severity interval evidence is never inferred from headcount.

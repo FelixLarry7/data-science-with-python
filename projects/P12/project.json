@@ -1,0 +1,85 @@
+{
+  "id": "P12",
+  "title": "Ghana LEAP 1000 policy evaluation",
+  "question": "What is the local effect of crossing the documented eligibility-score threshold on a prespecified household outcome? Start from the 2015 and 2017 LEAP 1000 guides and authorized files.",
+  "description": "The Ghana evaluation team estimated that assigned households’ monthly real consumption fell GH¢8.466 less per adult equivalent than in the comparison group from 2015 to 2017 (community-clustered SE 2.90). Public group means support a descriptive difference of GH¢8.522; the local effect at the Ghana eligibility boundary remains unestimated. In a separate, independently calculated Mexican comparison, early PROGRESA villages had 2.98 percentage points higher school enrolment in October 1998 than delayed villages (95% cluster interval 0.68–5.28). The populations, treatments, outcomes and identifying designs differ.",
+  "decision": "The Ghana evaluation team estimated that assigned households’ monthly real consumption fell GH¢8.466 less per adult equivalent than in the comparison group from 2015 to 2017 (community-clustered SE 2.90). Public group means support a descriptive difference of GH¢8.522; the local effect at the Ghana eligibility boundary remains unestimated. In a separate, independently calculated Mexican comparison, early PROGRESA villages had 2.98 percentage points higher school enrolment in October 1998 than delayed villages (95% cluster interval 0.68–5.28). The populations, treatments, outcomes and identifying designs differ.",
+  "objectives": [
+    "Distinguish eligibility, receipt and the estimand supported by a programme design.",
+    "Reconcile reported Ghana estimates and evaluate the scope of an alternative randomized design."
+  ],
+  "chapters": [
+    30,
+    15
+  ],
+  "status": "Ghana published panel-DID evidence and sensitivity; separate Mexican PROGRESA child-file reanalysis; private Ghana threshold computation demonstrated only on a synthetic test",
+  "limit": "Ghanaian results reconstruct published panel comparisons and assumptions. No Ghanaian household threshold effect was estimated. The plotted Mexican results use group moments in a distinct experiment and cannot identify a LEAP effect.",
+  "chart": {
+    "file": "mexico_enrollment.csv",
+    "label": "weighting",
+    "value": "early_minus_delayed_pp",
+    "title": "Mexican enrolment contrasts in November 1999",
+    "unit": "early minus delayed, percentage points",
+    "where": {
+      "period_or_sample": "1999-11"
+    },
+    "multiplier": 1,
+    "places": 2,
+    "low": "normal_low_pp",
+    "high": "normal_high_pp",
+    "labels": {
+      "child": "Child weighted",
+      "equal village": "Equal village"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ghana LEAP 1000 Programme: Endline Evaluation Report",
+      "provider": "Ghana LEAP 1000 Impact Evaluation Team and Ministry of Gender, Children and Social Protection / UNICEF Innocenti",
+      "url": "https://www.unicef.org/innocenti/media/9296/file/UNICEF-Innocenti-Ghana-LEAP-endline-evaluation-report.pdf",
+      "conditions": "Public report consulted. Package reproduces selected factual aggregate values with attribution, calculations and original illustrations. The report and its graphics are not redistributed; the public report is not a microdata licence."
+    },
+    {
+      "title": "LEAP 1000 basic information and data use instructions",
+      "provider": "The Transfer Project, Carolina Population Center, University of North Carolina at Chapel Hill",
+      "url": "https://data.cpc.unc.edu/docs/Ghana_LEAP_1000_Basic_Information_and_Data_Use_Instructions.pdf",
+      "conditions": "Portal states that non-sensitive data require an approved restricted-use application, data-use agreement and security pledge. Sensitive data require additional IRB approval and a data security plan. No application was made; no Ghana records are distributed."
+    },
+    {
+      "title": "Ghana LEAP 1000 Programme: Baseline Evaluation Report",
+      "provider": "Ghana LEAP 1000 Impact Evaluation Team and Ministry of Gender, Children and Social Protection / UNICEF Innocenti",
+      "url": "https://www.unicef.org/innocenti/media/9291/file/UNICEF-Innocenti-Ghana-LEAP-baseline-evaluation-report.pdf",
+      "conditions": "Public report for study design and baseline population. Only original summaries and links are provided."
+    },
+    {
+      "title": "Government Antipoverty Programming and Intimate Partner Violence in Ghana",
+      "provider": "Peterman, A., Valli, E., and Palermo, T. (Economic Development and Cultural Change)",
+      "url": "https://doi.org/10.1086/713767",
+      "conditions": "Study consulted for its numerical standardised score threshold and support in the evaluation. No sensitive individual health or violence variables, outcomes, or data were requested or used."
+    },
+    {
+      "title": "Multiple Testing and Heterogeneous Treatment Effects: Re-evaluating the Effect of PROGRESA on School Enrollment [data, version 1]",
+      "provider": "Soohyung Lee and Azeem M. Shaikh; Journal of Applied Econometrics Data Archive / ZBW – Leibniz Information Centre for Economics",
+      "url": "https://doi.org/10.15456/jae.2022321.0714168468",
+      "conditions": "ZBW’s data DOI records CC BY 4.0. The authors’ original journal archive delivered the same named dataset and documentation. Our transformations create arm-level sufficient statistics and new estimates. No child-, village- or household-level rows or reusable identifiers are redistributed. Attribution applies to this academic deposit, not to every historical PROGRESA collection."
+    },
+    {
+      "title": "Lee and Shaikh deposit: author readme and archived data ZIP",
+      "provider": "Journal of Applied Econometrics / Queen’s University",
+      "url": "http://qed.econ.queensu.ca/jae/datasets/lee007/",
+      "conditions": "Public author-deposited archive linked from the journal article. Read the 11-field codebook, download ls-files.zip, and retain licensed source attribution. The deposited child-wave extract is distinct from the original IFPRI catalogue and its terms."
+    },
+    {
+      "title": "Multiple Testing and Heterogeneous Treatment Effects: Re-evaluating the Effect of PROGRESA on School Enrollment",
+      "provider": "Lee, S., and Shaikh, A. M., Journal of Applied Econometrics",
+      "url": "https://doi.org/10.1002/jae.2327",
+      "conditions": "Authors’ public article copy was inspected for sampling and Table I, p. 623. Calculations use the separately licensed data deposit. No article, chart or reproduced table is distributed."
+    },
+    {
+      "title": "Mexico, evaluation of PROGRESA: original study catalogue",
+      "provider": "International Food Policy Research Institute and PROGRESA",
+      "url": "https://doi.org/10.7910/DVN/05BMJY",
+      "conditions": "Separate IFPRI catalogue with its own dataset-specific terms. The DataCite record points to the deposit’s custom licence. No material from this catalogue was used. The separate Lee–Shaikh deposit supplies the analysis."
+    }
+  ]
+}

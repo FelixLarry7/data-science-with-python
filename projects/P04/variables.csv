@@ -1,0 +1,8 @@
+Project,Field,Meaning or units,Construction and missingness
+P04,"Cnsmr, Manuf, HiTec, Hlth, Other","Five monthly value-weighted industry returns, percentage points",Select the monthly value-weighted panel by its exact heading. Negative sentinels −99.99 and −999 indicate missing provider values. No selected value was missing.
+P04,portfolio loss,Negative of the arithmetic mean of the five industry returns divided by 100,One-month decimal loss. Rebalance to fixed weights of 0.20 each month. A positive value denotes negative investment performance.
+P04,historical_var and gaussian_var,One-month 95% loss quantile,Computed before the forecast month using 60 past observations. Frozen quarterly diagnostics store the sum of the three monthly forecasts in each quarter.
+P04,historical_es,Average of the three largest past losses,Quarterly diagnostics sum the three monthly ES estimates. The published average divides the sum by the number of forecasts.
+P04,historical_hit and gaussian_hit,Indicator that realised loss strictly exceeds the corresponding forecast,The public monthly evidence contains only date and two 0/1 indicators. Quarterly records store sums of the indicators.
+P04,historical_loss and gaussian_loss,0.95 quantile or pinball loss in decimal units,Multiply realised loss minus forecast by 0.95 if nonnegative and −0.05 otherwise. Frozen quarterly records store sums.
+P04,bin_25bp and replicates,Rounded histogram bin index and number of resampled estimates in that bin,"A bin of 32 corresponds to an 8.00% monthly loss. Counts sum to 2,000 per block length and tail measure."

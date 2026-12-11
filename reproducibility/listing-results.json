@@ -1,0 +1,345 @@
+{
+  "1.1": {
+    "path": "chapters/01/listings/listing_1_1.py",
+    "exit": 0,
+    "stdout": "Mean: 3.975 percent\nEquivalent: 3.951 percent\nShift: 1.125 points",
+    "stderr": "",
+    "sha256": "fe173fe776ac9fbef35c8f329fe96b226c41ee9743658bf7aae292860de70f94"
+  },
+  "2.1": {
+    "path": "chapters/02/listings/listing_2_1.py",
+    "exit": 0,
+    "stdout": "10000/3 pesewas per resident-week",
+    "stderr": "",
+    "sha256": "59e18567d01c629e1b7e558aecb1d3ad022bea5e965fe3f4eefd094ec0b5aa4f"
+  },
+  "2.2": {
+    "path": "chapters/02/listings/listing_2_2.py",
+    "exit": 0,
+    "stdout": "['A', 'B', 'E'] [('C', 'missing amount'), ('D', 'invalid size')]\n20001 7",
+    "stderr": "",
+    "sha256": "f04ad470f46b888422a01a760d46340c13fa7bde4161f67a79caa02f35c42d9b"
+  },
+  "3.1": {
+    "path": "chapters/03/listings/listing_3_1.py",
+    "exit": 0,
+    "stdout": "[('A', '20'), ('B', '10')]",
+    "stderr": "",
+    "sha256": "581583cc2740cd529fed65104019a57b7b6cb4d30a5948d29a2e4f737691ab33"
+  },
+  "3.2": {
+    "path": "chapters/03/listings/listing_3_2.py",
+    "exit": 0,
+    "stdout": "110 70 2",
+    "stderr": "",
+    "sha256": "824ab08ff0c359fd57ca9621d10d242749dc0862c22d2fa741c8cc9c4d80e284"
+  },
+  "4.1": {
+    "path": "chapters/04/listings/listing_4_1.py",
+    "exit": 0,
+    "stdout": "[3.0, 2.5] 2 1.5",
+    "stderr": "",
+    "sha256": "d0a09a7d9c9713991ebe2a07ea245235693470e708116a5b4186c790ceb05fd3"
+  },
+  "4.2": {
+    "path": "chapters/04/listings/listing_4_2.py",
+    "exit": 0,
+    "stdout": "Mean=0.33400; estimated SE=0.00474\nTheoretical SE=0.00471",
+    "stderr": "",
+    "sha256": "ec0fe46cfe7461685785607b92f897bd71dff4c13b098a73e52b454888c305c3"
+  },
+  "5.1": {
+    "path": "chapters/05/listings/listing_5_1.py",
+    "exit": 0,
+    "stdout": "50 90\n10",
+    "stderr": "",
+    "sha256": "30f558f103e53ce21d43c89537b61948c44b4270a831f1116a93e3025a3f685e"
+  },
+  "6.1": {
+    "path": "chapters/06/listings/listing_6_1.py",
+    "exit": 0,
+    "stdout": "[(2019, 6.5, '%'), (2020, 0.5, '%'), (2021, 5.1, '%'), (2022, 3.8, '%')]",
+    "stderr": "",
+    "sha256": "770e8f9a50f42b72da16ab987ade48af08496ae73174d7e74d01214a317880a3"
+  },
+  "6.2": {
+    "path": "chapters/06/listings/listing_6_2.py",
+    "exit": 0,
+    "stdout": "rows after failure: 0\n[(2019, 65), (2020, 5)]",
+    "stderr": "",
+    "sha256": "1a6c1d1e80d9a46e8ae3442979d9c99a747b9ce149f1c27dc3e868caff3e61e2"
+  },
+  "7.1": {
+    "path": "chapters/07/listings/listing_7_1.py",
+    "exit": 0,
+    "stdout": "67.5 60.0",
+    "stderr": "",
+    "sha256": "3b6f7013e004f4493515471e434699780373733c16e8a58cb064c4844190f391"
+  },
+  "8.1": {
+    "path": "chapters/08/listings/listing_8_1.py",
+    "exit": 0,
+    "stdout": "A 100 50 32 18 0.5\nB 100 30 6 64 0.7",
+    "stderr": "",
+    "sha256": "c59eb859cf4f82e980c5c1028dc3d894f714c387b86772110ff053ec1fc0a2d4"
+  },
+  "9.1": {
+    "path": "chapters/09/listings/listing_9_1.py",
+    "exit": 0,
+    "stdout": "Alarms 5759, predictive value 0.3126\nAnalytical predictive value 0.3147",
+    "stderr": "",
+    "sha256": "e1a36b30948c91113e1e86b450c490b352ecc346bebab50e8e42346d7f5b859f"
+  },
+  "10.1": {
+    "path": "chapters/10/listings/listing_10_1.py",
+    "exit": 0,
+    "stdout": "Target 0.6667, expected raw mean 0.6250",
+    "stderr": "",
+    "sha256": "39c71e85fe8bc1fc61a24f91d173b546f8147a2a46d4a265df156569881595d4"
+  },
+  "11.1": {
+    "path": "chapters/11/listings/listing_11_1.py",
+    "exit": 0,
+    "stdout": "Difference 8.667, p 0.100, upper 0.050",
+    "stderr": "",
+    "sha256": "3443267097ce74d3ad4b75c362312b092c2603989ce54d454628abb8704c3bda"
+  },
+  "12.1": {
+    "path": "chapters/12/listings/listing_12_1.py",
+    "exit": 0,
+    "stdout": "Mean 0.2667, simulated 0.2669\nMCSE 0.00025, interval 0.1273 0.4354",
+    "stderr": "",
+    "sha256": "3a17786e17925c26da9b300649586250f734b6e642f8771ea3721566c92f2bd4"
+  },
+  "13.1": {
+    "path": "chapters/13/listings/listing_13_1.py",
+    "exit": 0,
+    "stdout": "[0.4 2.4] 1.2 2",
+    "stderr": "",
+    "sha256": "f608587e8299eb8bdc6a1301e2beb1d0645d19b0b58b4a166b7dd1601e42ab7e"
+  },
+  "13.2": {
+    "path": "chapters/13/listings/listing_13_2.py",
+    "exit": 0,
+    "stdout": "[147.48  48.52] [59.96  6.64]",
+    "stderr": "",
+    "sha256": "a8dadcbd2ae8e913e7487bda58908d2f8b00b5ce1d3a9438156b4408d0a99d29"
+  },
+  "13.3": {
+    "path": "chapters/13/listings/listing_13_3.py",
+    "exit": 0,
+    "stdout": "138 48.52 54.65",
+    "stderr": "",
+    "sha256": "bd6f1f2c3a2986abeaafbaac528ee8c5b6c90b06f3614f39652088f11d94b4a2"
+  },
+  "14.1": {
+    "path": "chapters/14/listings/listing_14_1.py",
+    "exit": 0,
+    "stdout": "Logit True -0.3671\nProbit True -0.2241\nLog True -0.1919\nLog True -0.1919",
+    "stderr": "",
+    "sha256": "cb9bcef3d7777d061bfcd717d9b909fed087817ae1468ff294c3fc3da9a88f40"
+  },
+  "15.1": {
+    "path": "chapters/15/listings/listing_15_1.py",
+    "exit": 0,
+    "stdout": "0 14.0 30.0\n1 17.0 30.0\nRaw difference 7.0",
+    "stderr": "",
+    "sha256": "f52cd5646e78433b7bb5ee9daa667d53bbba39722969d2073419f15aea74a71a"
+  },
+  "16.1": {
+    "path": "chapters/16/listings/listing_16_1.py",
+    "exit": 0,
+    "stdout": "1 28 [0.4464 0.4309 0.399  0.9643]\n4 28 [0.6058 0.5373 0.5298 0.9286]",
+    "stderr": "",
+    "sha256": "7d2a4fb933965770d0a53b9e47fc258dfd80412409671c5a192295cb3e9b4f52"
+  },
+  "17.1": {
+    "path": "chapters/17/listings/listing_17_1.py",
+    "exit": 0,
+    "stdout": "1 89 21.91\n2 89 21.95\n3 88 20.9\n4 88 14.55\n5 88 22.33\nPooled MAE [65.07 44.73]",
+    "stderr": "",
+    "sha256": "a0169449143decb5f01d18410fe2456a70c829a0257b56b3635c31f85b4df238"
+  },
+  "18.1": {
+    "path": "chapters/18/listings/listing_18_1.py",
+    "exit": 0,
+    "stdout": "['b__balance', 'c__channel_app', 'c__channel_branch']\n[[0.    0.    0.   ]\n [4.243 0.    1.   ]]",
+    "stderr": "",
+    "sha256": "34eb7fe1622b3bc0e7de27d3c3ee1bc051a13e8744997593872e6199f7424b1e"
+  },
+  "18.2": {
+    "path": "chapters/18/listings/listing_18_2.py",
+    "exit": 0,
+    "stdout": "0.25 0.1875\n0.0 0.0",
+    "stderr": "",
+    "sha256": "dcef06534b44ddfdd3e67f8e3df36d26ee3d04eb285a1c4a954f5f898e5933af"
+  },
+  "19.1": {
+    "path": "chapters/19/listings/listing_19_1.py",
+    "exit": 0,
+    "stdout": "1 ridge 30 45.78 43.27\n1 lasso 0.5 45.84 43.07\n2 ridge 1 43.57 48.22\n2 lasso 0.5 43.59 48.53\n3 ridge 1 45.83 43.3\n3 lasso 2 45.87 43.13\n4 ridge 1 44.96 41.84\n4 lasso 0.5 44.72 41.98",
+    "stderr": "",
+    "sha256": "6d7363db44eb525cf7b96d0275c122af39d80dba7e5b01b562f6293d2b733cfb"
+  },
+  "20.1": {
+    "path": "chapters/20/listings/listing_20_1.py",
+    "exit": 0,
+    "stdout": "45.36\n49.75\n45.80\n45.62\n46.82",
+    "stderr": "",
+    "sha256": "79aca485970672d597609d9d55bcc95c0715ed75f57a2d0d5fa52922c23a16d4"
+  },
+  "21.1": {
+    "path": "chapters/21/listings/listing_21_1.py",
+    "exit": 0,
+    "stdout": "0.0503 0.2092\n0.0505 0.2226",
+    "stderr": "",
+    "sha256": "3c4f255777d0b8388f7ad3cc3d8f063c6daf78f00c54a3b772ea3230c221bf94"
+  },
+  "22.1": {
+    "path": "chapters/22/listings/listing_22_1.py",
+    "exit": 0,
+    "stdout": "[46, 59, 73] 0\n[43, 45, 90] 0\n[164] 14\n0.718",
+    "stderr": "",
+    "sha256": "e66343f832663c0b86eb543997fd19ba5f0b6ff9175a801d9a7c3f01e8591406"
+  },
+  "23.1": {
+    "path": "chapters/23/listings/listing_23_1.py",
+    "exit": 0,
+    "stdout": "7 53 61 0.0180\n17 66 74 0.0158\n27 61 69 0.0197",
+    "stderr": "",
+    "sha256": "044d23799f1ad0865bc5412ff06051139acb1f240cd25441d8bab8bd8afab2b0"
+  },
+  "23.2": {
+    "path": "chapters/23/listings/listing_23_2.py",
+    "exit": 0,
+    "stdout": "0.781589 0.682413 0.682413",
+    "stderr": "",
+    "sha256": "0273d01f88f88778bbf49ed0283d8346b504c5356d1329c96f4068a60da0e074"
+  },
+  "24.1": {
+    "path": "chapters/24/listings/listing_24_1.py",
+    "exit": 0,
+    "stdout": "MSE 0.0 0.25 1.0\n0 0.25 0.50\n1 0.75 0.50",
+    "stderr": "",
+    "sha256": "09d070a82576416a146220d95d4a9034fe37fa4d1ff94539c9bbb29af3181005"
+  },
+  "25.1": {
+    "path": "chapters/25/listings/listing_25_1.py",
+    "exit": 0,
+    "stdout": "[0.375   0.14375 0.06531]\n[0.33333 0.08889 0.03278]",
+    "stderr": "",
+    "sha256": "beac70967e6677a28645c735892b527b031e777518e3fb4eeb3233a5127dbdcc"
+  },
+  "26.1": {
+    "path": "chapters/26/listings/listing_26_1.py",
+    "exit": 0,
+    "stdout": "0.05 0.109 False\n0.10 0.206 True\n0.30 0.500 True",
+    "stderr": "",
+    "sha256": "c43752645379d4d3e3942c565ef8dc487fa2d2dbeca233b5451174d3614a50e5"
+  },
+  "27.1": {
+    "path": "chapters/27/listings/listing_27_1.py",
+    "exit": 0,
+    "stdout": "Proportion 0.500\nDesign standard error 0.177",
+    "stderr": "",
+    "sha256": "1ae7eba2dc466fbd988d35508872c87c88540c254fff8b44141f0c2bf9dc807c"
+  },
+  "28.1": {
+    "path": "chapters/28/listings/listing_28_1.py",
+    "exit": 0,
+    "stdout": "Difference 225.00; SE 175.00\nDifference 66.67; SE 57.74",
+    "stderr": "",
+    "sha256": "d28231ab49fdb39f6ca232f2fa554fc8dc0049515fe2d01fc2c3653966bba97d"
+  },
+  "29.1": {
+    "path": "chapters/29/listings/listing_29_1.py",
+    "exit": 0,
+    "stdout": "Gross units 108703\nCredit units 1865\nKnown-ID units outside lookback 10615\nMissing-ID share 18.7%",
+    "stderr": "",
+    "sha256": "64e132352b09f954c55c5e570ee90f25f54dbd97897ea79f23cff77eef27e8bc"
+  },
+  "29.2": {
+    "path": "chapters/29/listings/listing_29_2.py",
+    "exit": 0,
+    "stdout": "Jaccard 0.342\nPercentile interval 0.315 0.368",
+    "stderr": "",
+    "sha256": "32ee08fba986a4e865884bd5028a103d25219851378bc35b35d94706c0d2e6f2"
+  },
+  "30.1": {
+    "path": "chapters/30/listings/listing_30_1.py",
+    "exit": 0,
+    "stdout": "Incumbent coverage 50% inclusion 16.7%, exclusion 50%\nFitted coverage 60% inclusion 0.0%, exclusion 40%",
+    "stderr": "",
+    "sha256": "0cfb0ce2d6fac8d211c8da0a7389d9f101d19605465b07b1f5e9986531ec8ef5"
+  },
+  "30.2": {
+    "path": "chapters/30/listings/listing_30_2.py",
+    "exit": 0,
+    "stdout": "Difference of changes 8.522\nPublished adjusted value 8.466\nNormal limits 2.78 14.15\nT retained 93.9%\nC retained 92.8%",
+    "stderr": "",
+    "sha256": "2edcbcd90817e01390001f81faee293de219ee83fc325212016f15c279fb412d"
+  },
+  "31.1": {
+    "path": "chapters/31/listings/listing_31_1.py",
+    "exit": 0,
+    "stdout": "f639ff87911c 2 5.0\n0b1df1926448 2 6.0\nb525311ac3d8 2 5.0",
+    "stderr": "",
+    "sha256": "9fd97d8ace68a99879c7145d7891bbbb1084e6c9ef754bb303eaf24b486962fd"
+  },
+  "32.1": {
+    "path": "chapters/32/listings/listing_32_1.py",
+    "exit": 0,
+    "stdout": "row and household rates: 2/3 1/2\ndeliberate negative test: grain changed",
+    "stderr": "",
+    "sha256": "bdb23009f2b4bd4560d18e51a02d0a37fd3a961c439c4ebffd5e44da1b508fdb"
+  },
+  "33.1": {
+    "path": "chapters/33/listings/listing_33_1.py",
+    "exit": 0,
+    "stdout": "Channel A accounted for 3 of 5 distinct cases.",
+    "stderr": "",
+    "sha256": "8ed2fb9dd4643a4bd5714f842070b82c98f6a155709bf2e2b3aee363e0e383c1"
+  },
+  "33.2": {
+    "path": "chapters/33/listings/listing_33_2.py",
+    "exit": 0,
+    "stdout": "A 66.7 66.7\nB 16.7 16.7\nC 16.7 16.6",
+    "stderr": "",
+    "sha256": "156f78f7b682c10ad492e54b82225f6a222ab62f9a32dfe01225b90c6fa7536d"
+  },
+  "34.1": {
+    "path": "chapters/34/listings/listing_34_1.py",
+    "exit": 0,
+    "stdout": "Weighted exclusion 0.455\nWeighted inclusion 0.250",
+    "stderr": "",
+    "sha256": "be5f2e0173a1f23ea53064836d75b10a7602672b23204455078fb595fc21baf2"
+  },
+  "10.2": {
+    "path": "chapters/10/listings/listing_10_2.py",
+    "exit": 0,
+    "stdout": "Pair estimates: [30, 30, 40]\nDesign mean, variance, diagonal: 32 16 200",
+    "stderr": "",
+    "sha256": "45b522096c2e1ab2507acba3f9e711d0aaf95ed562a3dd168b04ff16ecd3f06e"
+  },
+  "15.2": {
+    "path": "chapters/15/listings/listing_15_2.py",
+    "exit": 0,
+    "stdout": "Defier share 0.00: complier effect [0.200, 0.200]\nDefier share 0.05: complier effect [0.029, 0.314]\nDefier share 0.10: complier effect [-0.100, 0.400]",
+    "stderr": "",
+    "sha256": "870a5fa95f2114972cf43b98054d41b505a126efda95f9e670c375eeff084650"
+  },
+  "23.3": {
+    "path": "chapters/23/listings/listing_23_3.py",
+    "exit": 0,
+    "stdout": "step 0.0100: forward 0.14555420, backward 0.14555334\nstep 0.0010: forward 0.14555335, backward 0.14555334\nstep 0.0001: forward 0.14555334, backward 0.14555334",
+    "stderr": "",
+    "sha256": "da44c7e4531a36469774aecb0351381723279c5b23414b995632715cba53f5c6"
+  },
+  "25.2": {
+    "path": "chapters/25/listings/listing_25_2.py",
+    "exit": 0,
+    "stdout": "Current values: [40, 43, 42]\nFirst and second growth: 15.92%, -1.17%\nLast-year index, start 100: chained 114.56, direct 114.31",
+    "stderr": "",
+    "sha256": "8fd7ac1aff0dbe203305e0550a71ba2238b3ceeb51a8b13381e9757063c15c61"
+  }
+}

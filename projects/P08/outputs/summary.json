@@ -1,0 +1,9 @@
+{
+  "scope": "Unweighted item-response shares in two NLPS files; separately attributed GHS5 household survey context",
+  "observed_difference_percentage_points": 9.8828,
+  "national_phone_change": null,
+  "empirical_phone_subgroup_intervals": null,
+  "national_FIES_prevalence": null,
+  "other_survey_urban_minus_rural_pp": 5.0,
+  "other_survey_female_minus_male_headed_pp": 13.9
+}

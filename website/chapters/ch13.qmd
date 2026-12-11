@@ -1,0 +1,65 @@
+---
+title: Chapter 13. Linear Regression, Matrix Estimation, and Statistical Diagnostics
+---
+
+Part IV · Printed pages 117–130
+
+Estimate an expenditure association with a designed fixture and an observational sample. Check the algebra, the software conventions and the economic interpretation.
+
+<div class="actions"><a href="../materials/chapters/13/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-13.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Specify a conditional mean and the scope of its slope.
+- Implement QR least squares and a statsmodels comparison.
+- Derive OLS normal equations and a sandwich variance.
+- Evaluate influence, heteroskedasticity and collinearity.
+- Interpret scale, uncertainty and model limitations.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 4 and 9–11. Matrix algebra and sampling inference. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 13.1 · Solve the fixture by QR
+
+<a href="../materials/chapters/13/listings/listing_13_1.py" download>Download listing 13.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[0.4 2.4] 1.2 2
+~~~
+
+### Listing 13.2 · Reconcile the coefficient and its uncertainty
+
+<a href="../materials/chapters/13/listings/listing_13_2.py" download>Download listing 13.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[147.48  48.52] [59.96  6.64]
+~~~
+
+### Listing 13.3 · Measure the single-record sensitivity
+
+<a href="../materials/chapters/13/listings/listing_13_3.py" download>Download listing 13.3 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+138 48.52 54.65
+~~~
+
+## Apply the method
+
+Remove the most influential household and refit the model. Compare a fitted contrast and its uncertainty at two supported incomes. State which target changes if the revised line is interpreted as a population spending relationship.
+
+<ul class="resource-list"><li><a href="../materials/chapters/13/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/13/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch13/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P07 · Crop productivity and adoption](../projects/p07.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch12.html">Previous · Bayesian inference</a><a href="../chapters/ch14.html">Next · Generalized linear models</a></nav>

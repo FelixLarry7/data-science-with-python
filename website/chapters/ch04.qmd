@@ -1,0 +1,52 @@
+---
+title: Chapter 4. NumPy, SciPy, Linear Algebra, and Numerical Computation
+---
+
+Part I · Printed pages 29–37
+
+Recover coefficients from a designed linear system, then vary conditioning and precision. Introduce numerical integration, optimization and seeded simulation.
+
+<div class="actions"><a href="../materials/chapters/04/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-04.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Predict dimensions under slicing and broadcasting.
+- Implement least squares with QR or SVD.
+- Derive the consequence of near-collinear columns.
+- Assess quadrature and optimization error against a benchmark.
+- Reproduce a Monte Carlo estimate with error bounds.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 2–3. Algebra, sums and matrix multiplication. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 4.1 · Fit the designed line by QR and compare its residuals
+
+<a href="../materials/chapters/04/listings/listing_4_1.py" download>Download listing 4.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+[3.0, 2.5] 2 1.5
+~~~
+
+### Listing 4.2 · Estimate the integral with a seeded random generator
+
+<a href="../materials/chapters/04/listings/listing_4_2.py" download>Download listing 4.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Mean=0.33400; estimated SE=0.00474
+Theoretical SE=0.00471
+~~~
+
+## Apply the method
+
+Change the small singular value in the calibration example while holding the measurement disturbance fixed. Submit coefficient and fitted-value changes side by side, with the units of the extrapolated prediction.
+
+<ul class="resource-list"><li><a href="../materials/chapters/04/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/04/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch04/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch03.html">Previous · Research software</a><a href="../chapters/ch05.html">Next · Data manipulation</a></nav>

@@ -1,0 +1,62 @@
+{
+  "id": "P02",
+  "title": "Household poverty and welfare",
+  "question": "What are the headcount, depth and severity of poverty in Ghanaian households and persons? Use GLSS7 welfare aggregates, household weights, size, poverty lines and geographic price conventions.",
+  "description": "Ghana Statistical Service reported that 23.4% of people lived below its upper consumption-poverty line in 2016/17. Its separately published direct-survey 95% confidence interval is 21.7% to 25.2%. The national poverty gap was 8.4% of the line and the squared-gap index was 4.3 on a 0–100 scale. The rural headcount of 39.5%, compared with 7.8% in urban areas, supports examining historical rural service reach alongside the depth of deprivation.",
+  "decision": "Ghana Statistical Service reported that 23.4% of people lived below its upper consumption-poverty line in 2016/17. Its separately published direct-survey 95% confidence interval is 21.7% to 25.2%. The national poverty gap was 8.4% of the line and the squared-gap index was 4.3 on a 0–100 scale. The rural headcount of 39.5%, compared with 7.8% in urban areas, supports examining historical rural service reach alongside the depth of deprivation.",
+  "objectives": [
+    "Distinguish person- and household-weighted headcounts, depth and severity.",
+    "Reconcile the national Ghana benchmark and interpret a threshold change."
+  ],
+  "chapters": [
+    25,
+    10
+  ],
+  "status": "Published Ghana survey aggregates and direct headcount interval; constructed threshold experiment and optional household-file estimator",
+  "limit": "The Ghana result uses published person-weighted statistics. The threshold experiment uses a constructed fixture. Replicating household-level Ghana estimates or Nigerian welfare measures requires authorised microdata and compatible welfare definitions.",
+  "chart": {
+    "file": "reported_uncertainty.csv",
+    "label": "domain",
+    "value": "p0_pct",
+    "title": "Published poverty headcounts in 2016/17",
+    "unit": "percent of people",
+    "where": {},
+    "multiplier": 1,
+    "places": 1,
+    "low": "lower95_pct",
+    "high": "upper95_pct",
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "Ghana Living Standards Survey Round 7: Poverty Trends in Ghana 2005–2017",
+      "provider": "Ghana Statistical Service",
+      "url": "https://www2.statsghana.gov.gh/docfiles/publications/GLSS7/Poverty%20Profile%20Report_2005%20-%202017.pdf",
+      "conditions": "Selected published aggregate facts are attributed and restated in an original analytical table. Publication of the report does not confer household-file access or a blanket republication licence. No report pages or source microdata are included."
+    },
+    {
+      "title": "Ghana Poverty Mapping Brief – 2016/17, Table 1",
+      "provider": "Ghana Statistical Service",
+      "url": "https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/SAE%20District%20Poverty%20Ghana%202017%5B73%5D.pdf",
+      "conditions": "The report credits copyright to GSS. The selected direct-survey statistics are attributed; no modelled district maps, pages or graphics are reproduced."
+    },
+    {
+      "title": "Ghana Living Standard Survey (GLSS 7) 2017, DDI-GHA-GSS-GLSS7-2017-v1",
+      "provider": "Ghana Statistical Service",
+      "url": "https://microdata.statsghana.gov.gh/index.php/catalog/97",
+      "conditions": "Provider download requires login. An authorised analyst must follow the release-specific terms for their intended use and any dissemination. No household records, permissions or access grants are supplied here."
+    },
+    {
+      "title": "Nigeria General Household Survey, Panel 2018–2019, Wave 4, consumption aggregate",
+      "provider": "National Bureau of Statistics, Nigeria; World Bank Microdata Library",
+      "url": "https://microdata.worldbank.org/index.php/catalog/3557/data-dictionary/F100?file_name=totcons_final",
+      "conditions": "The catalogue requires registered access and agreement to the deposit conditions, including restrictions on copying and identification. Only the dictionary was assessed. No panel data have been packaged."
+    },
+    {
+      "title": "Poverty and Inequality in Nigeria 2019: Executive Summary",
+      "provider": "National Bureau of Statistics, Nigeria",
+      "url": "https://www.nigerianstat.gov.ng/elibrary/read/1092",
+      "conditions": "Publicly reported national-line fact attributed to the statistical office. The NLSS result is not a GHS Panel reanalysis, and no NLSS microdata are distributed."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "P05",
+  "title": "Population blood pressure",
+  "question": "How does measured elevated blood pressure vary by age group among US adults in the 2017–2018 examination sample? Link NHANES BPX_J with its matching demographics by participant ID.",
+  "description": "Adopt a fixed repeat-reading rule when comparing 2017–2018 US adult systolic measurements across age groups. The weighted share at or above 130 mmHg was 28.15% among adults with paired readings (95% interval 25.93–30.48%). A first-reading-only rule raised the estimate by 1.15 percentage points on the same people (95% interval 0.30–1.99), enough to obscure a modest surveillance change if protocols differ between reporting years.",
+  "decision": "Adopt a fixed repeat-reading rule when comparing 2017–2018 US adult systolic measurements across age groups. The weighted share at or above 130 mmHg was 28.15% among adults with paired readings (95% interval 25.93–30.48%). A first-reading-only rule raised the estimate by 1.15 percentage points on the same people (95% interval 0.30–1.99), enough to obscure a modest surveillance change if protocols differ between reporting years.",
+  "objectives": [
+    "Define the eligible population and reproduce a design-weighted age profile.",
+    "Compare repeat-reading and first-reading estimates with design-based uncertainty."
+  ],
+  "chapters": [
+    27,
+    10
+  ],
+  "status": "Public-use survey microdata analysed; original aggregate evidence and analysis code supplied",
+  "limit": "The paired NHANES comparison describes measured systolic thresholds at the examination. Missing examinations and the measurement rule affect interpretation. Diagnosis of hypertension requires other clinical evidence.",
+  "chart": {
+    "file": "prevalence.csv",
+    "label": "age",
+    "value": "percent",
+    "title": "Repeat-rule systolic threshold prevalence",
+    "unit": "percent of paired examinations, design weighted",
+    "where": {
+      "rule": "repeat"
+    },
+    "multiplier": 1,
+    "places": 2,
+    "low": "low_percent",
+    "high": "high_percent",
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "NHANES 2017–2018: Blood Pressure (BPX_J)",
+      "provider": "National Center for Health Statistics, CDC",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm",
+      "conditions": "NCHS permits statistical analysis and reporting using public-use files under its Data User Agreement. Users must avoid attempts at identification, identifiable linkage and research on re-identification. The NHANES citation guidance requests acknowledgement and generally describes US federal materials as public domain. This case distributes original statistical summaries and source code and directs readers to NCHS for the two data files."
+    },
+    {
+      "title": "NHANES 2017–2018: Demographic Variables and Sample Weights (DEMO_J)",
+      "provider": "National Center for Health Statistics, CDC",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm",
+      "conditions": "NCHS permits statistical analysis and reporting using public-use files under its Data User Agreement. Users must avoid attempts at identification, identifiable linkage and research on re-identification. The NHANES citation guidance requests acknowledgement and generally describes US federal materials as public domain. This case distributes original statistical summaries and source code and directs readers to NCHS for the two data files."
+    },
+    {
+      "title": "NHANES Tutorials: Variance Estimation",
+      "provider": "National Center for Health Statistics, CDC",
+      "url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/varianceestimation.aspx",
+      "conditions": "Original explanation and computations apply the public survey guidance. The tutorial and its illustrations are linked at source."
+    },
+    {
+      "title": "Hypertension Prevalence Among Adults Aged 18 and Over: United States, 2017–2018 (Data Brief 364)",
+      "provider": "Ostchega, Y., Fryar, C. D., Nwankwo, T., and Nguyen, D. T.; NCHS",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db364.htm",
+      "conditions": "Attributed published aggregate comparisons only. No agency figure, underlying respondent record or endorsement is reproduced."
+    }
+  ]
+}

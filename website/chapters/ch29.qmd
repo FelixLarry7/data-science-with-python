@@ -1,0 +1,60 @@
+---
+title: Chapter 29. Business Analytics, Customer Intelligence, and Commercial Decision-Making
+---
+
+Part VII · Printed pages 300–313
+
+Combine segments and weekly demand forecasts with an independent pre-contact marketing application. Make every candidate feature available on the decision date.
+
+<div class="actions"><a href="../materials/chapters/29/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-29.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define a segment, demand horizon and contact decision.
+- Construct RFM features and a seasonal forecast.
+- Calculate expected net value under a cost schedule.
+- Assess segment stability, time-split forecasts and lift.
+- Translate observed performance into a bounded pilot proposal.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 16–22. Transactions, segmentation and decision costs. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 29.1 · Reconcile an actual frozen customer snapshot
+
+<a href="../materials/chapters/29/listings/listing_29_1.py" download>Download listing 29.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Gross units 108703
+Credit units 1865
+Known-ID units outside lookback 10615
+Missing-ID share 18.7%
+~~~
+
+### Listing 29.2 · Bootstrap retention conditional on two retail snapshots
+
+<a href="../materials/chapters/29/listings/listing_29_2.py" download>Download listing 29.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Jaccard 0.342
+Percentile interval 0.315 0.368
+~~~
+
+## Apply the method
+
+Prepare one prospective customer ranking with a fixed contact capacity. Contrast the historical response yield with the incremental outcome that a randomised holdout could identify. State which cost and time horizon enter the business decision.
+
+<ul class="resource-list"><li><a href="../materials/chapters/29/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/29/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch29/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P09 · Customer segmentation and demand](../projects/p09.qmd)
+- [P10 · Marketing response and contact costs](../projects/p10.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch28.html">Previous · Agriculture and food security</a><a href="../chapters/ch30.html">Next · Social protection</a></nav>

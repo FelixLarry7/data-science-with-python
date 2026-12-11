@@ -1,0 +1,31 @@
+---
+title: Data Science with Python
+title-block-style: none
+page-layout: full
+description: The computational companion for the first edition by Felix Larry Essilfie.
+  Chapter notebooks, twelve applied cases and reproducibility materials.
+---
+
+<div class="hero-layout"><div>
+<p class="kicker">Advanced Data Science · First edition companion</p>
+<h1>Data Science with Python</h1>
+<p class="deck">Statistical Foundations, Machine Learning, and Real-World Applications</p>
+<p class="byline">Felix Larry Essilfie, PhD</p>
+<div class="actions"><a href="chapters.html">Explore the chapters</a><a href="start.html">Set up Python</a></div></div>
+<figure aria-labelledby="growth-caption"><p class="kicker">Applied project 01</p><h2>Ghana’s real GDP growth</h2>
+<img src="assets/ghana-growth.svg" alt="Annual real GDP growth in Ghana, 1995 to 2024, in percent. The series peaks at 14.0% in 2011 and falls to 0.5% in 2020.">
+<figcaption id="growth-caption">Annual percentage change, 1995–2024. World Bank, World Development Indicators, November 2026 vintage. <a href="projects/p01.html">Inspect the data and forecasts</a>.</figcaption></figure></div>
+
+## Choose a starting point
+
+<div class="pathways">
+<article><h3><a href="chapters.html">Chapter laboratories</a></h3><p>Open a notebook, run the chapter’s numbered Python listings, and check a worked result against the edition output.</p></article>
+<article><h3><a href="projects.html">Applied projects</a></h3><p>Follow one of twelve research questions from its data source and analytical population to a decision brief.</p></article>
+<article><h3><a href="downloads.html">Offline companion</a></h3><p>Download the locked environment, examples, project inputs, source records and verification tools together.</p></article></div>
+
+## Four worked methods
+
+- [Unequal-probability sampling and joint inclusion](chapters/ch10.qmd)
+- [The invitation effect and treatment received](chapters/ch15.qmd)
+- [Checking a neural network’s backward pass](chapters/ch23.qmd)
+- [Price and quantity changes in a Fisher volume index](chapters/ch25.qmd)

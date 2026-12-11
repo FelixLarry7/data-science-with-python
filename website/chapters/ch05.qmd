@@ -1,0 +1,42 @@
+---
+title: Chapter 5. Data Structures, pandas, and Advanced Data Manipulation
+---
+
+Part II · Printed pages 39–46
+
+Construct a household table from roster, expenditure and interview-date records. Carry the observation unit through each reshape and merge.
+
+<div class="actions"><a href="../materials/chapters/05/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-05.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish respondent, household and transaction keys.
+- Implement a panel reshape with explicit categories.
+- Predict output counts under duplicate merge keys.
+- Validate a dated subgroup aggregation.
+- Reconstruct a weighted total across transformations.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 2–4. Keys, arrays and categorical variables. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 5.1 · Reconcile purchases and resident counts after aggregation
+
+<a href="../materials/chapters/05/listings/listing_5_1.py" download>Download listing 5.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+50 90
+10
+~~~
+
+## Apply the method
+
+Give the join keys, the intended row grain, and a before-and-after accounting of distinct people and total represented weight. Trace one duplicated record to the group statistic it would distort.
+
+<ul class="resource-list"><li><a href="../materials/chapters/05/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/05/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch05/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch04.html">Previous · Numerical computing</a><a href="../chapters/ch06.html">Next · SQL and pipelines</a></nav>

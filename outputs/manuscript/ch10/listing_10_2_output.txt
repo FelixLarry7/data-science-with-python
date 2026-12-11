@@ -1,0 +1,2 @@
+Pair estimates: [30, 30, 40]
+Design mean, variance, diagonal: 32 16 200

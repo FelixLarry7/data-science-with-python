@@ -1,0 +1,43 @@
+---
+title: Chapter 32. Automated Testing, Model Validation, Continuous Integration, and
+  Computational Quality Assurance
+---
+
+Part VIII · Printed pages 339–347
+
+Find a changed join, a metric-definition error and an apparently harmless dependency change using independent tests and a documented tolerance policy.
+
+<div class="actions"><a href="../materials/chapters/32/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-32.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish unit, integration, data and statistical tests.
+- Implement a clean test workflow with separate fixtures.
+- Derive an absolute/relative test near zero.
+- Trace a changed estimate back to a sample change.
+- Evaluate whether tests cover publication-critical claims.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 3, 6, 17 and 31. Testing, numerical output and release files. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 32.1 · Detect the first stage at which the household grain changes
+
+<a href="../materials/chapters/32/listings/listing_32_1.py" download>Download listing 32.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+row and household rates: 2/3 1/2
+deliberate negative test: grain changed
+~~~
+
+## Apply the method
+
+Plant one wrong denominator that leaves the row count unchanged. Show which existing test still passes and add an invariant that detects the defect. Explain whether a failure justifies blocking release or investigating a legitimate data change.
+
+<ul class="resource-list"><li><a href="../materials/chapters/32/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/32/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch32/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch31.html">Previous · Version-controlled research</a><a href="../chapters/ch33.html">Next · Scientific reporting</a></nav>

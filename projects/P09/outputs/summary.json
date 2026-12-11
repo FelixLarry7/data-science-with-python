@@ -1,0 +1,16 @@
+{
+  "anonymous_units": 626567,
+  "case_snapshot": "2010-12-06",
+  "count_zero_sales_weeks": 2,
+  "credit_units": 262495,
+  "first": "2009-12-07",
+  "forecast_origins": {
+    "1": 52,
+    "4": 49
+  },
+  "gross_units": 8850606,
+  "input_zip_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "last": "2011-11-28",
+  "origins_complete_forecast_coverage": true,
+  "weeks": 104
+}

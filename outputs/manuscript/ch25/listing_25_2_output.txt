@@ -1,0 +1,3 @@
+Current values: [40, 43, 42]
+First and second growth: 15.92%, -1.17%
+Last-year index, start 100: chained 114.56, direct 114.31

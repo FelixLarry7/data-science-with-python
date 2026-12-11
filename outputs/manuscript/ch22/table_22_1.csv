@@ -1,0 +1,4 @@
+Method,Non-noise group sizes,Noise rows
+"K-means, three centres","46, 59, 73",0
+"Ward, three clusters","43, 45, 90",0
+"DBSCAN, radius 0.40",164,14

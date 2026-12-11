@@ -1,0 +1,9 @@
+Project,Field,Meaning or units,Construction and missingness
+P10,calendar month,YYYY-MM,"Month field plus provider-confirmed order, starting May 2008; increment year at a rollover."
+P10,prior,Prior-campaign outcome,"success, failure or nonexistent. The last term is a substantive history category."
+P10,yes / n,Subscriptions / campaign records,"Binary final outcome counts, aggregated within period and prior group."
+P10,score,Estimated contacted-response probability,"Smoothed pre-2010 success proportion, frozen for the 2010 holdout."
+P10,k / selected_yes,Contact slots / observed subscriptions,Rank the frozen scores and use an outcome-independent deterministic tie lottery.
+P10,Brier / AUC,Squared probability loss / rank discrimination,Score original held-out outcomes at their actual prevalence. Tied AUC pairs earn half.
+P10,cost / value,EUR per attempted contact / EUR per extra subscription,Hypothetical scenario inputs. Neither is provided by UCI.
+P10,incremental risk difference,Percentage-point increase caused by contact,Requires randomized or otherwise credible untreated counterfactual outcomes.

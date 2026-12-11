@@ -1,0 +1,59 @@
+---
+title: Chapter 15. Causal Inference, Experimental Design, and Policy Impact Evaluation
+---
+
+Part IV · Printed pages 141–152
+
+Start from an intervention, define the counterfactual contrast, then defend identification. Use a known-effect simulation before applying a field design.
+
+<div class="actions"><a href="../materials/chapters/15/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-15.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define ATE, ATT and an intention-to-treat contrast.
+- Implement weighting or matching and inspect overlap.
+- Derive a two-period difference-in-differences contrast.
+- Evaluate RDD continuity and IV relevance/exclusion.
+- Defend a causal interpretation under explicit assumptions.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 10–14. Inference, regression and design. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 15.1 · Recover a known effect under unequal enrolment
+
+<a href="../materials/chapters/15/listings/listing_15_1.py" download>Download listing 15.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+0 14.0 30.0
+1 17.0 30.0
+Raw difference 7.0
+~~~
+
+### Listing 15.2 · Stress-test the local effect against two-way switching
+
+<a href="../materials/chapters/15/listings/listing_15_2.py" download>Download listing 15.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Defier share 0.00: complier effect [0.200, 0.200]
+Defier share 0.05: complier effect [0.029, 0.314]
+Defier share 0.10: complier effect [-0.100, 0.400]
+~~~
+
+## Apply the method
+
+Use the invitation example to report the effect of the offer and the effect estimated for compliers. State which assumption turns the first into information about the second. Give a coherent result when two-way switching is allowed.
+
+<ul class="resource-list"><li><a href="../materials/chapters/15/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/15/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch15/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P12 · Ghana LEAP 1000 policy evaluation](../projects/p12.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch14.html">Previous · Generalized linear models</a><a href="../chapters/ch16.html">Next · Forecasting</a></nav>

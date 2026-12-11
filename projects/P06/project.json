@@ -1,0 +1,52 @@
+{
+  "id": "P06",
+  "title": "Healthcare utilization and coverage",
+  "question": "How does annual office-based use differ by insurance group in MEPS HC-243, after standardization for prespecified case-mix variables?",
+  "description": "In the 2022 US MEPS working-age sample, the age- and sex-standardised estimate was 4.51 more annual office-based visits per adult with any private coverage than per adult uninsured throughout the year (95% design interval 4.05–4.96). Public-only and privately covered adults had similar adjusted means, with a difference of 0.15 visits (−0.60 to 0.90). These are descriptive service-use gaps. The data do not identify the visits a coverage expansion would generate.",
+  "decision": "In the 2022 US MEPS working-age sample, the age- and sex-standardised estimate was 4.51 more annual office-based visits per adult with any private coverage than per adult uninsured throughout the year (95% design interval 4.05–4.96). Public-only and privately covered adults had similar adjusted means, with a difference of 0.15 visits (−0.60 to 0.90). These are descriptive service-use gaps. The data do not identify the visits a coverage expansion would generate.",
+  "objectives": [
+    "Standardise office visits to a common distribution of observed case mix.",
+    "Compare model forms and interpret an insurance contrast in annual visits."
+  ],
+  "chapters": [
+    27,
+    14
+  ],
+  "status": "Public-use survey microdata analysed. The companion contains original aggregate cell statistics, four estimators and design-based uncertainty",
+  "limit": "The age–sex-adjusted visit contrast is descriptive. Unmeasured differences among insurance groups prevent a causal interpretation. Source-mode uncertainty calculations require the matching MEPS public-use file.",
+  "chart": {
+    "file": "standardized_margins.csv",
+    "label": "coverage",
+    "value": "annual_visits",
+    "title": "Office-based visits at a common age–sex distribution",
+    "unit": "annual visits per working-age adult",
+    "where": {
+      "model": "Direct"
+    },
+    "multiplier": 1,
+    "places": 2,
+    "low": "ci_low",
+    "high": "ci_high",
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "MEPS HC-243, 2022 Full Year Consolidated Data File",
+      "provider": "Agency for Healthcare Research and Quality",
+      "url": "https://meps.ahrq.gov/data_stats/download_data_files_detail.jsp?cboPufNumber=HC-243",
+      "conditions": "The AHRQ MEPS public-use agreement limits use to statistical reporting and analysis, prohibits attempts to identify cases, and specifies confidentiality, accidental identification and linkage conditions. The published case includes original broad statistical outputs and code. Readers obtain respondent files from AHRQ for their own authorised local analyses."
+    },
+    {
+      "title": "MEPS HC-243 file documentation and Data Use Agreement",
+      "provider": "Agency for Healthcare Research and Quality",
+      "url": "https://meps.ahrq.gov/data_stats/download_data/pufs/h243/h243doc.shtml",
+      "conditions": "The AHRQ MEPS public-use agreement limits use to statistical reporting and analysis, prohibits attempts to identify cases, and specifies confidentiality, accidental identification and linkage conditions. The published case includes original broad statistical outputs and code. Readers obtain respondent files from AHRQ for their own authorised local analyses."
+    },
+    {
+      "title": "HC-243 codebook, OBTOTV22, office-based provider visits",
+      "provider": "Agency for Healthcare Research and Quality",
+      "url": "https://meps.ahrq.gov/data_stats/download_data_files_codebook.jsp?PUFId=H243&varName=OBTOTV22",
+      "conditions": "Attributed provider totals are used to check the reconstructed sample and weight sums. The HTML codebook and its tables remain at the provider."
+    }
+  ]
+}

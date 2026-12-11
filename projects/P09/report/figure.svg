@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 174" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">One-week demand forecast errors across matched origins</title>
+<desc id="chart-desc">mean absolute error, units. Last week 20,468; Year-ago week 16,966; RFM forecast 20,975. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="174" fill="white"/>
+<path d="M 220.000 8 V 113" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">Last week</text>
+<rect x="220.000" y="16" width="453.768" height="16" fill="#22586a"/>
+<text class="val" x="699" y="29">20,468</text>
+<text text-anchor="end" x="208" y="67">Year-ago week</text>
+<rect x="220.000" y="54" width="376.125" height="16" fill="#22586a"/>
+<text class="val" x="699" y="67">16,966</text>
+<text text-anchor="end" x="208" y="105">RFM forecast</text>
+<rect x="220.000" y="92" width="465.000" height="16" fill="#22586a"/>
+<text class="val" x="699" y="105">20,975</text>
+<path d="M 220 119 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="139">0</text>
+<text class="small" x="685" y="139" text-anchor="end">20,975</text>
+</svg>

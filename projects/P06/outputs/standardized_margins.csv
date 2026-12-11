@@ -1,0 +1,13 @@
+model,coverage,annual_visits,se,ci_low,ci_high,df,design_method
+Direct,Any private,6.037955086,0.155678452,5.731398441,6.344511732,259,Taylor
+Direct,Public only,6.186235388,0.354841496,5.487493736,6.884977041,259,Taylor
+Direct,Uninsured all year,1.532371190,0.187596632,1.162962364,1.901780017,259,Taylor
+Poisson,Any private,6.035744337,0.155719539,5.729106784,6.342381891,259,Stratified delete-one-PSU jackknife
+Poisson,Public only,6.180962129,0.343468949,5.504614906,6.857309353,259,Stratified delete-one-PSU jackknife
+Poisson,Uninsured all year,1.479479539,0.170296627,1.144137288,1.814821791,259,Stratified delete-one-PSU jackknife
+NB2,Any private,6.098734122,0.159811444,5.784038931,6.413429313,259,Stratified delete-one-PSU jackknife
+NB2,Public only,6.173980855,0.379313797,5.427049191,6.920912519,259,Stratified delete-one-PSU jackknife
+NB2,Uninsured all year,1.441064725,0.166826222,1.112556276,1.769573175,259,Stratified delete-one-PSU jackknife
+Two-part,Any private,6.038911797,0.155932057,5.731855762,6.345967833,259,Stratified delete-one-PSU jackknife
+Two-part,Public only,6.146501211,0.342207661,5.472637672,6.820364749,259,Stratified delete-one-PSU jackknife
+Two-part,Uninsured all year,1.548015181,0.178704932,1.196115584,1.899914778,259,Stratified delete-one-PSU jackknife

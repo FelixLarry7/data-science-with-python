@@ -1,0 +1,42 @@
+---
+title: Chapter 9. Probability Theory, Random Variables, and Statistical Distributions
+---
+
+Part III · Printed pages 77–85
+
+Use probability trees and simulation to study a screening example as a probability exercise. Track the base rate explicitly.
+
+<div class="actions"><a href="../materials/chapters/09/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-09.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish independence from mutual exclusivity.
+- Simulate discrete and continuous random variables.
+- Derive a posterior event probability and expectation.
+- Evaluate covariance under a dependence model.
+- Quantify Monte Carlo uncertainty at low prevalence.
+
+## Work through the laboratory
+
+**Preparation.** Chapter 4. Algebra, sums, products and basic integration. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 9.1 · Simulate the status and alarm together
+
+<a href="../materials/chapters/09/listings/listing_9_1.py" download>Download listing 9.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Alarms 5759, predictive value 0.3126
+Analytical predictive value 0.3147
+~~~
+
+## Apply the method
+
+Write down the event whose probability you estimate before simulating it. Compare the simulated probability with an analytic or enumerated reference. Report how many effectively informative events contribute to the apparent precision.
+
+<ul class="resource-list"><li><a href="../materials/chapters/09/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/09/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch09/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch08.html">Previous · Exploratory analysis</a><a href="../chapters/ch10.html">Next · Survey sampling</a></nav>

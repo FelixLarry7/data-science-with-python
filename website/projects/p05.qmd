@@ -1,0 +1,36 @@
+---
+title: P05 · Population blood pressure
+---
+
+How does measured elevated blood pressure vary by age group among US adults in the 2017–2018 examination sample? Link NHANES BPX_J with its matching demographics by participant ID.
+
+<div class="actions"><a href="../materials/projects/P05/report/index.html">Read the generated report</a><a href="../downloads/project-p05.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Adopt a fixed repeat-reading rule when comparing 2017–2018 US adult systolic measurements across age groups. The weighted share at or above 130 mmHg was 28.15% among adults with paired readings (95% interval 25.93–30.48%). A first-reading-only rule raised the estimate by 1.15 percentage points on the same people (95% interval 0.30–1.99), enough to obscure a modest surveillance change if protocols differ between reporting years.
+
+NHANES targets the US civilian, noninstitutionalized population. This analysis used the February 2020 releases of both the 2017–2018 examination blood-pressure component and the same-cycle demographic file. Of 9,254 people in demographics, 550 were interviewed without an examination. Of 8,704 examined people, 5,533 were aged at least 18 years. Among these adults, 634 lacked a usable first reading and a further 36 had a first reading alone. The resulting 4,863 adults had a usable first value and at least one of the next two. A value belongs to one participant at one examination as measured in mmHg.
+
+## Evidence and limits
+
+**What is available.** Public-use survey microdata analysed; original aggregate evidence and analysis code supplied.
+
+The proposed age-domain and first-versus-repeat study is fully executed for the fixed 2017–2018 files. Inference for adults without paired measurements remains sensitive to missing outcomes. This release does not establish persistence of elevated blood pressure between examinations or new onset.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P05
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P05/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P05/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P05/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P05/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P05/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P05/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P05/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P05/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P05/outputs/contrasts.csv" download>contrasts.csv</a></li><li><a href="../materials/projects/P05/outputs/method.json" download>method.json</a></li><li><a href="../materials/projects/P05/outputs/missingness.csv" download>missingness.csv</a></li><li><a href="../materials/projects/P05/outputs/prevalence.csv" download>prevalence.csv</a></li><li><a href="../materials/projects/P05/outputs/sample_flow.csv" download>sample_flow.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 27 · Public health](../chapters/ch27.qmd)
+- [Chapter 10 · Survey sampling](../chapters/ch10.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

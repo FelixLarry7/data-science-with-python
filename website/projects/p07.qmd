@@ -1,0 +1,36 @@
+---
+title: P07 · Crop productivity and adoption
+---
+
+How does reported yield differ by a documented input-adoption measure in Nigeria’s GHS Panel Wave 4? Match planting and harvest modules at the plot–crop level.
+
+<div class="actions"><a href="../materials/projects/P07/report/index.html">Read the generated report</a><a href="../downloads/project-p07.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Use 1,946 kg/ha as the published 2018/19 Nigerian maize-yield benchmark. The survey report separately identifies improved seed on 3.3% of maize plots. A procurement recommendation based on a yield premium requires a matched contrast that those separate figures do not identify.
+
+Nigeria GHS–Panel Wave 4 (NGA_2018_GHSP-W4_v04_M). Planting visits ran from July to September 2018, harvest visits from January to February 2019. The planting crop roster has 15,363 records covering 14,275 field crops, including 2,712 maize entries; the harvest field-crop roster contains 14,197 entries including 2,695 maize entries. Both maize counts precede matching by household, plot and crop. The primary proposed analysis is confined to pure-stand, full-plot maize, with documented improved or traditional seed, completed shelled-grain production or confirmed crop loss, and a positive area. It describes retained plots, conditional on the selection and measurement rules.
+
+## Evidence and limits
+
+**What is available.** Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available.
+
+The original plot-level empirical contrast is partly met. The NBS/World Bank portal requires login and, for Wave 4, agreement to formal conditions. No licenced individual records were supplied. Counts of matched maize plots, actual survey-weighted seed contrasts and their precision remain unknown. No confidential fields are in the release.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P07
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P07/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P07/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P07/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P07/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P07/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P07/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P07/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P07/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P07/outputs/attrition.svg" download>attrition.svg</a></li><li><a href="../materials/projects/P07/outputs/constructed_area_sensitivity.csv" download>constructed_area_sensitivity.csv</a></li><li><a href="../materials/projects/P07/outputs/extension_note.md" download>extension_note.md</a></li><li><a href="../materials/projects/P07/outputs/public_sample_flow.csv" download>public_sample_flow.csv</a></li><li><a href="../materials/projects/P07/outputs/release_diagnostics.csv" download>release_diagnostics.csv</a></li><li><a href="../materials/projects/P07/outputs/summary.json" download>summary.json</a></li><li><a href="../materials/projects/P07/figures/casebook.svg" download>Original casebook figure</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 28 · Agriculture and food security](../chapters/ch28.qmd)
+- [Chapter 13 · Linear regression](../chapters/ch13.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghana macroeconomic forecast · P01 · Data Science with Python</title><style>html{color:#1b333a;font:18px/1.5 Georgia,serif;background:#fff}
+body{max-width:48rem;margin:2rem auto;padding:0 1.25rem 2rem}
+header{border-bottom:2px solid #175b69;margin-bottom:1.4rem}
+h1,h2,dt,caption{font-family:system-ui,sans-serif}h1{font-size:2rem;line-height:1.15}
+h2{font-size:1.24rem;margin:1.55rem 0 .35rem}p{margin:.35rem 0 .8rem}
+a{color:#07546b;text-decoration:underline}a:focus-visible{outline:3px solid #ab4c14}
+figure{margin:1rem 0}img{width:100%;height:auto}figcaption{font-size:.92rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:1rem 0}
+caption{text-align:left;font-weight:600;margin:.5rem 0}th,td{padding:.35rem .55rem;border-bottom:1px solid #c9d4d7;text-align:right}
+th:first-child{text-align:left}thead th{background:#e1eded}header p,footer,small{font-family:system-ui,sans-serif;font-size:.89rem}
+@media(max-width:640px){html{font-size:16px}h1{font-size:1.7rem}body{padding:0 .75rem}.chart{overflow-x:auto}.chart img{min-width:545px}}</style></head><body>
+<header><p>MetricScholar Press · Data Science with Python · Project P01</p>
+<h1>Ghana macroeconomic forecast</h1><p>Felix Larry Essilfie, PhD · First edition</p></header><main>
+<h2>Research question</h2><p>Can an autoregression improve one-year-ahead GDP-growth forecasts over a last-value or historical-mean baseline? Use Ghana’s annual WDI growth series, indicator NY.GDP.MKTP.KD.ZG.</p>
+<h2>Decision</h2><p>Retain the historical mean alongside an autoregression when setting a one-year growth assumption for Ghana. Over 2015–2024, AR(1) reduced mean absolute error by 0.03 percentage points relative to the mean and by 0.44 relative to repeating last year’s rate. The mean performed better over the final five targets.</p>
+<h2>Result</h2><figure><div class="chart"><img src="figure.svg" alt="Forecast error across ten target years · mean absolute error, percentage points. Values appear in the table below."></div>
+<figcaption>Forecast error across ten target years · mean absolute error, percentage points. <a href="figure-data.csv">Download the plotted values</a>.</figcaption></figure>
+<table><caption>Forecast error across ten target years · mean absolute error, percentage points</caption><thead><tr><th scope="col">Group</th><th scope="col">Estimate</th></tr></thead><tbody><tr><th scope="row">Last observation</th><td>2.42</td></tr><tr><th scope="row">Expanding mean</th><td>2.01</td></tr><tr><th scope="row">AR(1)</th><td>1.98</td></tr></tbody></table>
+<p><a href="../outputs/scores.csv">Complete source table</a></p>
+<h2>Evidence and limits</h2><p>Empirical analysis of a licensed frozen series. The annual series uses the retained revised vintage. The ten retrospective forecast targets do not reveal performance from the data releases available to a forecaster at the time.</p>
+<h2>Use this case</h2><ul><li>Recreate the ten expanding forecast origins from the archived Ghana series.</li><li>Use loss, coverage and period sensitivity to defend a choice of benchmark.</li></ul><h2>Analytical outputs</h2><ul><li><a href="../outputs/origins.csv">origins.csv</a></li><li><a href="../outputs/scores.csv">scores.csv</a></li><li><a href="../outputs/summary.json">summary.json</a></li></ul>
+<h2>Source records</h2><ul><li>World Bank · <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GH">GDP growth (annual %) – Ghana (NY.GDP.MKTP.KD.ZG) [Data set]</a></li></ul></main><footer>MetricScholar · Advanced Data Science</footer></body></html>

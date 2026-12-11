@@ -1,0 +1,5 @@
+Completion rule,Urban missing mean,Rural missing mean,Target mean
+Respondents only,Omitted,Omitted,73.125
+Within-residence means,90,45,67.500
+Rural departure of −30,90,15,60.000
+Rural departure of +30,90,75,75.000

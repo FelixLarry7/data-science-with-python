@@ -1,0 +1,22 @@
+{
+  "project": "P01",
+  "method": "A disposable copy of the candidate project and runner in the locked environment.",
+  "simultaneous_runs": {
+    "runs": 2,
+    "both_passed": true,
+    "matching_published_result": true
+  },
+  "retry": {
+    "passed": true,
+    "all_files_unchanged": true
+  },
+  "existing_destination_modified": {
+    "rejected": true,
+    "user_files_preserved": true
+  },
+  "computed_output_modified": {
+    "rejected_by_hash": true,
+    "failed_output_published": false
+  },
+  "staging_directories_remaining": 0
+}

@@ -1,0 +1,12 @@
+project_or_chapter,input,identity,source_ids,reader_route,sha256
+P01,projects/P01/data/ghana_gdp_growth.csv,"Prepared WDI edition extract, not the complete upstream WDI archive.",P01-S01,Included,2f17cdf4e71a6f4181c29b2b16973f94499d76256cb92a0a32288ca466720fe9
+P03,south_german_credit.zip,UCI corrected record 522.,P03-S01,Included,0b40d40eb7321693d559e247a556f88a6cc8df8489c3cb2ae084db7592584551
+P04,5_Industry_Portfolios_CSV.zip,Provider archive through September 2026. Use this edition or report the vintage mismatch.,P04-S01; P04-S02,Acquire separately,670f7f8db81fb7668564f4bffbe6261e334efc97277f11b3dba15060e8f4a3ad
+P05,DEMO_J.XPT,"United States, NHANES 2017–18, 4,863 adults with required paired readings.",P05-S02,Acquire separately,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec
+P05,BPX_J.XPT,"United States, NHANES 2017–18, 4,863 adults with required paired readings.",P05-S01,Acquire separately,f98f1d9a4c18173e715c749b4294f6f1525140d5ad5751316bb17cc038fb3423
+P06,h243dta.zip,"United States, MEPS 2022, 12,201 eligible adults aged 18–64.",P06-S01,Acquire separately,7fc534de09eff5fd81facb74d61511d322ebe8bc45af7b75441204fcaf9fb454
+P09,UCI Online Retail II ZIP,Original ZIP containing online_retail_II.xlsx.,P09-S01,Acquire separately,572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb
+P10,UCI Bank Marketing ZIP,"Full UCI download, not the additional-full CSV alone.",P10-S01,Acquire separately,e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4
+P10,bank-additional/bank-additional-full.csv,Specific member inside the additional archive.,P10-S01,Acquire separately,74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8
+P12,ls-data.csv,"Lee–Shaikh journal deposit member, not the IFPRI catalogue.",P12-S05; P12-S06,Acquire separately,073a459926ba1a26e6491200ef81545bc5c02930c07444031eda2d48f1e84fb5
+TX13,engel.csv,Bundled CSV from statsmodels 0.14.6.,TX13-S01,Included,796c3da0406291dd324c51901b51386be12b5f52e330afaf69584f57c06ad45c

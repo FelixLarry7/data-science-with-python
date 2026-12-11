@@ -1,0 +1,20 @@
+---
+title: Applied projects
+---
+
+Rebuild the published analytical outputs and inspect what each project’s design supports. The five project targets that require additional authorised records are identified on their individual pages.
+
+<ul class="project-list">
+<li><span class="item-id">P01</span><div><a href="projects/p01.html">Ghana macroeconomic forecast</a><p class="compact-detail">Empirical analysis of a licensed frozen series</p></div></li>
+<li><span class="item-id">P02</span><div><a href="projects/p02.html">Household poverty and welfare</a><p class="compact-detail">Published Ghana survey aggregates and direct headcount interval; constructed threshold experiment and optional household-file estimator.</p></div></li>
+<li><span class="item-id">P03</span><div><a href="projects/p03.html">Borrower risk and calibration</a><p class="compact-detail">Corrected, licensed historical loan microdata analysed end to end.</p></div></li>
+<li><span class="item-id">P04</span><div><a href="projects/p04.html">Investment risk through time</a><p class="compact-detail">Original empirical backtest of a reader-acquired returns archive. The distributed default reprocesses original diagnostic aggregates.</p></div></li>
+<li><span class="item-id">P05</span><div><a href="projects/p05.html">Population blood pressure</a><p class="compact-detail">Public-use survey microdata analysed; original aggregate evidence and analysis code supplied.</p></div></li>
+<li><span class="item-id">P06</span><div><a href="projects/p06.html">Healthcare utilization and coverage</a><p class="compact-detail">Public-use survey microdata analysed. The companion contains original aggregate cell statistics, four estimators and design-based uncertainty.</p></div></li>
+<li><span class="item-id">P07</span><div><a href="projects/p07.html">Crop productivity and adoption</a><p class="compact-detail">Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available.</p></div></li>
+<li><span class="item-id">P08</span><div><a href="projects/p08.html">Food hardship and vulnerability</a><p class="compact-detail">Published phone-file aggregates, official independent subgroup benchmarks and constructed nonresponse sensitivity; controlled-input pathway supplied.</p></div></li>
+<li><span class="item-id">P09</span><div><a href="projects/p09.html">Customer segmentation and demand</a><p class="compact-detail">Original transaction workbook analysed; anonymous fixed-roster aggregates and offline reproduction supplied.</p></div></li>
+<li><span class="item-id">P10</span><div><a href="projects/p10.html">Marketing response and contact costs</a><p class="compact-detail">Chronological source microdata analysed; offline anonymous aggregates, value scenarios and a prospective pilot design supplied.</p></div></li>
+<li><span class="item-id">P11</span><div><a href="projects/p11.html">Beneficiary targeting under a budget</a><p class="compact-detail">Executed, geographically blocked synthetic targeting comparison and appeals-capacity simulation. Ghana applicant and GLSS7 performance are unmeasured.</p></div></li>
+<li><span class="item-id">P12</span><div><a href="projects/p12.html">Ghana LEAP 1000 policy evaluation</a><p class="compact-detail">Ghana published panel-DID evidence and sensitivity; separate Mexican PROGRESA child-file reanalysis; private Ghana threshold computation demonstrated only on a synthetic test.</p></div></li>
+</ul>

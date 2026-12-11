@@ -1,0 +1,14 @@
+{
+  "title": "Data Science with Python: Statistical Foundations, Machine Learning, and Real-World Applications — First-edition companion",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Essilfie, Felix Larry"
+    }
+  ],
+  "description": "Versioned code, notebooks, assessed exercises, outputs and twelve applied projects accompanying the expanded 428-page first-edition textbook. Original material is free to download and use in the classroom. All other rights are reserved. Individual third-party assets retain their own terms.",
+  "publisher": "MetricScholar Press Ltd.",
+  "resource_type": "Software",
+  "language": "English",
+  "rights": "Custom publisher licence: free download and classroom use; all other rights reserved. See LICENSE and data/metadata for third-party exceptions."
+}

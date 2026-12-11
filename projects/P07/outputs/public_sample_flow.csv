@@ -1,0 +1,9 @@
+stage,count,interpretation
+Planting crop roster,15363,all crops and plots
+Planting maize,2712,one separate marginal file
+Harvest field-crop roster,14197,all field crops
+Harvest maize,2695,one separate marginal file
+Matched maize,,requires actual keys
+Pure full-plot and classified seed,,requires joint information
+Usable harvest and area,,requires joint information
+Weighted analytic plots,,requires design and common support

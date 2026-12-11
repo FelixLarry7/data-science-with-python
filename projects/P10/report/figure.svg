@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 250" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Historical subscription share among ranked contacts</title>
+<desc id="chart-desc">percent who subscribed. 102 77.5; 205 76.6; 411 75.4; 823 68.5; 2058 52.1. The adjacent data table gives the complete numerical values.</desc>
+<style>text{font:16px sans-serif;fill:#17343b}.val{font-variant-numeric:tabular-nums}.small{font-size:14px}</style>
+<rect width="870" height="250" fill="white"/>
+<path d="M 220.000 8 V 189" fill="none" stroke="#8b9ea1" />
+<text text-anchor="end" x="208" y="29">102</text>
+<rect x="220.000" y="16" width="465.000" height="16" fill="#22586a"/>
+<text class="val" x="699" y="29">77.5</text>
+<text text-anchor="end" x="208" y="67">205</text>
+<rect x="220.000" y="54" width="459.803" height="16" fill="#22586a"/>
+<text class="val" x="699" y="67">76.6</text>
+<text text-anchor="end" x="208" y="105">411</text>
+<rect x="220.000" y="92" width="452.841" height="16" fill="#22586a"/>
+<text class="val" x="699" y="105">75.4</text>
+<text text-anchor="end" x="208" y="143">823</text>
+<rect x="220.000" y="130" width="411.439" height="16" fill="#22586a"/>
+<text class="val" x="699" y="143">68.5</text>
+<text text-anchor="end" x="208" y="181">2058</text>
+<rect x="220.000" y="168" width="313.026" height="16" fill="#22586a"/>
+<text class="val" x="699" y="181">52.1</text>
+<path d="M 220 195 H 685" stroke="#94a7ac"/>
+<text class="small" x="220" y="215">0.0</text>
+<text class="small" x="685" y="215" text-anchor="end">77.5</text>
+</svg>

@@ -1,0 +1,6 @@
+Quantity,Group A,Group B
+Verified records,400,100
+"Flagged with discrepancy, TP",56,20
+"Unflagged with discrepancy, FN",24,20
+"Flagged without discrepancy, FP",48,12
+"Unflagged without discrepancy, TN",272,48

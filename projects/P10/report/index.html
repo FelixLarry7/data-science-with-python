@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing response and contact costs · P10 · Data Science with Python</title><style>html{color:#1b333a;font:18px/1.5 Georgia,serif;background:#fff}
+body{max-width:48rem;margin:2rem auto;padding:0 1.25rem 2rem}
+header{border-bottom:2px solid #175b69;margin-bottom:1.4rem}
+h1,h2,dt,caption{font-family:system-ui,sans-serif}h1{font-size:2rem;line-height:1.15}
+h2{font-size:1.24rem;margin:1.55rem 0 .35rem}p{margin:.35rem 0 .8rem}
+a{color:#07546b;text-decoration:underline}a:focus-visible{outline:3px solid #ab4c14}
+figure{margin:1rem 0}img{width:100%;height:auto}figcaption{font-size:.92rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:1rem 0}
+caption{text-align:left;font-weight:600;margin:.5rem 0}th,td{padding:.35rem .55rem;border-bottom:1px solid #c9d4d7;text-align:right}
+th:first-child{text-align:left}thead th{background:#e1eded}header p,footer,small{font-family:system-ui,sans-serif;font-size:.89rem}
+@media(max-width:640px){html{font-size:16px}h1{font-size:1.7rem}body{padding:0 .75rem}.chart{overflow-x:auto}.chart img{min-width:545px}}</style></head><body>
+<header><p>MetricScholar Press · Data Science with Python · Project P10</p>
+<h1>Marketing response and contact costs</h1><p>Felix Larry Essilfie, PhD · First edition</p></header><main>
+<h2>Research question</h2><p>Which prospects are predicted to subscribe before a call, and how does an assumed contact cost change ranking decisions? Use the chronologically ordered UCI Bank Marketing full file.</p>
+<h2>Decision</h2><p>At a 205-contact cap, selecting by the outcome of the previous campaign identified 157 eventual subscribers among historically contacted records, or 76.6%. Uniform selection from the same 2,058 records would yield 106.9 subscribers on average. Fund a randomized pilot before assigning incremental revenue to the selection rule.</p>
+<h2>Result</h2><figure><div class="chart"><img src="figure.svg" alt="Historical subscription share among ranked contacts · percent who subscribed. Values appear in the table below."></div>
+<figcaption>Historical subscription share among ranked contacts · percent who subscribed. <a href="figure-data.csv">Download the plotted values</a>.</figcaption></figure>
+<table><caption>Historical subscription share among ranked contacts · percent who subscribed</caption><thead><tr><th scope="col">Group</th><th scope="col">Estimate</th></tr></thead><tbody><tr><th scope="row">102</th><td>77.5</td></tr><tr><th scope="row">205</th><td>76.6</td></tr><tr><th scope="row">411</th><td>75.4</td></tr><tr><th scope="row">823</th><td>68.5</td></tr><tr><th scope="row">2058</th><td>52.1</td></tr></tbody></table>
+<p><a href="../outputs/capacity.csv">Complete source table</a></p>
+<h2>Evidence and limits</h2><p>Chronological source microdata analysed; offline anonymous aggregates, value scenarios and a prospective pilot design supplied. Historical subscriptions among those called do not identify incremental subscriptions due to a call. A prospective comparison needs a valid no-call control or a justified alternative causal design.</p>
+<h2>Use this case</h2><ul><li>Exclude predictors observed after the contact decision.</li><li>Evaluate precision at capacity and design a randomized test of incremental return.</li></ul><h2>Analytical outputs</h2><ul><li><a href="../outputs/calendar_validation.csv">calendar_validation.csv</a></li><li><a href="../outputs/calibration.csv">calibration.csv</a></li><li><a href="../outputs/capacity.csv">capacity.csv</a></li><li><a href="../outputs/pilot_design.json">pilot_design.json</a></li><li><a href="../outputs/summary.json">summary.json</a></li><li><a href="../outputs/value_scenarios.csv">value_scenarios.csv</a></li></ul>
+<h2>Source records</h2><ul><li>Sérgio Moro, Paulo Rita and Paulo Cortez; UCI Machine Learning Repository · <a href="https://doi.org/10.24432/C5K306">Bank Marketing [dataset]</a></li><li>UCI Machine Learning Repository · <a href="https://archive.ics.uci.edu/dataset/222/bank+marketing">Bank Marketing: full-file variants, design and chronology</a></li><li>S. Moro, P. Cortez and P. Rita; Decision Support Systems · <a href="https://doi.org/10.1016/j.dss.2014.03.001">A data-driven approach to predict the success of bank telemarketing</a></li></ul></main><footer>MetricScholar · Advanced Data Science</footer></body></html>

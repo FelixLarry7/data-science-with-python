@@ -1,0 +1,2 @@
+Mean=0.33400; estimated SE=0.00474
+Theoretical SE=0.00471

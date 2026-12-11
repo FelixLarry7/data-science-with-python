@@ -1,0 +1,61 @@
+---
+title: Chapter 30. Public Policy, Social Protection, and Programme Evaluation
+---
+
+Part VII · Printed pages 314–328
+
+Contrast a fixed-budget targeting simulation with a Ghana LEAP 1000 evaluation. Keep the welfare label, eligibility rule and treatment estimand separate.
+
+<div class="actions"><a href="../materials/chapters/30/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-30.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Specify a targeting loss and an impact estimand.
+- Simulate fixed-budget allocation with pre-decision inputs.
+- Derive the local eligibility contrast at a score cutoff.
+- Evaluate area transfer, bandwidth and attrition sensitivity.
+- Communicate distributional trade-offs and external validity.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 10–15, 18, 21 and 24. Eligibility, counterfactuals and sampling. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 30.1 · Audit two allocation rules at six represented places
+
+<a href="../materials/chapters/30/listings/listing_30_1.py" download>Download listing 30.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Incumbent coverage 50% inclusion 16.7%, exclusion 50%
+Fitted coverage 60% inclusion 0.0%, exclusion 40%
+~~~
+
+### Listing 30.2 · Reconstruct Ghana's published two-wave consumption comparison
+
+<a href="../materials/chapters/30/listings/listing_30_2.py" download>Download listing 30.2 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Difference of changes 8.522
+Published adjusted value 8.466
+Normal limits 2.78 14.15
+T retained 93.9%
+C retained 92.8%
+~~~
+
+## Apply the method
+
+For a fixed allocation budget, report two subgroup errors with explicit denominators. Name the threshold or allocation mechanism that would support a causal evaluation and the administrative change that would compromise it.
+
+<ul class="resource-list"><li><a href="../materials/chapters/30/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/30/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch30/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P11 · Beneficiary targeting under a budget](../projects/p11.qmd)
+- [P12 · Ghana LEAP 1000 policy evaluation](../projects/p12.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch29.html">Previous · Business analytics</a><a href="../chapters/ch31.html">Next · Version-controlled research</a></nav>

@@ -1,0 +1,36 @@
+---
+title: P08 · Food hardship and vulnerability
+---
+
+Which households report a specified food hardship in Nigeria’s longitudinal phone survey? Use a documented food-security round and a comparable round only if wording and denominators match.
+
+<div class="actions"><a href="../materials/projects/P08/report/index.html">Read the generated report</a><a href="../downloads/project-p08.zip">Project resource ZIP</a></div>
+
+## Decision and population
+
+Report the affirmative food-runout share among determinate phone-file answers as 50.97% in October 2022 and 60.86% in September–October 2024. The increase of 9.88 percentage points is descriptive of those files. Use the separate face-to-face survey to plan subgroup follow-up while the phone module's eligible population and weights are reconciled.
+
+Nigeria National Longitudinal Phone Survey (NLPS) Phase 2, release NGA_2021-2024_NLPS_v10_M. Round 6 ran 7–25 October 2022 and Round 13 ran 15 September–6 October 2024. The unit is one household in a round. The provider reports 2,799 and 2,714 attempted households, with 2,461 and 2,475 completed interviews. The hardship item has 2,466 and 1,285 yes/no records. These are two marginal file populations, with potentially overlapping individuals and different module assignment; they are not a paired panel or weighted national series.
+
+## Evidence and limits
+
+**What is available.** Published phone-file aggregates, official independent subgroup benchmarks and constructed nonresponse sensitivity; controlled-input pathway supplied.
+
+The original target is partly met. Wording and marginal response distributions are verified. The publicly visible tables cannot recover household-level selection, eligible missingness, subgroup weights or transitions. The provider requires login for microdata, and an item-domain determination is missing. No representative NLPS change, FIES prevalence, or national subgroup inference was fitted.
+
+## Reproduce the result
+
+From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).
+
+~~~sh
+python scripts/rebuild_case.py P08
+~~~
+
+<ul class="resource-list"><li><a href="../materials/projects/P08/report/figure.svg" download>Figure and estimates</a></li><li><a href="../materials/projects/P08/decision-brief.pdf" download>Edition decision brief</a></li><li><a href="../materials/projects/P08/decision-brief.html" download>Decision brief (accessible HTML)</a></li><li><a href="../materials/projects/P08/README.md" download>Run and access notes</a></li><li><a href="../materials/projects/P08/variables.csv" download>Variable dictionary</a></li><li><a href="../materials/projects/P08/sources-and-permissions.csv" download>Sources and permissions</a></li><li><a href="../materials/projects/P08/run.py" download>Python analysis</a></li><li><a href="../materials/projects/P08/report/figure-data.csv" download>Data behind the figure</a></li><li><a href="../materials/projects/P08/outputs/constructed_eligible_bounds.csv" download>constructed_eligible_bounds.csv</a></li><li><a href="../materials/projects/P08/outputs/monitoring_brief.md" download>monitoring_brief.md</a></li><li><a href="../materials/projects/P08/outputs/nlps_sector_identification_ranges.csv" download>nlps_sector_identification_ranges.csv</a></li><li><a href="../materials/projects/P08/outputs/summary.json" download>summary.json</a></li><li><a href="../materials/projects/P08/outputs/unweighted_file_diagnostics.csv" download>unweighted_file_diagnostics.csv</a></li></ul>
+
+## Connected chapters
+
+- [Chapter 28 · Agriculture and food security](../chapters/ch28.qmd)
+- [Chapter 7 · Measurement and missingness](../chapters/ch07.qmd)
+
+Review [provider permissions and original-data access](../resources.qmd) before rebuilding a separate source-data analysis.

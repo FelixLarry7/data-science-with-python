@@ -1,0 +1,47 @@
+---
+title: Chapter 27. Public Health, Epidemiology, and Health Economics Applications
+---
+
+Part VII · Printed pages 275–287
+
+Use measured blood pressure and utilization as separate survey studies. Respect examination denominators and complex sampling when estimating population patterns.
+
+<div class="actions"><a href="../materials/chapters/27/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-27.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Define a survey measurement and a utilization count.
+- Implement person-level joins and design weights.
+- Estimate a survey-weighted prevalence or mean.
+- Assess zero use, overdispersion and confounding.
+- Interpret subgroup differences within the observed design.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 7, 10, 13–15 and 21. Survey weights and outcome definitions. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 27.1 · Check the stratified cluster variance for a survey ratio
+
+<a href="../materials/chapters/27/listings/listing_27_1.py" download>Download listing 27.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+Proportion 0.500
+Design standard error 0.177
+~~~
+
+## Apply the method
+
+Build a cohort flow and identify the first step at which survey weights or eligibility can diverge between comparison groups. Submit the common standardisation weights, the estimand in natural units and a design-consistent interval.
+
+<ul class="resource-list"><li><a href="../materials/chapters/27/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/27/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch27/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+## Related applied projects
+
+- [P05 · Population blood pressure](../projects/p05.qmd)
+- [P06 · Healthcare utilization and coverage](../projects/p06.qmd)
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch26.html">Previous · Finance and banking</a><a href="../chapters/ch28.html">Next · Agriculture and food security</a></nav>

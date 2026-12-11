@@ -1,0 +1,11 @@
+Project,Field,Meaning or units,Construction and missingness
+P12,eligibility_side,Household's assigned group relative to its pre-intake proxy means test,Lower scores qualified conditional on categorical criteria; exact equality and file-scale crosswalk require custodian confirmation.
+P12,total,"Monthly real consumption per adult equivalent, in Ghana cedis",August 2017 Greater Accra prices; the provider trimmed bottom and top 1% within each survey wave.
+P12,"adjusted_did, adjusted_se",Reported assignment-by-time coefficient and community-clustered standard error,"From 2018 endline Table 4.4.1, p. 57; never reconstructed from the four means."
+P12,"baseline, retained",Household interview counts at baseline and in both waves,"From endline Table 4.1.1, p. 33. A retained household may lack an eligible consumption observation."
+P12,trend_advantage,Assumed counterfactual growth advantage for eligible households,Explicit sensitivity value in monthly real GH¢ per adult equivalent; unobserved and fixed within each scenario.
+P12,"wave, progresa1","Mexican survey wave 1–5 and early-village assignment 1, delayed 0","Calendar labels follow Lee and Shaikh: Oct 1997, Mar 1998, Oct 1998, May 1999, Nov 1999. Village assignment is constant across rows."
+P12,"poor1, school",Eligibility at baseline and current school enrolment (both binary),All deposited rows have poor1=1. School enrolment records 0 or 1 with no missing cell on retained rows. Absent waves remain absent.
+P12,"sooloca, sooind_id, age1","Source locality ID, child ID and recorded age",Private linkage uses the village-child tuple; the 6–16 age sensitivity uses the October 1997 value only. Records at later dates have different age ranges.
+P12,"n, y, sum_n2, sum_ny, sum_y2","Arm totals and sums of squared cluster sizes, size×outcome sums and squared outcome sums",Arm-level sufficient statistics reconstitute child-weighted cluster variance for binary outcomes or individual changes without exposing identifiers.
+P12,"sum_village_mean, sum_village_mean2",Sums of village outcome means and squared means in an arm,These moments reproduce the alternative equal-village estimand and its sampling variance.

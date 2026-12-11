@@ -1,0 +1,44 @@
+---
+title: Chapter 31. Reproducible Research Architecture and Version-Controlled Python
+  Projects
+---
+
+Part VIII · Printed pages 330–338
+
+Turn an empirical project into a clean-checkout replication package. Assign stable identifiers to source, environment, input and output.
+
+<div class="actions"><a href="../materials/chapters/31/lab.ipynb">Download the notebook</a><a href="../downloads/chapter-31.zip">Chapter resource ZIP</a></div>
+
+## Learning objectives
+
+- Distinguish raw inputs, derived data and evidence.
+- Generate and use a dependency lock in an isolated environment.
+- Compute hashes and identify a changed input.
+- Create a tagged local teaching release with a change log.
+- Evaluate an independent setup from the README.
+
+## Work through the laboratory
+
+**Preparation.** Chapters 3 and 6. Project layout, source files and data lineage. Use the [edition environment](../start.qmd) from the full companion. Individual notebooks and chapter ZIPs fit into its existing chapter directories.
+
+### Listing 31.1 · A byte check and a semantic check
+
+<a href="../materials/chapters/31/listings/listing_31_1.py" download>Download listing 31.1 (Python)</a>
+
+Edition output for comparison:
+
+~~~text
+f639ff87911c 2 5.0
+0b1df1926448 2 6.0
+b525311ac3d8 2 5.0
+~~~
+
+## Apply the method
+
+Give a collaborator a clean checkout and a command that recreates one figure. Have the collaborator alter one versioned input, identify the first changed intermediate product, and recover the previous result from its recorded release.
+
+<ul class="resource-list"><li><a href="../materials/chapters/31/exercises.md" download>Practice exercise (Markdown)</a></li><li><a href="../materials/chapters/31/worked-check.md" download>Public worked check (Markdown)</a></li></ul>
+
+<a href="../materials/outputs/manuscript/ch31/index.md" download>Download the chapter exhibit inventory (Markdown)</a>
+
+<nav class="previous-next" aria-label="Chapter sequence"><a href="../chapters/ch30.html">Previous · Social protection</a><a href="../chapters/ch32.html">Next · Testing and validation</a></nav>

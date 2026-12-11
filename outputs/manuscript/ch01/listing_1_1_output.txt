@@ -1,0 +1,3 @@
+Mean: 3.975 percent
+Equivalent: 3.951 percent
+Shift: 1.125 points

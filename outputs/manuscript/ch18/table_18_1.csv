@@ -1,0 +1,5 @@
+Field,Earliest availability,Use before allocation
+Number of prior completed contacts,After each earlier call posts,Use the dated historical count
+Length of the current call,After the call ends,Exclude
+Subscription outcome,At response or end of the label window,Use as a mature label
+Branch category,At registration,Use with an unknown-level policy

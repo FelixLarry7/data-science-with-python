@@ -1,0 +1,5 @@
+Fit,Selected epoch,Test log loss,Test correct / 72
+"Logistic, C = 1",—,0.0929,70
+"Network, seed 7",53,0.0180,72
+"Network, seed 17",66,0.0158,72
+"Network, seed 27",61,0.0197,72

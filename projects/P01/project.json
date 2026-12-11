@@ -1,0 +1,40 @@
+{
+  "id": "P01",
+  "title": "Ghana macroeconomic forecast",
+  "question": "Can an autoregression improve one-year-ahead GDP-growth forecasts over a last-value or historical-mean baseline? Use Ghana’s annual WDI growth series, indicator NY.GDP.MKTP.KD.ZG.",
+  "description": "Retain the historical mean alongside an autoregression when setting a one-year growth assumption for Ghana. Over 2015–2024, AR(1) reduced mean absolute error by 0.03 percentage points relative to the mean and by 0.44 relative to repeating last year’s rate. The mean performed better over the final five targets.",
+  "decision": "Retain the historical mean alongside an autoregression when setting a one-year growth assumption for Ghana. Over 2015–2024, AR(1) reduced mean absolute error by 0.03 percentage points relative to the mean and by 0.44 relative to repeating last year’s rate. The mean performed better over the final five targets.",
+  "objectives": [
+    "Recreate the ten expanding forecast origins from the archived Ghana series.",
+    "Use loss, coverage and period sensitivity to defend a choice of benchmark."
+  ],
+  "chapters": [
+    25,
+    16
+  ],
+  "status": "Empirical analysis of a licensed frozen series",
+  "limit": "The annual series uses the retained revised vintage. The ten retrospective forecast targets do not reveal performance from the data releases available to a forecaster at the time.",
+  "chart": {
+    "file": "scores.csv",
+    "label": "model",
+    "value": "mae",
+    "title": "Forecast error across ten target years",
+    "unit": "mean absolute error, percentage points",
+    "where": {
+      "period": "2015–2024"
+    },
+    "multiplier": 1,
+    "places": 2,
+    "low": null,
+    "high": null,
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "GDP growth (annual %) – Ghana (NY.GDP.MKTP.KD.ZG) [Data set]",
+      "provider": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GH",
+      "conditions": "The indicator page explicitly specifies CC BY 4.0. Source: World Development Indicators, World Bank, drawing on official national statistics and other stated sources. Changes for this volume: selected Ghana and years 1995–2024, reshaped columns and renamed variables. Credit the data provider and identify changes when reusing the extract."
+    }
+  ]
+}

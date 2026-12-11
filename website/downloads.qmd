@@ -1,0 +1,17 @@
+---
+title: Downloads
+---
+
+## Complete companion
+
+Use the full ZIP for an intact directory tree, locked environment, 34 chapter notebooks, 49 numbered listings, 12 project workflows and the accompanying data and source records.
+
+<div class="actions"><a href="downloads/data-science-with-python-companion-v1.0.0.zip">Download the complete companion (ZIP)</a><a href="start.html">Installation instructions</a></div>
+
+[Download SHA-256 checksum](downloads/data-science-with-python-companion-v1.0.0.zip.sha256){download=true}. Compare the digest of your downloaded archive to this record before extracting it.
+
+## Individual resources
+
+Each [chapter](chapters.qmd) has a ZIP, notebook, Python source files, practice exercises and a public worked check. Each [applied project](projects.qmd) has a ZIP, analytical report, machine-readable results and project-specific source notes. Smaller ZIPs retain their folders inside the complete companion. Use the complete package for scripts that rely on shared code, fixtures or the environment lock.
+
+[Per-resource download checksums](downloads/resource-checksums.csv){download=true}

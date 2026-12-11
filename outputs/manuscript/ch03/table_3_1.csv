@@ -1,0 +1,4 @@
+Stage,Rows,Unique interview keys,Weekly amount sum
+Interview source,2,2,70
+After contact-level join,3,2,110
+Contact counts collapsed then joined,2,2,70

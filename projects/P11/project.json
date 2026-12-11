@@ -1,0 +1,46 @@
+{
+  "id": "P11",
+  "title": "Beneficiary targeting under a budget",
+  "question": "At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy on GLSS7? Build the welfare label separately and use only pre-application features.",
+  "description": "With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.",
+  "decision": "With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.",
+  "objectives": [
+    "Construct and audit a geographically blocked, budget-constrained targeting comparison.",
+    "Assess exclusion, settlement disparities and the effect of reserving appeal places."
+  ],
+  "chapters": [
+    30,
+    34
+  ],
+  "status": "Executed, geographically blocked synthetic targeting comparison and appeals-capacity simulation. Ghana applicant and GLSS7 performance are unmeasured",
+  "limit": "The population, welfare labels, geography and operating costs are simulated. No Ghana household targeting accuracy or realised programme cost is estimated. An empirical validation requires independently observed authorised records.",
+  "chart": {
+    "file": "settlement_at_30.csv",
+    "label": "rule",
+    "value": "exclusion",
+    "title": "Simulated urban exclusion at 30 appointments",
+    "unit": "percent of represented urban positives",
+    "where": {
+      "settlement": "urban"
+    },
+    "multiplier": 100,
+    "places": 1,
+    "low": null,
+    "high": null,
+    "labels": {}
+  },
+  "sources": [
+    {
+      "title": "Ghana Living Standard Survey (GLSS 7) 2017",
+      "provider": "Ghana Statistical Service",
+      "url": "https://microdata.statsghana.gov.gh/index.php/catalog/97",
+      "conditions": "The GSS catalogue describes the intended Ghanaian application. Registered access and release-specific authorisation are required for the protected survey. The teaching generator and aggregate decisions use no GLSS7 observations or identifiers."
+    },
+    {
+      "title": "A New Look at Old Dilemmas: Revisiting Targeting in Social Assistance",
+      "provider": "World Bank",
+      "url": "https://www.worldbank.org/en/topic/socialprotection/publication/a-new-look-at-old-dilemmas-revisiting-targeting-in-social-assistance",
+      "conditions": "Cited for context on targeting objectives, delivery systems and trade-offs. No text, programme data, artwork or tables are reproduced from the publication. All simulation results are original calculations."
+    }
+  ]
+}

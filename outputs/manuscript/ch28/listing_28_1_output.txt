@@ -1,0 +1,2 @@
+Difference 225.00; SE 175.00
+Difference 66.67; SE 57.74

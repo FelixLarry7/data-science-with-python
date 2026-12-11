@@ -1,0 +1,10 @@
+Project,Field,Meaning or units,Construction and missingness
+P06,DUPERSID,Full-year public-use person key,Test uniqueness in HC-243. The reader package contains no respondent keys.
+P06,AGE22X,"Edited or imputed age on 31 December 2022, in years","Keep 18–64. Define 18–34, 35–49 and 50–64 before standardisation."
+P06,SEX,Released sex classification,Use valid codes 1 and 2 as supplied. Together with age band these define six composition cells.
+P06,INSCOV22,Mutually exclusive annual coverage history,"1 represents any private during the year, including military cover as coded by AHRQ. 2 represents public only, and 3 uninsured throughout the year."
+P06,OBTOTV22,Total count of 2022 office-based provider visits,"Retain nonnegative counts. A true zero represents no office-based visits. Other settings, expenditure and person-days are separate measures."
+P06,PERWT22F,Final annual person weight,"Require a positive weight in the study domain. Apply it to counts, cell shares and every estimating equation."
+P06,VARSTR; VARPSU,Variance estimation stratum and unit,Nest PSUs within stratum. Preserve all sampled design units for Taylor domain estimation and within-stratum jackknife refitting.
+P06,Cell moments,"Count, sum of weights, weighted visits, weighted squared visits and weighted count of users",Freeze only 18 broad cells. These suffice to refit the four point estimators. Separate final covariance matrices retain whole-survey precision for offline replay.
+P06,Standardised marginal difference,Difference in annual mean visits under a pooled age and sex mix,Calculate both margins on the same target and use their joint covariance. The adjusted comparison describes service use.

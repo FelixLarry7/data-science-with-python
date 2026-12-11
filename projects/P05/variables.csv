@@ -1,0 +1,9 @@
+Project,Field,Meaning or units,Construction and missingness
+P05,SEQN,Public participant sequence number,Unique per component; used only to join the two matching public NHANES files. No identifiers appear in distributed outputs.
+P05,RIDSTATR,Interview/examination participation,Keep examined status 2 and a positive examination weight.
+P05,RIDAGEYR,Age in years at screening,"Define adult and age domains 18–39, 40–59 and 60 or older; top-coded older ages belong to the final group."
+P05,WTMEC2YR,Two-year examination weight,Use once per eligible person; do not substitute the interview weight.
+P05,SDMVSTRA; SDMVPSU,Masked variance stratum and primary sampling unit,Nest units in strata; retain the complete examination design for all domain variances.
+P05,BPXSY1–BPXSY3,First three systolic values (mmHg),"Require positive finite measured values, valid first and at least one subsequent reading; average available eligible readings."
+P05,Repeat / first threshold,Binary person-level outcomes,One when the relevant pressure is at least 130 mmHg; missing measurement eligibility is retained as a separate audit count.
+P05,weight_den; *_weight_num,Weighted domain size and weighted event totals,Aggregate within age domains. The joint linearised covariance contains only eight whole-domain ratios.

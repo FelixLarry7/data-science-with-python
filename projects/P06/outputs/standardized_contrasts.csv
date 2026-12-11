@@ -1,0 +1,13 @@
+model,contrast,visits_difference,se,ci_low,ci_high,df,design_method
+Direct,Any private minus Uninsured all year,4.505583896,0.232982853,4.046802087,4.964365705,259,Taylor
+Direct,Public only minus Uninsured all year,4.653864198,0.382368691,3.900916942,5.406811454,259,Taylor
+Direct,Public only minus Any private,0.148280302,0.381537984,-0.603031155,0.899591760,259,Taylor
+Poisson,Any private minus Uninsured all year,4.556264798,0.220253098,4.122549984,4.989979612,259,Stratified delete-one-PSU jackknife
+Poisson,Public only minus Uninsured all year,4.701482590,0.368198090,3.976439594,5.426525587,259,Stratified delete-one-PSU jackknife
+Poisson,Public only minus Any private,0.145217792,0.372595160,-0.588483763,0.878919347,259,Stratified delete-one-PSU jackknife
+NB2,Any private minus Uninsured all year,4.657669397,0.223513936,4.217533452,5.097805342,259,Stratified delete-one-PSU jackknife
+NB2,Public only minus Uninsured all year,4.732916130,0.405607729,3.934207360,5.531624900,259,Stratified delete-one-PSU jackknife
+NB2,Public only minus Any private,0.075246733,0.413281412,-0.738572789,0.889066255,259,Stratified delete-one-PSU jackknife
+Two-part,Any private minus Uninsured all year,4.490896616,0.226305841,4.045262950,4.936530283,259,Stratified delete-one-PSU jackknife
+Two-part,Public only minus Uninsured all year,4.598486030,0.370127109,3.869644475,5.327327584,259,Stratified delete-one-PSU jackknife
+Two-part,Public only minus Any private,0.107589413,0.372046095,-0.625030943,0.840209770,259,Stratified delete-one-PSU jackknife
