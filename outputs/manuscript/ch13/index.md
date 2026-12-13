@@ -8,10 +8,12 @@
 Section 13.1 · Mathematical statement.
 
 $$
-\beta^\star=\operatorname*{arg\,min}_{b}\; \mathrm{E}\!\left[(Y-Z^\top b)^2\right]
+\boldsymbol{\beta}^\star=\operatorname*{arg\,min}_{\mathbf{b}}\; \mathrm{E}\!\left[(Y-\mathbf{Z}^\top \mathbf{b})^2\right]
 $$
 
 [TeX expression](equation_13_1.tex)
+
+**In words.** Vector beta star is the value of vector b that minimises the expected square of the difference between capital Y and the inner product of vectors Z and b.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -21,10 +23,12 @@ Mathematical expression as displayed in the numbered chapter section.
 Section 13.2 · Mathematical statement.
 
 $$
-S(b)=(\mathbf y-\mathbf X b)^\top(\mathbf y-\mathbf X b)
+S(\mathbf{b})=(\mathbf{y}-\mathbf{X}\mathbf{b})^\top(\mathbf{y}-\mathbf{X}\mathbf{b})
 $$
 
 [TeX expression](equation_13_2.tex)
+
+**In words.** Capital S of vector b equals the transpose of the quantity vector y minus matrix X times b, multiplied by that same quantity.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -34,10 +38,12 @@ Mathematical expression as displayed in the numbered chapter section.
 Section 13.2 · Mathematical statement.
 
 $$
-\nabla_b S(b)=-2\mathbf X^\top(\mathbf y-\mathbf X b)=0
+\nabla_{\mathbf{b}} S(\mathbf{b})=-2\mathbf{X}^\top(\mathbf{y}-\mathbf{X}\mathbf{b})=0
 $$
 
 [TeX expression](equation_13_3.tex)
+
+**In words.** The gradient of capital S with respect to vector b equals minus two times matrix X transposed times the quantity vector y minus matrix X times b. This gradient equals zero.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -50,7 +56,7 @@ Section 13.2 · Printed quantitative table.
 
 [Related code](../../../chapters/13/listings/listing_13_1.py)
 
-Stage 1 designed fixture. Fitted values and residuals use teaching units. Leverage is dimensionless. Column totals of the residuals and leverages are 0 and 2, respectively.
+Original teaching example. Fitted values and residuals use teaching units. Leverage is dimensionless. Column totals of the residuals and leverages are 0 and 2, respectively.
 
 **Verification.** OLS cross-products and direct hat diagonal.
 
@@ -60,10 +66,12 @@ Stage 1 designed fixture. Fitted values and residuals use teaching units. Levera
 Section 13.2 · Mathematical statement.
 
 $$
-\mathbf X=\mathbf Q\mathbf R,\qquad \mathbf R\hat\beta=\mathbf Q^\top\mathbf y
+\mathbf{X}=\mathbf{Q}\mathbf{R},\qquad \mathbf{R}\widehat{\boldsymbol{\beta}}=\mathbf{Q}^\top\mathbf{y}
 $$
 
 [TeX expression](equation_13_4.tex)
+
+**In words.** Matrix X equals matrix Q times matrix R. Matrix R times vector beta hat equals matrix Q transposed times vector y.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -88,10 +96,12 @@ Edition listing. Run python scripts/run_chapter.py --listing 13.1 from the relea
 Section 13.3 · Mathematical statement.
 
 $$
-s^2=\frac{\hat e^\top\hat e}{n-p},\qquad \widehat V_{\mathrm{classical}}=s^2(\mathbf X^\top\mathbf X)^{-1}
+s^2=\frac{\widehat{\mathbf{e}}^\top\widehat{\mathbf{e}}}{n-p},\qquad \widehat{\mathbf{V}}_{\mathrm{classical}}=s^2(\mathbf{X}^\top\mathbf{X})^{-1}
 $$
 
 [TeX expression](equation_13_5.tex)
+
+**In words.** s squared equals the inner product of residual vector e hat with itself divided by the difference n minus p. The classical estimate V hat equals s squared times the inverse of the product of X transposed and X.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -101,10 +111,12 @@ Mathematical expression as displayed in the numbered chapter section.
 Section 13.3 · Mathematical statement.
 
 $$
-\widehat V_{\mathrm{HC3}}=A\,\operatorname{diag}\!\left[\frac{\hat e_i^2}{(1-h_i)^2}\right]A^\top
+\widehat{\mathbf{V}}_{\mathrm{HC3}}=\mathbf{A}\,\operatorname{diag}\!\left[\frac{\hat e_i^2}{(1-h_i)^2}\right]\mathbf{A}^\top
 $$
 
 [TeX expression](equation_13_6.tex)
+
+**In words.** The H C three estimate V hat equals matrix A times a diagonal matrix times A transposed. Diagonal entry i is e hat sub i squared divided by the square of the quantity one minus h sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -141,7 +153,7 @@ Edition listing. Run python scripts/run_chapter.py --listing 13.2 from the relea
 
 Section 13.4 · Edition SVG and analytical chart data.
 
-![Residuals are more dispersed at larger fitted values. The same high-income household sits far to the right in leverage and below the fitted line in both panels.](figure_13_1.svg)
+![The residuals spread out as fitted annual food expenditure rises. The diamond for row 138 has the largest leverage and a large negative residual. This household spent much less on food than the fitted line predicts.](figure_13_1.svg)
 
 [Vector figure](figure_13_1.svg)
 
@@ -174,6 +186,8 @@ D_i=\frac{\hat e_i^2}{p\,s^2}\frac{h_i}{(1-h_i)^2}
 $$
 
 [TeX expression](equation_13_7.tex)
+
+**In words.** Capital D sub i equals e hat sub i squared divided by the product of p and s squared, multiplied by h sub i divided by the square of the quantity one minus h sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 

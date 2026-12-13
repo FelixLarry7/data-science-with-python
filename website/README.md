@@ -3,7 +3,7 @@
 Quarto 1.8.27 renders the 34 chapter pages, 12 project pages and reader information. From the companion repository root, use a fresh output folder and the executable Quarto installation. The website supports a project-path deployment and local HTTP.
 
 ~~~sh
-python website/build_site.py --out ../reader-site --archive /path/to/data-science-with-python-companion-v1.0.0.zip
+python website/build_site.py --out ../reader-site --archive /path/to/data-science-with-python-companion-v1.0.1.zip
 python -m http.server --bind 127.0.0.1 8000 --directory ../reader-site
 ~~~
 

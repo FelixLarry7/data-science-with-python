@@ -2,7 +2,7 @@
 title: Chapter 3. Advanced Python Programming and Research Software Engineering
 ---
 
-Part I · Printed pages 20–28
+Part I · Printed pages 21–30
 
 Refactor a survey cleaner so a collaborator can test transformations separately and diagnose changes in the analytical sample.
 

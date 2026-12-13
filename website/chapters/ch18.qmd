@@ -3,7 +3,7 @@ title: Chapter 18. Feature Engineering, Preprocessing Pipelines, and Data Leakag
   Prevention
 ---
 
-Part V · Printed pages 174–183
+Part V · Printed pages 184–193
 
 Build a preprocessing pipeline for heterogeneous inputs. Include one deliberately flawed teaching example and demonstrate its optimistic evaluation.
 

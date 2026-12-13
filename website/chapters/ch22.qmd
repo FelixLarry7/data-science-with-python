@@ -2,7 +2,7 @@
 title: Chapter 22. Unsupervised Learning, Clustering, and Dimensionality Reduction
 ---
 
-Part VI · Printed pages 215–224
+Part VI · Printed pages 228–238
 
 Identify candidate customer segments from pre-cutoff purchase histories. Quantify stability before assigning a business interpretation.
 

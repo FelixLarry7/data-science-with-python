@@ -1,27 +1,23 @@
-# First-edition publication record
+# Data Science with Python · Companion 1.0.1
 
-**Title** · Data Science with Python: Statistical Foundations, Machine Learning, and Real-World Applications
-**Author** · Felix Larry Essilfie, PhD
-**Publisher** · MetricScholar Press Ltd. · **Imprint** · MetricScholar
-**Tag** · v1.0.0 · **Companion version** · 1.0.0
-**Rights** · Free download and classroom use of MetricScholar original code, notebooks and teaching materials; other rights reserved. Third-party licences remain item-specific.
+Felix Larry Essilfie, PhD · MetricScholar Press Ltd. · First edition · 13 December 2026
 
-## GitHub and the downloadable resource
+## What changed
 
-Use the publisher-authorised repository for this title. In the publisher's handoff, companion-history.bundle carries the precise source commit, main branch and annotated tag. A clone obtained from that bundle can be pushed to the new empty repository without changing the tag. Avoid creating a separate initial commit when creating the remote. In repository settings, the GitHub Pages build source must be GitHub Actions for this workflow. Push main, then v1.0.0. The tagged workflow installs the pinned environment, checks the original inputs and outputs, creates the version ZIP, renders the site and attaches the ZIP and its digest to a GitHub release. Its final Pages job returns the actual landing URL.
+The 34 chapter pages list current printed and PDF page ranges. The exhibit directory contains revised figures, dated data citations, vector and matrix notation in TeX and plain-language readings of all 76 numbered equations.
 
-The public source archive is generated with **python scripts/package_release.py --tag v1.0.0 --out dist/data-science-with-python-companion-v1.0.0.zip** from a Git checkout containing the annotated tag. It is made from the tagged tree, independent of subsequent edits in the working directory. A download without the Git history still runs all learning resources.
+Chapter 13 now distinguishes a genuinely exact fit from a change in the response unit when evaluating influence statistics. Project P08 handles all-yes and all-no sector margins with missing responses. Project P10 verifies its input archive before calculation. The Ghana and Mexico records identify the relevant source and reuse conditions. The Nigeria and Ghana project summaries distinguish results from public or constructed material and analyses requiring authorised source data.
 
-## Zenodo
+The 49 numbered Python listings, the 34 laboratory notebooks and the expected numerical project outputs remain unchanged. Read the [version history](../CHANGELOG.md), [licence](../LICENSE) and [source terms](../data/metadata/source-rights.csv) alongside the material you use.
 
-Deposit the exact tagged companion ZIP manually as a new public software record in the publisher’s Zenodo account. Enter the creator, version, title and description in record-metadata.json. Remove the default CC BY 4.0 record-wide licence. Use “Add custom” and enter the title “MetricScholar companion licence — Free download and classroom use” and the complete terms in LICENSE. Describe the separate third-party notices in data/metadata. Check the public preview for those terms before issuing the version DOI. Leave automatic GitHub-to-Zenodo archiving off for this release to prevent a duplicate deposit or default licence. Keep the precise version DOI in the edition dossier.
+## Archiving and verification
 
-After the public deposit, run **python scripts/verify_publication.py --site ACTUAL_LANDING_URL --doi ISSUED_VERSION_DOI --source-zip dist/data-science-with-python-companion-v1.0.0.zip --out public-verification.json**. The check opens the landing page without credentials, compares the served ZIP byte for byte, tests title, creator and version against the issued record, and verifies the deposited ZIP. GitHub-generated enclosing directories and compression differences are recognised when every member's relative path and content agrees. Preserve the resulting evidence with the publisher's edition dossier.
+The [companion website](https://felixlarry7.github.io/data-science-with-python/) provides the complete archive and SHA-256 digest. The source distribution can be reconstructed with `python scripts/package_release.py` in a fresh extraction. The manifest includes only the documented release files. A local change to any of them stops packaging.
 
-## Book integration
+The [earlier release, 1.0.0](https://doi.org/10.5281/zenodo.25098467) remains a separate record. The DOI of an earlier version does not identify 1.0.1. Cite the version you used and the original data providers. To compare a published Zenodo version DOI with the complete download, use the verifier with the actual DOI of that version.
 
-Enter the tested landing URL in the printed companion-resources page and the EPUB link. Generate a high-contrast QR only for that actual landing URL, print the full URL next to it and retain a four-module quiet zone. Inspect the final EPUB link and scan a physical proof before clearing those format-specific controls. Record the issued version DOI and the actual public release date in the publisher's metadata.
+```sh
+python scripts/verify_publication.py --site https://felixlarry7.github.io/data-science-with-python/ --doi VERSION_DOI --source-zip dist/data-science-with-python-companion-v1.0.1.zip --out verification.json
+```
 
-Provider instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site and https://help.zenodo.org/docs/deposit/describe-records/licenses/
-
-To generate the edition-linked PNG/SVG, printable caption and accessible XHTML page after verifying the production record, run **uv run scripts/prepare_book_links.py --site ACTUAL_LANDING_URL --doi ISSUED_VERSION_DOI --source-zip dist/data-science-with-python-companion-v1.0.0.zip --out build/book-links**. The script independently reopens the public record and source ZIP, then decodes the generated QR. Its dependencies are isolated from the reader environment. A digital scan and a scan from the physical proof are separate checks.
+The release metadata and licence accompany the source. The publisher's original companion code, notebooks and teaching materials are free to download and use in classrooms. All other rights are reserved. The individual terms and attribution notices for third-party datasets, software and fonts continue to apply.

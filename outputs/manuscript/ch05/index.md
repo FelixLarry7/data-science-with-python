@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_5_1.tex)
 
+**In words.** Capital N sub inner equals the sum over k of lowercase L sub k times r sub k.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-5.1"></a>
@@ -54,6 +56,8 @@ $$
 $$
 
 [TeX expression](equation_5_2.tex)
+
+**In words.** Capital E hat equals the sum over h of w sub h times e sub h.
 
 Mathematical expression as displayed in the numbered chapter section.
 

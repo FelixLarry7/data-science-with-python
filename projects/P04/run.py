@@ -190,6 +190,9 @@ def main():
         parser.error("--export-diagnostics requires --raw-dir")
     if args.raw_dir:
         frames, details = raw_diagnostics(args.raw_dir)
+        if details["file_sha256"] != EDITION_SHA:
+            import warnings
+            warnings.warn("The input differs from the September 2026 CRSP archive. Label the results as a separate sensitivity analysis.", UserWarning)
     else:
         frames, details = read_diagnostics(ROOT / "data")
     validate(frames, details)

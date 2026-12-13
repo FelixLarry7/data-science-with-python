@@ -41,6 +41,8 @@ $$
 
 [TeX expression](equation_33_1.tex)
 
+**In words.** The absolute value of the sum of r sub i from one to k minus 100 is at most the sum over the same indices of the absolute differences between r sub i and p sub i. This sum is at most k times h divided by two.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-33.2"></a>

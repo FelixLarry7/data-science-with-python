@@ -2,7 +2,7 @@
 title: Chapter 5. Data Structures, pandas, and Advanced Data Manipulation
 ---
 
-Part II · Printed pages 39–46
+Part II · Printed pages 42–50
 
 Construct a household table from roster, expenditure and interview-date records. Carry the observation unit through each reshape and merge.
 

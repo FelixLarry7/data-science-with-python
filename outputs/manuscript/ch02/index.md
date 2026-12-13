@@ -41,6 +41,8 @@ $$
 
 [TeX expression](equation_2_1.tex)
 
+**In words.** r sub res equals the sum over h of n sub h times r sub h, divided by the sum of n sub h. Equivalently, divide the sum of e sub h by the sum of n sub h.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-2.2"></a>

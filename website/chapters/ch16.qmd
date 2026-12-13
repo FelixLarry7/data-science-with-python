@@ -2,7 +2,7 @@
 title: Chapter 16. Time-Series Analysis, Forecasting, and Model Evaluation
 ---
 
-Part IV · Printed pages 153–163
+Part IV · Printed pages 162–172
 
 Build a forecasting exercise around a dated data vintage. Benchmark a fitted forecast against the information a forecaster actually held at each origin.
 

@@ -4,6 +4,8 @@ Felix Larry Essilfie, PhD · Data Science with Python · First edition
 
 How well do rolling historical risk estimates anticipate subsequent portfolio losses? Use dated monthly value-weighted industry portfolio returns from Kenneth French’s Data Library.
 
+**Checking the data vintage.** The edition uses the September 2026 CRSP release (202609). A current download can contain historical revisions. Check the input checksum and the `edition_archive` field in `outputs/audit.json`. If the field is false, report a new-vintage sensitivity analysis separately from the edition result.
+
 ## Run the project
 
 From the repository root in the locked environment, run:

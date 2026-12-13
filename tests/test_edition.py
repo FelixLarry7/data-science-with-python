@@ -29,7 +29,7 @@ def test_matching_archives():
     with pytest.raises(ValueError):match_archive(a,zipsample("wrapped/",b"other edition"))
 def test_version_identity():
     doi="10.5281/zenodo.12345"
-    rec=dict(doi=doi,metadata=dict(rights=[{"title":{"en":"MetricScholar companion licence — Free download and classroom use; all other rights reserved"}}],title="Data Science with Python companion",version="v1.0.0",creators=[{"name":"Essilfie, Felix Larry"}]))
+    rec=dict(doi=doi,metadata=dict(rights=[{"title":{"en":"MetricScholar companion licence — Free download and classroom use; all other rights reserved"}}],title="Data Science with Python companion",version="v1.0.1",creators=[{"name":"Essilfie, Felix Larry"}]))
     match_metadata(rec,doi)
     with pytest.raises(ValueError):match_metadata(rec,"different")
     rights=rec["metadata"].pop("rights")

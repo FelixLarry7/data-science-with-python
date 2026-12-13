@@ -8,10 +8,12 @@
 Section 23.1 · Mathematical statement.
 
 $$
-H=\phi(XW+\mathbf{1}b^\top),\qquad s=Hv+c\mathbf{1},\qquad p=\sigma(s).
+\mathbf{H}=\phi(\mathbf{X}\mathbf{W}+\mathbf{1}\mathbf{b}^\top),\qquad \mathbf{s}=\mathbf{H}\mathbf{v}+c\mathbf{1},\qquad \mathbf{p}=\sigma(\mathbf{s}).
 $$
 
 [TeX expression](equation_23_1.tex)
+
+**In words.** Matrix H is phi applied to the sum of matrix X times W and the vector of ones times vector b transposed. Vector s equals H times vector v plus c times the vector of ones. Vector p equals sigma applied to vector s.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -25,6 +27,8 @@ $$
 $$
 
 [TeX expression](equation_23_2.tex)
+
+**In words.** The loss ell of s and y equals the maximum of s and zero, minus s times y, plus the log of the sum of one and the exponential of minus the absolute value of s.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -56,6 +60,8 @@ $$
 
 [TeX expression](equation_23_3.tex)
 
+**In words.** The partial derivative of ell with respect to w equals the quantity p minus y, times v, times the quantity one minus h squared, times x.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-23.2"></a>
@@ -78,7 +84,7 @@ Edition listing. Run python scripts/run_chapter.py --listing 23.2 from the relea
 
 Section 23.4 · Edition SVG and analytical chart data.
 
-![Three learning curves fall below the logistic validation reference and stop at different epochs under one common patience rule.](figure_23_1.svg)
+![On a logarithmic loss scale, all three networks improve on the logistic baseline of 0.05191 within the first ten epochs. The curves for seeds 7, 17 and 27 decline at different rates and stop at different epochs.](figure_23_1.svg)
 
 [Vector figure](figure_23_1.svg)
 

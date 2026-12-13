@@ -3,7 +3,7 @@ title: Chapter 20. Decision Trees, Random Forests, Gradient Boosting, and Ensemb
   Learning
 ---
 
-Part V · Printed pages 194–203
+Part V · Printed pages 204–214
 
 Compare trees, bagging, random forests and gradient boosting with a regularized baseline. Report model improvement and its computational cost.
 

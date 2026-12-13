@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_15_1.tex)
 
+**In words.** Subtract the conditional mean of Y when D is zero from that when D is one. This difference equals A T T plus a second difference. The second difference is the conditional mean of Y of zero when D is one, minus its conditional mean when D is zero.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-15.2"></a>
@@ -25,6 +27,8 @@ E[Y(d)]=\int E[Y\mid D=d,X=x]\,dF_X(x).
 $$
 
 [TeX expression](equation_15_2.tex)
+
+**In words.** The expectation of capital Y of d equals the integral of the expectation of Y given D equals d and X equals x, with respect to the distribution function F sub X of x.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -56,6 +60,8 @@ $$
 
 [TeX expression](equation_15_3.tex)
 
+**In words.** The difference in differences estimate tau hat equals Y bar sub one one minus Y bar sub one zero, less the difference between Y bar sub zero one and Y bar sub zero zero.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-15.1"></a>
@@ -81,6 +87,8 @@ $$
 $$
 
 [TeX expression](equation_15_4.tex)
+
+**In words.** Capital delta sub D equals p sub c minus p sub d. Capital delta sub Y equals p sub c times tau sub c minus p sub d times tau sub d.
 
 [Related code](../../../chapters/15/listings/listing_15_2.py)
 

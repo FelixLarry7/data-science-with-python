@@ -26,6 +26,8 @@ $$
 
 [TeX expression](equation_21_1.tex)
 
+**In words.** Capital L equals minus one over n times a sum over i from one to n. Each summand is y sub i times the log of p sub i, plus the quantity one minus y sub i times the log of the quantity one minus p sub i.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-21.1"></a>
@@ -55,6 +57,8 @@ $$
 
 [TeX expression](equation_21_2.tex)
 
+**In words.** p is greater than or equal to t star. The threshold t star is the false positive cost divided by the sum of the false positive and false negative costs.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-21.3"></a>
@@ -67,6 +71,8 @@ $$
 $$
 
 [TeX expression](equation_21_3.tex)
+
+**In words.** Positive predictive value equals pi times the true positive rate divided by the sum of two terms. These terms are pi times the true positive rate and the quantity one minus pi times the false positive rate.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -81,6 +87,8 @@ $$
 
 [TeX expression](equation_21_4.tex)
 
+**In words.** p sub t divided by one minus p sub t equals p sub s divided by one minus p sub s, multiplied by a ratio of odds. Divide the odds based on pi sub t by the odds based on pi sub s.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="fig-21.1"></a>
@@ -88,7 +96,7 @@ Mathematical expression as displayed in the numbered chapter section.
 
 Section 21.5 · Edition SVG and analytical chart data.
 
-![Solid model, dashed review-all and dotted review-none curves vary with the threshold. The model policy ties review-none above its largest score.](figure_21_1.svg)
+![Net benefit for the score policy matches review of all records up to a 2% threshold. It stays positive until the threshold reaches 25%, then matches the zero benefit of reviewing none.](figure_21_1.svg)
 
 [Vector figure](figure_21_1.svg)
 

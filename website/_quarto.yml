@@ -26,7 +26,7 @@ website:
       - text: Downloads
         href: downloads.qmd
   page-footer:
-    left: "MetricScholar Press Ltd. · Accra, Ghana"
+    left: "MetricScholar Press Ltd. · Accra, Ghana · Companion 1.0.1"
     right:
       - text: Help
         href: help.qmd

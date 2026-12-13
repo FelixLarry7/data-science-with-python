@@ -3,7 +3,7 @@ title: Chapter 31. Reproducible Research Architecture and Version-Controlled Pyt
   Projects
 ---
 
-Part VIII · Printed pages 330–338
+Part VIII · Printed pages 349–358
 
 Turn an empirical project into a clean-checkout replication package. Assign stable identifiers to source, environment, input and output.
 

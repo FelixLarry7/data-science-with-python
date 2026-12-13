@@ -58,7 +58,7 @@ python scripts/chart_data.py --output build/chart-data
 python scripts/check_teaching_tables.py
 ~~~
 
-For a figure, open its numbered SVG and chart-data CSV together. The chart-data files supply full numerical series, while the SVG preserves the edition artwork and display scale. A TeX expression uses the notation and assumptions of its corresponding section. A listing transcript is the edition’s captured standard output with a final line ending. A table CSV reproduces the printed cells, including grouped values and annotations. Its related code may implement one component. Use the supporting-output field and the source note for a full table or a particular subset.
+For a figure, open its numbered SVG and chart-data CSV together. The chart-data files supply full numerical series, while the SVG preserves the edition artwork and display scale. For text descriptions, open [equation readings](../../reproducibility/equation-readings.csv). A TeX expression uses the notation and assumptions of its corresponding section. A listing transcript is the edition’s captured standard output with a final line ending. A table CSV reproduces the printed cells, including grouped values and annotations. Its related code may implement one component. Use the supporting-output field and the source note for a full table or a particular subset.
 
 For the Chapter 29 tables, running scripts/rebuild_ch29_sources.py RETAIL_ARCHIVE BANK_ARCHIVE OUTPUT_DIRECTORY rebuilds the aggregate tables from the original UCI source archives. The script requires both archives. The chapter uses the first 80% of chronological bank records for training, the final 20% for evaluation, and a contact list of 823. The comparative account balances represent an assumed return of £20 per subscription.
 

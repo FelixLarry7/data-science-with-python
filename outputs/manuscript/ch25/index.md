@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_25_1.tex)
 
+**In words.** g sub t equals 100 times the difference between a ratio and one. The ratio is capital Y at time t divided by capital Y at time t minus one.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-25.2"></a>
@@ -25,6 +27,8 @@ P_\alpha=\frac{\sum_i a_i\,\mathbf{1}(c_i<z)\,d_i^\alpha}{\sum_i a_i},\qquad \al
 $$
 
 [TeX expression](equation_25_2.tex)
+
+**In words.** P sub alpha is a weighted ratio. Sum over i the product of a sub i, the indicator that c sub i is below z, and d sub i raised to alpha. Divide by the sum of a sub i. Alpha takes the values zero, one and two.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -66,7 +70,7 @@ Section 25.4 · Printed quantitative table.
 
 [scores.csv](../../../projects/P01/outputs/scores.csv) · [Related code](../../../projects/P01/run.py)
 
-Original expanding-origin calculations on 1995–2024 WDI data in the 11 November 2026 update. Bands target 80% and use past one-step errors (World Bank, n.d.-b). Read the 2015–2024 rows for the 10 common origins.
+Original expanding-origin calculations on 1995–2024 WDI data in the 11 November 2026 update. Bands target 80% and use past one-step errors (World Bank, 2026). Read the 2015–2024 rows for the 10 common origins.
 
 **Verification.** Rounded paired-origin comparisons.
 
@@ -76,10 +80,12 @@ Original expanding-origin calculations on 1995–2024 WDI data in the 11 Novembe
 Section 25.5 · Mathematical statement.
 
 $$
-Q_{t,t+1}=\sqrt{\frac{p_t\cdot q_{t+1}}{p_t\cdot q_t}\frac{p_{t+1}\cdot q_{t+1}}{p_{t+1}\cdot q_t}}.
+Q_{t,t+1}=\sqrt{\frac{\mathbf{p}_t\cdot \mathbf{q}_{t+1}}{\mathbf{p}_t\cdot \mathbf{q}_t}\frac{\mathbf{p}_{t+1}\cdot \mathbf{q}_{t+1}}{\mathbf{p}_{t+1}\cdot \mathbf{q}_t}}.
 $$
 
 [TeX expression](equation_25_3.tex)
+
+**In words.** Capital Q from t to t plus one is the square root of the product of two ratios. Each ratio has quantity vector at t plus one in its numerator and quantity vector at t in its denominator. In the first ratio, take the dot product of each quantity vector with prices at t. In the second, use prices at t plus one.
 
 [Related code](../../../chapters/25/listings/listing_25_2.py)
 

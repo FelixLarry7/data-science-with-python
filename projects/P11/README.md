@@ -2,7 +2,7 @@
 
 Felix Larry Essilfie, PhD · Data Science with Python · First edition
 
-At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy on GLSS7? Build the welfare label separately and use only pre-application features.
+At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy in a simulated cohort? What would validation against GLSS7 require? Define welfare separately and use only pre-application features.
 
 ## Run the project
 

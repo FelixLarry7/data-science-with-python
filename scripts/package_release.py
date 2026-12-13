@@ -1,41 +1,49 @@
-"""Write the deterministic source ZIP for an exact, annotated edition tag."""
-from pathlib import Path, PurePosixPath
-import argparse,hashlib,io,os,subprocess,time,zipfile
+"""Create a byte-reproducible ZIP from the verified versioned file manifest."""
+import argparse
+import hashlib
+from pathlib import Path
+import zipfile
+from validate_release import check
+ROOT = Path(__file__).resolve().parents[1]
+VERSION = "1.0.1"
+NAME = f"data-science-with-python-companion-v{VERSION}.zip"
+MANIFEST = "reproducibility/file-manifest.sha256"
 
-ROOT=Path(__file__).resolve().parents[1]
-def git(*args):
-    return subprocess.check_output(["git","-C",str(ROOT),*args])
-def build(tag,destination):
-    if tag!="v1.0.0":
-        raise ValueError("This checkout describes the first-edition v1.0.0 release.")
-    ref="refs/tags/"+tag
-    if git("cat-file","-t",ref).strip()!=b"tag":
-        raise ValueError("An annotated edition tag is required.")
-    commit=git("rev-parse",ref+"^{commit}").decode().strip()
-    stamp=int(git("show","-s","--format=%ct",commit).strip())
-    date=time.gmtime(max(315532800,stamp))[:6]
-    destination=Path(destination);destination.parent.mkdir(parents=True,exist_ok=True)
-    temp=destination.with_suffix(".tmp")
-    # Git's archive output is an input container. Rewrite it in a stable ZIP
-    # representation. Stored bytes avoid platform-specific deflate variations.
-    contents=git("archive","--format=zip",commit)
+def build(destination):
+    check(ROOT)
+    destination = Path(destination)
+    destination.parent.mkdir(exist_ok=True, parents=True)
+    pending = destination.with_suffix(".zip.tmp")
+    records = {}
+    for line in (ROOT / MANIFEST).read_text(encoding="utf8").splitlines():
+        digest, rel = line.split("  ", 1)
+        records[rel] = digest
+    records[MANIFEST] = hashlib.sha256((ROOT/MANIFEST).read_bytes()).hexdigest()
     try:
-        with zipfile.ZipFile(io.BytesIO(contents)) as original,zipfile.ZipFile(temp,"w",zipfile.ZIP_STORED) as z:
-            for name in sorted(n for n in original.namelist() if not n.endswith("/")):
-                source=original.getinfo(name);path=PurePosixPath(name)
-                if path.is_absolute() or ".." in path.parts:raise ValueError(name)
-                data=original.read(name)
-                info=zipfile.ZipInfo(name,date);info.create_system=3
-                info.external_attr=(0o100755 if source.external_attr>>16 & 0o111 else 0o100644)<<16
-                z.writestr(info,data)
-        with zipfile.ZipFile(temp) as z:
-            if z.testzip():raise ValueError("ZIP checksum failure")
-        os.replace(temp,destination)
+        with zipfile.ZipFile(pending, "w", compression=zipfile.ZIP_STORED) as z:
+            for rel in sorted(records):
+                path = ROOT / rel
+                if path.is_symlink() or not path.resolve().is_relative_to(ROOT) or path.relative_to(ROOT).as_posix() != rel:
+                    raise ValueError(rel)
+                data = path.read_bytes()
+                if hashlib.sha256(data).hexdigest() != records[rel]:
+                    raise ValueError(rel + " changed during packaging")
+                info = zipfile.ZipInfo(rel, (2026, 12, 13, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                z.writestr(info, data)
+        with zipfile.ZipFile(pending) as z:
+            if z.testzip() or len(z.namelist()) != len(records):
+                raise ValueError("ZIP integrity error")
+        pending.replace(destination)
     finally:
-        temp.unlink(missing_ok=True)
-    return commit,hashlib.sha256(destination.read_bytes()).hexdigest()
-if __name__=="__main__":
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--tag",default="v1.0.0");p.add_argument("--out",type=Path,required=True)
-    a=p.parse_args();commit,digest=build(a.tag,a.out)
-    a.out.with_suffix(a.out.suffix+".sha256").write_text(digest+"  "+a.out.name+"\n")
-    print(commit,digest,a.out.name)
+        pending.unlink(missing_ok=True)
+    digest = hashlib.sha256(destination.read_bytes()).hexdigest()
+    destination.with_suffix(".zip.sha256").write_text(f"{digest}  {destination.name}\n", encoding="utf8")
+    return digest
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out", type=Path, default=ROOT / "dist" / NAME)
+    dest = p.parse_args().out
+    print(build(dest), dest.name)

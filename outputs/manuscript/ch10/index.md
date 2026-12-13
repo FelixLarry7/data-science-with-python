@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_10_1.tex)
 
+**In words.** The design expectation of the sum, for i from one through capital N, of capital I sub i times y sub i divided by pi sub i equals the sum of y sub i over the same range.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-10.1"></a>
@@ -41,6 +43,8 @@ $$
 
 [TeX expression](equation_10_2.tex)
 
+**In words.** The variance of capital Y bar is one over n squared times the sum of two terms. The first is the sum of the variances of capital Y sub i. The second is twice the sum, over i less than j, of the covariance of capital Y sub i and capital Y sub j.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-10.1"></a>
@@ -61,7 +65,7 @@ Author’s enumerated 32-household population. Two villages are drawn in each st
 
 Section 10.4 · Edition SVG and analytical chart data.
 
-![Five estimates are possible. Eighteen selections give 0.50 and two extreme selections contain only poor or only nonpoor households.](figure_10_1.svg)
+![Of 36 equally likely samples, 1 gives a poverty share of zero, 8 give one quarter, 18 give one half, 8 give three quarters and 1 gives a share of one. The distribution is symmetric.](figure_10_1.svg)
 
 [Vector figure](figure_10_1.svg)
 
@@ -82,6 +86,8 @@ $$
 
 [TeX expression](equation_10_3.tex)
 
+**In words.** Capital V hat sub d is the sum over h of capital W sub h squared, times the quantity one minus m sub h over capital M sub h, times s sub h squared over m sub h.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-10.4"></a>
@@ -94,6 +100,8 @@ $$
 $$
 
 [TeX expression](equation_10_4.tex)
+
+**In words.** The design variance of capital T hat is the double sum over i and j of three factors. The first is pi sub i j minus the product of pi sub i and pi sub j. The second is y sub i divided by pi sub i. The third is y sub j divided by pi sub j.
 
 [Related code](../../../chapters/10/listings/listing_10_2.py)
 

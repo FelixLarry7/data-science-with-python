@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_28_1.tex)
 
+**In words.** Mu hat sub g equals the weighted mean of capital Q sub i divided by capital A sub i. Sum w sub i times this ratio and divide by the sum of w sub i. Both sums include only i with capital G sub i equal to g.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-28.1"></a>
@@ -53,7 +55,7 @@ Section 28.4 · Printed quantitative table.
 
 [unweighted_file_diagnostics.csv](../../../projects/P08/outputs/unweighted_file_diagnostics.csv) · [Related code](../../../projects/P08/run.py)
 
-Published unweighted file frequencies for item s8q6. The two margins do not identify matched transitions (National Bureau of Statistics, n.d.-d, National Bureau of Statistics, n.d.-c). Published item counts in two survey files. Each count refers to its own round without weighting or panel linkage.
+Published unweighted file frequencies for item s8q6. The two margins do not identify matched transitions (National Bureau of Statistics, 2024a, 2024b). Published item counts in two survey files. Each count refers to its own round without weighting or panel linkage.
 
 **Verification.** Match item s8q6 official dictionaries and reproduced data rows.
 
@@ -67,6 +69,8 @@ $$
 $$
 
 [TeX expression](equation_28_2.tex)
+
+**In words.** p is bounded below by W sub Y over a common denominator and above by the sum of W sub Y and W sub M over that denominator. Both bounds are inclusive. The denominator is the sum of W sub Y, W sub N and W sub M.
 
 Mathematical expression as displayed in the numbered chapter section.
 

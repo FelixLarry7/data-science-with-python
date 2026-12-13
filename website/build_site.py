@@ -13,7 +13,7 @@ import zipfile
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
-VOLUME = "data-science-with-python-companion-v1.0.0.zip"
+VOLUME = "data-science-with-python-companion-v1.0.1.zip"
 
 
 def sha256(path):
@@ -35,7 +35,7 @@ def public_files(paths):
 def write_zip(paths, destination):
     with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for path in public_files(paths):
-            entry = zipfile.ZipInfo(path.relative_to(ROOT).as_posix(), (2026, 12, 11, 0, 0, 0))
+            entry = zipfile.ZipInfo(path.relative_to(ROOT).as_posix(), (2026, 12, 13, 0, 0, 0))
             entry.compress_type = zipfile.ZIP_DEFLATED
             entry.external_attr = 0o100644 << 16
             archive.writestr(entry, path.read_bytes())
@@ -86,7 +86,7 @@ def bundle(out, volume):
         if not (chapter / "lab.ipynb").is_file():
             raise FileNotFoundError(chapter / "lab.ipynb")
         paths = [*chapter.rglob("*"), *exhibits.rglob("*"), *exhibit_dependencies(exhibits / "index.md")]
-        publish_package(f"chapter-{label}.zip", paths)
+        publish_package(f"chapter-{label}.zip", [*paths, ROOT/"data/metadata/source-rights.csv", ROOT/"reproducibility/exhibits.csv", ROOT/"reproducibility/equation-readings.csv", ROOT/"reproducibility/print-locators.csv"])
 
     for number in range(1, 13):
         label = f"P{number:02}"
@@ -95,7 +95,7 @@ def bundle(out, volume):
             raise FileNotFoundError(project / "report" / "index.html")
         publish_package(f"project-{label.lower()}.zip", project.rglob("*"))
 
-    for relative in ("CITATION.cff", "data/metadata/source-rights.csv",
+    for relative in ("reproducibility/print-locators.csv", "reproducibility/equation-readings.csv", "CITATION.cff", "data/metadata/source-rights.csv",
                      "data/metadata/project-evidence.csv", "reproducibility/exhibits.csv"):
         publish_file(ROOT / relative)
     shutil.copy2(ROOT / "LICENSE", materials / "LICENSE.txt")

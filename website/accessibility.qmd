@@ -6,6 +6,8 @@ Use the “Skip to main content” link to pass site navigation. The main naviga
 
 ## Charts and scientific content
 
+[Download the numbered equation readings](materials/reproducibility/equation-readings.csv){download=true} for a text explanation of each formula. Chapter exhibit inventories include these readings beside the TeX source.
+
 Figures are accompanied by alternative descriptions or data tables. The [Ghana forecast project](projects/p01.qmd) exposes the observations and competing forecasts used in its interpretation. A plot of the historical series alone does not show whether a forecast was accurate.
 
 ## Other ways to read and run the material

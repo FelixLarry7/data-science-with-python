@@ -2,7 +2,7 @@
 title: Chapter 2. Python Programming Fundamentals for Scientific Research
 ---
 
-Part I · Printed pages 11–19
+Part I · Printed pages 11–20
 
 Turn a small expenditure file into a tested per-person summary. Distinguish a genuine zero, an unavailable input and an invalid denominator.
 

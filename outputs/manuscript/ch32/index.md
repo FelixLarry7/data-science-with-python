@@ -42,6 +42,8 @@ $$
 
 [TeX expression](equation_32_1.tex)
 
+**In words.** The absolute difference between a and b is at most a sub zero plus r sub zero times the absolute value of b.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-32.2"></a>
@@ -54,6 +56,8 @@ $$
 $$
 
 [TeX expression](equation_32_2.tex)
+
+**In words.** The sum over i of m sub i times y sub i divided by the sum of m sub i, minus y bar, equals the covariance with denominator n of m and y divided by m bar.
 
 Mathematical expression as displayed in the numbered chapter section.
 

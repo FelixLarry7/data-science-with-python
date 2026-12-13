@@ -1,9 +1,9 @@
 # Data Science with Python
 ## Statistical Foundations, Machine Learning, and Real-World Applications
 
-First edition · Felix Larry Essilfie, PhD · MetricScholar Press Ltd. · Companion 1.0.0
+First edition · Felix Larry Essilfie, PhD · MetricScholar Press Ltd. · Companion 1.0.1
 
-Use this companion with the expanded 428-page textbook. Each chapter has a Jupyter notebook, numbered Python examples, reader practice and a worked check. Twelve projects pair an analytical question with a report, accessible graphic and machine-readable results. The original companion is free to download and use in the classroom. All other rights are reserved. Third-party terms appear alongside their assets.
+Use this companion with the 462-page first-edition print layout. The [chapter locators](reproducibility/print-locators.csv) match printed folios with PDF positions. Each chapter has a Jupyter notebook, numbered Python examples, reader practice and a worked check. Twelve projects pair an analytical question with a report, accessible graphic and machine-readable results. The original companion is free to download and use in the classroom. All other rights are reserved. Third-party terms appear alongside their assets.
 
 ### Start with a chapter
 
@@ -27,6 +27,6 @@ Use **uv run python scripts/rebuild_case.py P01 --output build/ghana-growth**. O
 
 ### Build and read the website
 
-A published site should serve the version that corresponds to these files. To build locally from an extracted source ZIP, place the original ZIP outside the extracted directory, then run **uv run python website/build_site.py --out ../reader-site --archive /path/to/data-science-with-python-companion-v1.0.0.zip**. From a separate process, run **python -m http.server 8000 --bind 127.0.0.1 --directory ../reader-site** and open the local address printed by Python. A static-site download needs only the local HTTP server.
+A published site should serve the version that corresponds to these files. To build locally from an extracted source ZIP, place the original ZIP outside the extracted directory, then run **uv run python website/build_site.py --out ../reader-site --archive /path/to/data-science-with-python-companion-v1.0.1.zip**. From a separate process, run **python -m http.server 8000 --bind 127.0.0.1 --directory ../reader-site** and open the local address printed by Python. A static-site download needs only the local HTTP server.
 
 For errata, report the edition, resource ID, command and observed result to books@metricscholar.com. Keep private records in the custodian-approved environment.

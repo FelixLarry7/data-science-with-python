@@ -2,7 +2,7 @@
 title: Chapter 6. Data Acquisition, Databases, SQL, and Reproducible Data Pipelines
 ---
 
-Part II · Printed pages 47–56
+Part II · Printed pages 51–60
 
 Build a read-only acquisition path from an official indicator source into a versioned local analytical table. Include CSV, Excel, JSON, Parquet and a relational round trip.
 
@@ -42,6 +42,8 @@ rows after failure: 0
 ~~~
 
 ## Apply the method
+
+**Problem 6.15.** The optional Parquet exercise needs a separate engine. From the project root, substitute your script path and run `uv run --frozen --with pyarrow==19.0.1 python path/to/your_solution.py`. This leaves the main dependency lock unchanged. Record the engine version, the column types and the units.
 
 Interrupt the load after staging one batch and repeat it from the same input. Compare the key set, value total and audit record with a single successful load. Explain how you would detect a changed source under an old filename.
 

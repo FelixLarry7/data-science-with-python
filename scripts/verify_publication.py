@@ -1,9 +1,9 @@
-"""Verify the served edition ZIP and a published Zenodo version record against the tagged source ZIP."""
+"""Verify the served edition ZIP and a published Zenodo version record against the release source ZIP."""
 from pathlib import Path, PurePosixPath
 import argparse,hashlib,io,json,re,urllib.parse,urllib.request,zipfile
-VERSION="1.0.0"
+VERSION="1.0.1"
 CREATOR="essilfie"
-ZIPNAME="data-science-with-python-companion-v1.0.0.zip"
+ZIPNAME="data-science-with-python-companion-v1.0.1.zip"
 def read(url):
     req=urllib.request.Request(url,headers={"User-Agent":"MetricScholar-companion-verification/1.0"})
     with urllib.request.urlopen(req,timeout=90) as r:return r.read()
@@ -80,7 +80,7 @@ def observe(site,doi,source):
     home=read(endpoint).decode("utf-8")
     if "Data Science with Python".casefold() not in home.casefold():raise ValueError("Landing page has a different title.")
     direct=urllib.parse.urljoin(endpoint,"downloads/"+ZIPNAME)
-    if read(direct)!=raw:raise ValueError("Pages ZIP digest differs from the tagged release.")
+    if read(direct)!=raw:raise ValueError("Pages ZIP digest differs from the verified release.")
     record=json.loads(read("https://zenodo.org/api/records/"+found.group(1)))
     rights_record=publication_metadata(record,doi,found.group(1))
     candidates=[e for e in record.get("files",[]) if e["key"].lower().endswith(".zip")]

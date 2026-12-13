@@ -7,7 +7,7 @@ description: The computational companion for the first edition by Felix Larry Es
 ---
 
 <div class="hero-layout"><div>
-<p class="kicker">Advanced Data Science · First edition companion</p>
+<p class="kicker">Advanced Data Science · First edition · Version 1.0.1</p>
 <h1>Data Science with Python</h1>
 <p class="deck">Statistical Foundations, Machine Learning, and Real-World Applications</p>
 <p class="byline">Felix Larry Essilfie, PhD</p>

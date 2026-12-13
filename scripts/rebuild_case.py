@@ -119,7 +119,9 @@ def render_report(result, meta):
         body.append(f'<tr><th scope="row">{escape(label)}</th>{cells}</tr>')
     downloads = "".join(f'<li><a href="../outputs/{escape(f.name,quote=True)}">{escape(f.name)}</a></li>'
                         for f in sorted(output.iterdir()) if f.is_file())
-    sources = "".join(f'<li>{escape(s["provider"])} · <a href="{escape(s["url"],quote=True)}">{escape(s["title"])}</a></li>'
+    with (ROOT/"projects"/meta["id"]/"sources-and-permissions.csv").open(encoding="utf-8-sig",newline="") as f:
+        years = {row["Source URL"]:row["Source year or version"] for row in csv.DictReader(f)}
+    sources = "".join(f'<li>{escape(s["provider"])} ({escape(years[s["url"]])}) · <a href="{escape(s["url"],quote=True)}">{escape(s["title"])}</a></li>'
                       for s in meta["sources"])
     objectives = "".join(f'<li>{escape(s)}</li>' for s in meta["objectives"])
     cap = escape(chart["title"])+" · "+escape(chart["unit"])

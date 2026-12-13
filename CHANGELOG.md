@@ -1,7 +1,11 @@
 # Companion change record
 
-## 1.0.0 · First edition
+## 1.0.1 · 13 December 2026
 
-This package accompanies the expanded 428-page manuscript of 11 December 2026. It covers 34 chapters, 49 numbered listings, 76 equations, 44 manuscript tables, 14 manuscript figures and 12 applied projects. Four worked programs extend the earlier 45-listing computational proof. They cover unequal-probability sampling, instrumental-variable sensitivity, neural-network differentiation and chained volume indices.
+The 34 chapter pages list current printed and PDF page ranges. The exhibit directory contains revised figures, dated data citations, vector and matrix notation in TeX and plain-language readings of all 76 numbered equations.
 
-The manuscripts, publisher production files and private assessment keys are held separately. Public hosting status is recorded by the publisher after the corresponding service issues its release or persistent identifier.
+Chapter 13 now distinguishes a genuinely exact fit from a change in the response unit when evaluating influence statistics. Project P08 handles all-yes and all-no sector margins with missing responses. Project P10 verifies its input archive before calculation. The Ghana and Mexico records identify the relevant source and reuse conditions. The Nigeria and Ghana project summaries distinguish results from public or constructed material and analyses requiring authorised source data.
+
+## 1.0.0 · 11 December 2026
+
+The [previous release](https://doi.org/10.5281/zenodo.25098467) introduced the first-edition companion with 34 chapter notebooks, 49 listings and 12 applied projects. It refers to an earlier print layout.

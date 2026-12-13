@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_34_1.tex)
 
+**In words.** p equals one divided by a denominator formed as follows. Add one to the exponential of the negative of the quantity minus two point four five plus zero point three two times c plus r plus zero point zero one six times t plus u.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-34.1"></a>
@@ -54,6 +56,8 @@ L=\frac{3FN_w+FP_w}{\sum_i w_i}.
 $$
 
 [TeX expression](equation_34_2.tex)
+
+**In words.** Capital L equals three times the weighted false negative count plus the weighted false positive count, all divided by the sum over i of w sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 

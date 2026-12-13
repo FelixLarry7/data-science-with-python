@@ -2,7 +2,7 @@
 title: Chapter 17. Statistical Learning Theory and the Machine-Learning Workflow
 ---
 
-Part V · Printed pages 165–173
+Part V · Printed pages 174–183
 
 Estimate out-of-sample risk on a declared prediction target. Trace preprocessing, training and assessment using a common baseline.
 

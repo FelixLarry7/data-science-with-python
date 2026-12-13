@@ -2,7 +2,7 @@
 title: Chapter 10. Sampling Theory, Estimation, and Sampling Distributions
 ---
 
-Part III · Printed pages 86–96
+Part III · Printed pages 92–102
 
 Estimate a poverty proportion under simple and clustered designs. Preserve sampling weights, strata and primary sampling units through the variance stage.
 

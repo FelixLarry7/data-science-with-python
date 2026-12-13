@@ -2,7 +2,7 @@
 title: Chapter 25. Python Data Science for Economic Research and Development Economics
 ---
 
-Part VII · Printed pages 250–262
+Part VII · Printed pages 265–278
 
 Connect Ghana macroeconomic forecasting to household welfare measurement. Design separate analytical samples so national growth cannot stand in for distributional change.
 

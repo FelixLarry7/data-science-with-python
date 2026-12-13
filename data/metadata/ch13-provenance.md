@@ -4,5 +4,5 @@
 
 Source bytes SHA-256: 796c3da0406291dd324c51901b51386be12b5f52e330afaf69584f57c06ad45c. No source cells were edited. Equal pairs occur in rows 160–162 and 171–172. All source rows are retained. The derived row number locates records in this version only.
 
-**Designed fixture.** The Stage 1 commission specifies x = (0, 1, 2, 3), y = (1, 2, 5, 8). The companion assigns keys A–D in source order. It is an original teaching fixture, with no respondent records. SHA-256: bae068c0b6236a49163380a30eebe7f6101fb08ef084b7ec98da012d842c313a.
+**Designed fixture.** The example uses x = (0, 1, 2, 3), y = (1, 2, 5, 8). The companion assigns keys A–D in source order. It is an original teaching fixture, with no respondent records. SHA-256: bae068c0b6236a49163380a30eebe7f6101fb08ef084b7ec98da012d842c313a.
 

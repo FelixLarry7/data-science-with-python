@@ -2,7 +2,7 @@
 title: Chapter 15. Causal Inference, Experimental Design, and Policy Impact Evaluation
 ---
 
-Part IV · Printed pages 141–152
+Part IV · Printed pages 150–161
 
 Start from an intervention, define the counterfactual contrast, then defend identification. Use a known-effect simulation before applying a field design.
 

@@ -2,7 +2,7 @@
 title: Chapter 23. Neural Networks, Deep Learning, and Contemporary Python Frameworks
 ---
 
-Part VI · Printed pages 225–237
+Part VI · Printed pages 239–251
 
 Fit a small CPU neural network and a regularized baseline. Document the effect of regularization, stochastic optimization and training budgets.
 

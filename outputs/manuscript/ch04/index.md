@@ -8,10 +8,12 @@
 Section 4.2 · Mathematical statement.
 
 $$
-R\widehat b=Q^{\mathsf T}y.
+\mathbf{R}\widehat{\mathbf{b}}=\mathbf{Q}^{\mathsf T}\mathbf{y}.
 $$
 
 [TeX expression](equation_4_1.tex)
+
+**In words.** Matrix R times the estimated vector b hat equals matrix Q transposed times vector y.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -36,10 +38,12 @@ Edition listing. Run python scripts/run_chapter.py --listing 4.1 from the releas
 Section 4.3 · Mathematical statement.
 
 $$
-\frac{\|\Delta x\|_2}{\|x\|_2}\leq\kappa_2(A)\frac{\|\Delta b\|_2}{\|b\|_2}.
+\frac{\|\Delta \mathbf{x}\|_2}{\|\mathbf{x}\|_2}\leq\kappa_2(\mathbf{A})\frac{\|\Delta \mathbf{b}\|_2}{\|\mathbf{b}\|_2}.
 $$
 
 [TeX expression](equation_4_2.tex)
+
+**In words.** Divide the two-norm of the change in vector x by the two-norm of x. This is at most kappa sub two of matrix A times the ratio of the two-norm of the change in vector b to the two-norm of b.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -66,6 +70,8 @@ $$
 $$
 
 [TeX expression](equation_4_3.tex)
+
+**In words.** The Monte Carlo standard error of the average of capital U squared equals the square root of four divided by the product of 45 and m.
 
 Mathematical expression as displayed in the numbered chapter section.
 

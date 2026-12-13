@@ -2,7 +2,7 @@
 title: Chapter 27. Public Health, Epidemiology, and Health Economics Applications
 ---
 
-Part VII · Printed pages 275–287
+Part VII · Printed pages 292–304
 
 Use measured blood pressure and utilization as separate survey studies. Respect examination denominators and complex sampling when estimating population patterns.
 

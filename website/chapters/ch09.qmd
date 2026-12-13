@@ -2,7 +2,7 @@
 title: Chapter 9. Probability Theory, Random Variables, and Statistical Distributions
 ---
 
-Part III · Printed pages 77–85
+Part III · Printed pages 82–91
 
 Use probability trees and simulation to study a screening example as a probability exercise. Track the base rate explicitly.
 

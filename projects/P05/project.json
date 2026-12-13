@@ -43,10 +43,10 @@
       "conditions": "NCHS permits statistical analysis and reporting using public-use files under its Data User Agreement. Users must avoid attempts at identification, identifiable linkage and research on re-identification. The NHANES citation guidance requests acknowledgement and generally describes US federal materials as public domain. This case distributes original statistical summaries and source code and directs readers to NCHS for the two data files."
     },
     {
-      "title": "NHANES Tutorials: Variance Estimation",
+      "title": "National Health and Nutrition Examination Survey: Analytic guidelines for 2011–2014 and 2015–2016",
       "provider": "National Center for Health Statistics, CDC",
-      "url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/varianceestimation.aspx",
-      "conditions": "Original explanation and computations apply the public survey guidance. The tutorial and its illustrations are linked at source."
+      "url": "https://wwwn.cdc.gov/Nchs/data/nhanes/analyticguidelines/11-16-analytic-guidelines.pdf",
+      "conditions": "Original explanation and computations apply the public survey guidance. The analytic guidelines remain available from the provider."
     },
     {
       "title": "Hypertension Prevalence Among Adults Aged 18 and Over: United States, 2017–2018 (Data Brief 364)",

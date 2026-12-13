@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_22_1.tex)
 
+**In words.** The squared distance d between i and j equals the sum from k equals one to p of w sub k times the squared difference between x sub i k and x sub j k.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-22.2"></a>
@@ -21,10 +23,12 @@ Mathematical expression as displayed in the numbered chapter section.
 Section 22.2 · Mathematical statement.
 
 $$
-J=\sum_{i=1}^n\|x_i-\mu_{c_i}\|_2^2.
+J=\sum_{i=1}^n\|\mathbf{x}_i-\boldsymbol{\mu}_{c_i}\|_2^2.
 $$
 
 [TeX expression](equation_22_2.tex)
+
+**In words.** Capital J equals the sum over i from one to n of the squared Euclidean distance between vector x sub i and vector mu indexed by c sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -64,7 +68,7 @@ Listing 22.1 on standardised chemical measurements (Aeberhard & Forina, 1992). G
 
 Section 22.3 · Edition SVG and analytical chart data.
 
-![Four solid observations project onto a diagonal first direction. Dashed perpendicular segments terminate in open circles at the reconstructions.](figure_22_1.svg)
+![Four points project perpendicularly onto the diagonal where the two centred coordinates agree. The two negative observations share the reconstruction (−1.5, −1.5) and the two positive observations share (1.5, 1.5).](figure_22_1.svg)
 
 [Vector figure](figure_22_1.svg)
 

@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_20_1.tex)
 
+**In words.** Capital delta equals the product of n sub L and n sub R divided by their sum, multiplied by the square of the difference between y bar sub L and y bar sub R.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-20.2"></a>
@@ -25,6 +27,8 @@ $$
 $$
 
 [TeX expression](equation_20_2.tex)
+
+**In words.** The variance of capital T bar equals sigma squared times the sum of rho and the quantity one minus rho divided by capital B.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -58,6 +62,8 @@ $$
 
 [TeX expression](equation_20_3.tex)
 
+**In words.** Evaluate capital F at stage m and input x by adding nu times h sub m of x to capital F at stage m minus one and the same input x.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="fig-20.1"></a>
@@ -65,7 +71,7 @@ Mathematical expression as displayed in the numbered chapter section.
 
 Section 20.3 · Edition SVG and analytical chart data.
 
-![Six responses lie around an initial level of 5. An updated stump takes values 3.875 and 7.25 on opposite sides of 3.5.](figure_20_1.svg)
+![For predictor values zero through five the observed responses are 1, 1, 4, 5, 9 and 10. The first half-step replaces the initial prediction of 5 with 3.875 below the split at 3.5 and 7.25 above it.](figure_20_1.svg)
 
 [Vector figure](figure_20_1.svg)
 

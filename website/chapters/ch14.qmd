@@ -3,7 +3,7 @@ title: Chapter 14. Generalized Linear Models, Classification Inference, and Coun
   Data
 ---
 
-Part IV · Printed pages 131–140
+Part IV · Printed pages 139–149
 
 Model the probability of service use and the number of visits. Make the link, exposure denominator and scale of each reported effect explicit.
 

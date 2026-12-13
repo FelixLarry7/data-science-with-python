@@ -1,14 +1,17 @@
 {
   "title": "Data Science with Python: Statistical Foundations, Machine Learning, and Real-World Applications — First-edition companion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "creators": [
     {
       "name": "Essilfie, Felix Larry"
     }
   ],
-  "description": "Versioned code, notebooks, assessed exercises, outputs and twelve applied projects accompanying the expanded 428-page first-edition textbook. Original material is free to download and use in the classroom. All other rights are reserved. Individual third-party assets retain their own terms.",
+  "description": "Companion to the first edition of Data Science with Python, with 34 chapter notebooks, 49 numbered listings, 12 reproducible project workflows and 183 numbered exhibits. Version 1.0.1 updates the chapter locators for the 462-page print layout, adds plain-language readings of all 76 numbered equations, revises chart labels and citations, corrects a regression scale check and verifies the P10 source before calculation. Original code, notebooks and teaching materials are available for free download and classroom use. All other rights are reserved. Third-party terms remain applicable.",
   "publisher": "MetricScholar Press Ltd.",
   "resource_type": "Software",
   "language": "English",
-  "rights": "Custom publisher licence: free download and classroom use; all other rights reserved. See LICENSE and data/metadata for third-party exceptions."
+  "rights": "Custom publisher licence: free download and classroom use; all other rights reserved. See LICENSE and data/metadata for third-party exceptions.",
+  "publication_date": "2026-12-13",
+  "url": "https://felixlarry7.github.io/data-science-with-python/",
+  "repository": "https://github.com/felixlarry7/data-science-with-python"
 }

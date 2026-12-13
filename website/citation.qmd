@@ -4,7 +4,7 @@ title: Cite the companion
 
 ## Companion software and teaching materials
 
-Essilfie, F. L. (2026). *Data science with Python: Statistical foundations, machine learning, and real-world applications* (First edition companion, version 1.0.0) [Software and teaching materials]. MetricScholar Press Ltd.
+Essilfie, F. L. (2026). *Data science with Python: Statistical foundations, machine learning, and real-world applications* (First edition companion, version 1.0.1) [Software and teaching materials]. MetricScholar Press Ltd. <https://felixlarry7.github.io/data-science-with-python/>
 
 <ul class="resource-list"><li><a href="materials/CITATION.cff" download>Machine-readable software citation (CFF)</a></li></ul>
 
@@ -12,4 +12,4 @@ Essilfie, F. L. (2026). *Data science with Python: Statistical foundations, mach
 
 In your methods or teaching notes, give the companion version, chapter or project identifier, and the numbered listing when applicable. Retain the original provider citation for each reused dataset. For example, P01 uses World Development Indicators for Ghana, indicator NY.GDP.MKTP.KD.ZG, with the edition’s November 2026 vintage.
 
-Consult the [source records](resources.qmd) for access dates and terms. A version DOI is included in an edition citation after the corresponding archive record has been issued and verified.
+Consult the [source records](resources.qmd) for access dates and terms. The [1.0.0 archive](https://doi.org/10.5281/zenodo.25098467) preserves the earlier edition of the companion. Use that record only when reporting work performed with version 1.0.0.

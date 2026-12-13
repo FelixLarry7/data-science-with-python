@@ -2,7 +2,13 @@
 title: Errata and corrections
 ---
 
-The following corrections are reflected in the expanded manuscript and its companion.
+## Companion 1.0.1 · 13 December 2026
+
+Chapter 13 now tests for an exact fit relative to the response scale. Changing units alone should not invalidate influence statistics. Project P08 now handles the boundary cases in which valid responses include only one answer category. The reported project results remain unchanged. Project P10 checks the source checksum before reading the input rows.
+
+The [chapter directory](chapters.qmd) uses the revised print folios. The [downloads page](downloads.qmd) includes text descriptions of all 76 numbered equations, and the chapter inventories include revised figures and source dates.
+
+## Earlier corrections
 
 | Location | Corrected result |
 |---|---|

@@ -14,7 +14,7 @@ Nigeria GHS–Panel Wave 4 (NGA_2018_GHSP-W4_v04_M). Planting visits ran from Ju
 
 ## Evidence and limits
 
-**What is available.** Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available.
+**What is available.** Published GHS statistics, dictionary counts and an area sensitivity exercise. A plot-level rerun requires authorised linked microdata.
 
 The original plot-level empirical contrast is partly met. The NBS/World Bank portal requires login and, for Wave 4, agreement to formal conditions. No licenced individual records were supplied. Counts of matched maize plots, actual survey-weighted seed contrasts and their precision remain unknown. No confidential fields are in the release.
 

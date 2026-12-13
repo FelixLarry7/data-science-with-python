@@ -26,6 +26,8 @@ $$
 
 [TeX expression](equation_26_1.tex)
 
+**In words.** The odds p sub t over the quantity one minus p sub t equal the product of two ratios. The first is q over the quantity one minus q. For the second, divide pi over the quantity one minus pi by the ratio of zero point three zero to zero point seven zero.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-26.1"></a>

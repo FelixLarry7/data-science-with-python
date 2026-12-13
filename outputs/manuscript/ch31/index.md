@@ -26,6 +26,8 @@ $$
 
 [TeX expression](equation_31_1.tex)
 
+**In words.** Evaluate capital T at x sub one through x sub n with delta added to x sub j, then subtract capital T of x. This difference equals delta divided by n.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-31.1"></a>

@@ -26,6 +26,8 @@ $$
 
 [TeX expression](equation_9_1.tex)
 
+**In words.** The probability that capital K equals k is n choose k times q to the power k times the quantity one minus q raised to the power n minus k. Here k runs from zero through n.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-9.1"></a>
@@ -55,6 +57,8 @@ $$
 
 [TeX expression](equation_9_2.tex)
 
+**In words.** The probability of D given A has numerator pi times s. Its denominator is pi times s plus the product of the quantity one minus pi and f.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="fig-9.1"></a>
@@ -62,7 +66,7 @@ Mathematical expression as displayed in the numbered chapter section.
 
 Section 9.3 · Edition SVG and analytical chart data.
 
-![Under fixed sensitivity 0.90 and false-alarm rate 0.04, the probability of a defect among alarms rises steeply with prevalence, reaching about 0.315 at prevalence 0.02.](figure_9_1.svg)
+![At 2% incoming defects, 31.5% of flagged deliveries are defective. The curve passes 50% at about 4.26% prevalence, given 90% sensitivity and a 4% false alarm rate.](figure_9_1.svg)
 
 [Vector figure](figure_9_1.svg)
 
@@ -83,6 +87,8 @@ $$
 
 [TeX expression](equation_9_3.tex)
 
+**In words.** The covariance of A sub one and A sub two equals pi times the quantity one minus pi times the square of the difference between s and f.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-9.4"></a>
@@ -95,6 +101,8 @@ N\geq\frac{1-p}{p r^2}.
 $$
 
 [TeX expression](equation_9_4.tex)
+
+**In words.** Capital N is at least the quantity one minus p divided by the product of p and r squared.
 
 Mathematical expression as displayed in the numbered chapter section.
 

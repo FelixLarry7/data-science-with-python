@@ -18,6 +18,8 @@ Kenneth R. French’s Five Industry Portfolios file supplies monthly value-weigh
 
 The historical rolling-forecast and uncertainty objectives are met for the September 2026 archive and specified portfolio. The retrospective series may include corrections unavailable in real time. There is no genuine historical-vintage reconstruction and no national, household-portfolio or future-loss inference. Raw-provider access is required to refit the forecasts, alter industry weights or investigate event dates with actual returns.
 
+**Checking the data vintage.** The edition uses the September 2026 CRSP release (202609). A current download can contain historical revisions. Check the input checksum and the `edition_archive` field in `outputs/audit.json`. If the field is false, report a new-vintage sensitivity analysis separately from the edition result.
+
 ## Reproduce the result
 
 From the extracted [full companion](../downloads.qmd), use the [locked Python environment](../start.qmd).

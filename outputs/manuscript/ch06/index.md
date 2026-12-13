@@ -28,6 +28,8 @@ $$
 
 [TeX expression](equation_6_1.tex)
 
+**In words.** x bar sub join equals the sum over k of m sub k times x sub k divided by the sum over k of m sub k.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="table-6.1"></a>

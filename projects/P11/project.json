@@ -1,7 +1,7 @@
 {
   "id": "P11",
   "title": "Beneficiary targeting under a budget",
-  "question": "At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy on GLSS7? Build the welfare label separately and use only pre-application features.",
+  "question": "At a fixed coverage budget, how do transparent asset rules compare with a trained poverty proxy in a simulated cohort? What would validation against GLSS7 require? Define welfare separately and use only pre-application features.",
   "description": "With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.",
   "decision": "With 30 review appointments for 120 synthetic households, the learned rule reduced weighted error cost from 0.810 to 0.740 units per unit of represented household weight. It invited 13 of the 37 simulated positives, against 11 under the transparent rule. Urban weighted exclusion nevertheless increased from 79.3% to 89.7%. Retain this comparison for offline learning and withhold an operational allocation decision until the welfare target, geographical performance and access to remedy can be measured in an authorised applicant population.",
   "objectives": [

@@ -2,7 +2,7 @@
 title: Chapter 19. Regularized Regression, Model Selection, and Hyperparameter Optimization
 ---
 
-Part V · Printed pages 184–193
+Part V · Printed pages 194–203
 
 Compare sparse and dense linear predictors on common outer folds. Preserve the tuning decisions for a model-selection audit.
 

@@ -2,7 +2,7 @@
 title: Chapter 4. NumPy, SciPy, Linear Algebra, and Numerical Computation
 ---
 
-Part I · Printed pages 29–37
+Part I · Printed pages 31–40
 
 Recover coefficients from a designed linear system, then vary conditioning and precision. Introduce numerical integration, optimization and seeded simulation.
 

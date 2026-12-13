@@ -37,6 +37,14 @@ def bounds(yes,no,missing):
 
 def domain_margin_range(size,yes,no,missing):
     """Sharp arithmetic bounds on yes/(yes+no) when only sector size is known."""
+    if min(size,yes,no,missing)<0 or size>yes+no+missing:
+        raise ValueError("Infeasible counts or sector size")
+    if size==0 or yes+no==0:
+        return None,None
+    if yes==0:
+        return 0.0,0.0
+    if no==0:
+        return 1.0,1.0
     other=yes+no+missing-size
     low_yes=max(0,yes-other)
     high_no=min(no,size-low_yes)

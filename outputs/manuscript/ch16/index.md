@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_16_1.tex)
 
+**In words.** The forecast y hat for t plus h given t equals m plus phi to the power h times the quantity y sub t minus m.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-16.2"></a>
@@ -25,6 +27,8 @@ $$
 $$
 
 [TeX expression](equation_16_2.tex)
+
+**In words.** The variance of the error e at time t plus h given script F at time t equals sigma squared times the sum, for j from zero through h minus one, of phi to the power two j.
 
 Mathematical expression as displayed in the numbered chapter section.
 

@@ -67,7 +67,7 @@
       "title": "Lee and Shaikh deposit: author readme and archived data ZIP",
       "provider": "Journal of Applied Econometrics / Queen’s University",
       "url": "http://qed.econ.queensu.ca/jae/datasets/lee007/",
-      "conditions": "Public author-deposited archive linked from the journal article. Read the 11-field codebook, download ls-files.zip, and retain licensed source attribution. The deposited child-wave extract is distinct from the original IFPRI catalogue and its terms."
+      "conditions": "Read the 11-field codebook and retain the deposit attribution. Obtain ls-files.zip through the journal archive or use the exact ls-data.csv member from the ZBW resource listed by the data DOI. The deposited child-wave extract is distinct from the original IFPRI catalogue and its terms."
     },
     {
       "title": "Multiple Testing and Heterogeneous Treatment Effects: Re-evaluating the Effect of PROGRESA on School Enrollment",
@@ -76,10 +76,10 @@
       "conditions": "Authors’ public article copy was inspected for sampling and Table I, p. 623. Calculations use the separately licensed data deposit. No article, chart or reproduced table is distributed."
     },
     {
-      "title": "Mexico, evaluation of PROGRESA: original study catalogue",
-      "provider": "International Food Policy Research Institute and PROGRESA",
+      "title": "Mexico, evaluation of PROGRESA (Version 1) [Data set]",
+      "provider": "International Food Policy Research Institute",
       "url": "https://doi.org/10.7910/DVN/05BMJY",
-      "conditions": "Separate IFPRI catalogue with its own dataset-specific terms. The DataCite record points to the deposit’s custom licence. No material from this catalogue was used. The separate Lee–Shaikh deposit supplies the analysis."
+      "conditions": "Harvard Dataverse published version 1.0 of this IFPRI dataset on 9 July 2012. PROGRESA is the producer and distributor. The Harvard record specifies CC BY-NC 3.0 and registration for access. No material from this catalogue was used. The separate Lee–Shaikh deposit supplies the analysis."
     }
   ]
 }

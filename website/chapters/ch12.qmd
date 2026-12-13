@@ -2,7 +2,7 @@
 title: Chapter 12. Bayesian Statistical Foundations and Computational Simulation
 ---
 
-Part III · Printed pages 106–115
+Part III · Printed pages 113–123
 
 Estimate an uncertain uptake rate for a small district. Use a conjugate model to check Monte Carlo before considering more complex samplers.
 

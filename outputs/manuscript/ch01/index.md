@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_1_1.tex)
 
+**In words.** g sub t equals 100 times the difference between a ratio and one. The ratio is capital Y at time t divided by capital Y at time t minus one.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-1.2"></a>
@@ -25,6 +27,8 @@ g_* = 100\left[\left\{\prod_{t=1}^{T}(1+g_t/100)\right\}^{1/T}-1\right].
 $$
 
 [TeX expression](equation_1_2.tex)
+
+**In words.** g sub star equals 100 times the following difference. Form the product, for t from one to capital T, of one plus g sub t divided by 100. Raise the product to the power one over capital T, then subtract one.
 
 Mathematical expression as displayed in the numbered chapter section.
 

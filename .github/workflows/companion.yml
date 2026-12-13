@@ -1,70 +1,54 @@
 name: First-edition companion
 on:
   push:
-    tags: ['v1.0.0']
+    branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: first-edition-reader
+  cancel-in-progress: false
+
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install frozen environment
+      - name: Install the locked environment
         run: |
           python -m pip install uv==0.13.13
           uv sync --frozen
-      - name: Verify the edition
+      - name: Verify the distributed files and calculations
         run: |
-          uv run python scripts/validate_release.py
-          uv run pytest -q
-          uv run python scripts/check_exhibits.py --recompute-charts
-          uv run python scripts/run_chapter.py --all
-          uv run python scripts/check_notebooks.py --jobs 2 --report "$RUNNER_TEMP/notebooks.json"
-          for p in P{01..12}; do uv run python scripts/rebuild_case.py "$p"; done
-      - name: Render a tagged source and the reader site
+          uv run --frozen python scripts/validate_release.py
+          uv run --frozen pytest -q
+          uv run --frozen python scripts/check_exhibits.py --recompute-charts
+          uv run --frozen python scripts/check_teaching_tables.py
+          uv run --frozen python scripts/run_chapter.py --all
+          uv run --frozen python scripts/check_notebooks.py --jobs 2 --report "$RUNNER_TEMP/notebooks.json"
+          for p in P{01..12}; do uv run --frozen python scripts/rebuild_case.py "$p" --output "$RUNNER_TEMP/cases/$p"; done
+      - name: Package the verified release and render the Quarto site
         run: |
-          test "$(git rev-parse HEAD)" = "$(git rev-parse 'v1.0.0^{commit}')"
-          uv run python scripts/package_release.py --out dist/data-science-with-python-companion-v1.0.0.zip
-          uv run python website/build_site.py --out "$RUNNER_TEMP/site" --archive dist/data-science-with-python-companion-v1.0.0.zip
+          uv run --frozen python scripts/package_release.py
+          uv run --frozen python website/build_site.py --out "$RUNNER_TEMP/site" --archive dist/data-science-with-python-companion-v1.0.1.zip
+          uv run --frozen python scripts/validate_site.py "$RUNNER_TEMP/site" dist/data-science-with-python-companion-v1.0.1.zip
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/site
       - uses: actions/upload-artifact@v4
         with:
-          name: tagged-companion
+          name: companion-v1.0.1
           path: dist/*
-  github-release:
-    if: github.ref == 'refs/tags/v1.0.0'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: tagged-companion
-          path: dist
-      - name: Publish tagged source
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          if gh release view v1.0.0 >/dev/null 2>&1; then
-            mkdir -p existing
-            gh release download v1.0.0 --pattern 'data-science-with-python-companion-v1.0.0.zip*' --dir existing
-            for f in dist/*; do cmp "$f" "existing/$(basename "$f")"; done
-          else
-            gh release create v1.0.0 dist/* --verify-tag --title 'Data Science with Python · First-edition companion 1.0.0' --notes 'First-edition reproducibility companion for the expanded 428-page textbook by Felix Larry Essilfie, PhD. Original companion material is free to download and use in the classroom. See LICENSE and the data notices.'
-          fi
   pages:
-    if: github.ref == 'refs/tags/v1.0.0'
-    needs: github-release
+    needs: build
     runs-on: ubuntu-latest
     permissions:
       pages: write

@@ -2,7 +2,7 @@
 title: Chapter 7. Data Cleaning, Missingness, Measurement Error, and Quality Assurance
 ---
 
-Part II · Printed pages 57–66
+Part II · Printed pages 61–70
 
 Study missing expenditure and mismeasured plot area. Run rival cleaning rules on the same starting sample and inspect which households are lost.
 

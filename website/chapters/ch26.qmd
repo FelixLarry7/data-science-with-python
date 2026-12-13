@@ -2,7 +2,7 @@
 title: Chapter 26. Data Science Applications in Finance, Banking, and Investment Analysis
 ---
 
-Part VII · Printed pages 263–274
+Part VII · Printed pages 279–291
 
 Pair a historical borrower-risk study with a rolling investment-risk exercise. Make decision time, sample selection and return conventions explicit.
 

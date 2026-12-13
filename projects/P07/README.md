@@ -16,7 +16,7 @@ Open build/projects/P07/report/index.html. Its figure and accessible data table 
 
 ## Evidence and access
 
-Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available. Published planting and harvest margins do not determine the matched plot sample. The two area measurements in this comparison come from four constructed communities. Estimating the Nigerian seed-adoption contrast requires authorised linked plot records.
+Published GHS statistics, dictionary counts and an area sensitivity exercise. A plot-level rerun requires authorised linked microdata. Published planting and harvest margins do not determine the matched plot sample. The two area measurements in this comparison come from four constructed communities. Estimating the Nigerian seed-adoption contrast requires authorised linked plot records.
 
 Public Nigerian report figures, dictionary counts and eight constructed maize plots. Official sources are cited. No protected GHS plot or household records are distributed. Conditional raw mode requires a lawfully obtained extract.
 

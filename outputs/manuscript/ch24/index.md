@@ -25,10 +25,12 @@ MSE 0.0 0.25 1.0
 Section 24.2 · Mathematical statement.
 
 $$
-\mathrm{PD}_j(t)=\frac{1}{n}\sum_{i=1}^{n}f(t,x_{i,-j}).
+\mathrm{PD}_j(t)=\frac{1}{n}\sum_{i=1}^{n}f(t,\mathbf{x}_{i,-j}).
 $$
 
 [TeX expression](equation_24_1.tex)
+
+**In words.** Partial dependence sub j at t equals one over n times the sum for i from one to n of f evaluated at t and the components of vector x sub i excluding component j.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -56,6 +58,8 @@ $$
 
 [TeX expression](equation_24_2.tex)
 
+**In words.** The standard error of the difference between s hat sub A and s hat sub B is the square root of a sum. Add zero point seven zero times zero point three zero over eighty and zero point five zero times zero point five zero over forty.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="fig-24.1"></a>
@@ -63,7 +67,7 @@ Mathematical expression as displayed in the numbered chapter section.
 
 Section 24.4 · Edition SVG and analytical chart data.
 
-![Both groups lose sensitivity as outage probability rises. Open symbols mark probabilities 0.10 for A and 0.40 for B, yielding sensitivities of 0.63 and 0.30.](figure_24_1.svg)
+![Both true-positive rates fall linearly as the feed fails more often. A falls from 0.70 to 0.63 at a 10% outage rate. B falls from 0.50 to 0.30 at a 40% outage rate.](figure_24_1.svg)
 
 [Vector figure](figure_24_1.svg)
 

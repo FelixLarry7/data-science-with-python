@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_17_1.tex)
 
+**In words.** Capital R of f hat sub D is the conditional expectation over X and Y given D of the loss L with arguments Y and f hat sub D evaluated at X.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-17.1"></a>
@@ -58,6 +60,8 @@ E[(Y-\hat f_D(x))^2\mid x]=\sigma^2(x)+\{E_D[\hat f_D(x)]-f(x)\}^2+\operatorname
 $$
 
 [TeX expression](equation_17_2.tex)
+
+**In words.** Given x, the expected squared difference between Y and f hat sub D of x equals the sum of three terms. The first is sigma squared of x. The second is the square of the difference between the expectation over D of f hat sub D of x and f of x. The third is the variance over D of f hat sub D of x.
 
 Mathematical expression as displayed in the numbered chapter section.
 

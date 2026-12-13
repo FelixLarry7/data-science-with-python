@@ -36,8 +36,17 @@ def qr_fit(matrix, outcome):
         raise ValueError("unit leverage makes HC3 undefined")
     rss = float(residual @ residual)
     df = n - p
-    if np.linalg.norm(residual) <= 32 * np.finfo(float).eps * max(1, np.linalg.norm(y)):
+    # Compare relative norms in response units. A floor of one here would
+    # classify small-unit, genuinely noisy responses as exact fits.
+    response_scale = np.max(np.abs(y))
+    if response_scale == 0:
         raise ValueError("exact fit makes the scaled influence measure undefined")
+    relative_residual = np.linalg.norm(residual / response_scale)
+    relative_response = np.linalg.norm(y / response_scale)
+    if relative_residual <= 32 * np.finfo(float).eps * relative_response:
+        raise ValueError("numerically exact fit makes the scaled influence measure undefined")
+    if not np.isfinite(rss) or rss / df == 0:
+        raise ValueError("residual variance is outside the floating-point range; rescale the outcome")
     Rinv = solve_triangular(R, np.eye(p))
     classic = (rss / df) * (Rinv @ Rinv.T)
     # Columns are the sensitivity of beta to the corresponding response.

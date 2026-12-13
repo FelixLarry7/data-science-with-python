@@ -2,7 +2,7 @@
 title: Chapter 33. Quarto, Jupyter, Scientific Reporting, and Research Publication
 ---
 
-Part VIII · Printed pages 348–360
+Part VIII · Printed pages 368–381
 
 Generate a scientific report, accessible web page and submission package from one analysis. Inspect table provenance, math reading order and citation completeness.
 

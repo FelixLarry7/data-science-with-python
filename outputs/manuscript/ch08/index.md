@@ -26,6 +26,8 @@ $$
 
 [TeX expression](equation_8_1.tex)
 
+**In words.** Capital F hat sub g of t equals one over n sub g times the sum, for i such that capital G sub i equals g, of the indicator that capital Y sub i is less than or equal to t.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="fig-8.1"></a>
@@ -33,7 +35,7 @@ Mathematical expression as displayed in the numbered chapter section.
 
 Section 8.2 · Edition SVG and analytical chart data.
 
-![A reaches a cumulative share of one-half at 45 units and B reaches three-tenths. In both locations A has the higher share spending at least 60. The smaller cells have wider intervals.](figure_8_1.svg)
+![At 45 units the cumulative shares are 50% for A and 30% for B. Yet the share spending at least 60 is higher in A within each location, 90% versus 80% in Central and 40% versus 30% in Outer. The smaller samples have wider intervals.](figure_8_1.svg)
 
 [Vector figure](figure_8_1.svg)
 
@@ -70,6 +72,8 @@ $$
 
 [TeX expression](equation_8_2.tex)
 
+**In words.** Capital D of w equals the sum over s of w sub s times the difference between p hat sub A comma s and p hat sub B comma s.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-8.3"></a>
@@ -82,6 +86,8 @@ c=\frac{\widehat p+z^2/(2n)}{1+z^2/n},\qquad h=\frac{z}{1+z^2/n}\sqrt{\frac{\wid
 $$
 
 [TeX expression](equation_8_3.tex)
+
+**In words.** Both expressions use denominator one plus z squared over n. For c, divide the sum of p hat and z squared over two n by that denominator. For h, divide z by that denominator and multiply by the square root of the following sum. Add p hat times the quantity one minus p hat divided by n, and z squared divided by four times n squared.
 
 Mathematical expression as displayed in the numbered chapter section.
 

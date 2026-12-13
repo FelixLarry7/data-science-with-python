@@ -2,7 +2,7 @@
 title: Chapter 8. Exploratory Data Analysis and Publication-Quality Statistical Visualization
 ---
 
-Part II · Printed pages 67–75
+Part II · Printed pages 71–80
 
 Design a two-panel chart and companion table comparing household distributions. Preserve the denominator, uncertainty and accessibility in each edition.
 

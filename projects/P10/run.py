@@ -35,7 +35,9 @@ def store_json(path,obj):
 def extract(rawdir,dest):
     path=next((rawdir/f for f in ("bank.zip","bank+marketing.zip","bank_marketing.zip") if (rawdir/f).exists()),None)
     if path is None:raise FileNotFoundError("Place the UCI Bank Marketing distribution in --raw-dir as bank.zip.")
-    with path.open("rb") as f:assert hashlib.file_digest(f,"sha256").hexdigest()==DIGEST,"Unrecognised source ZIP"
+    with path.open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != DIGEST:
+            raise ValueError("The Bank Marketing ZIP differs from the edition source.")
     member="bank-additional/bank-additional-full.csv"
     with ZipFile(path) as outer,ZipFile(io.BytesIO(outer.read("bank-additional.zip"))) as inner:
         source=inner.read(member)

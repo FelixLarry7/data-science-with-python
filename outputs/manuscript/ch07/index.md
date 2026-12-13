@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_7_1.tex)
 
+**In words.** The probability that capital R sub i equals one given capital Y sub i and capital X sub i equals the probability that capital R sub i equals one given only capital X sub i.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-7.2"></a>
@@ -25,6 +27,8 @@ $$
 $$
 
 [TeX expression](equation_7_2.tex)
+
+**In words.** Mu hat of delta equals one over capital N times the sum over g of two terms. The first is n sub g times the observed y bar for group g. The second is m sub g times delta sub g.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -46,7 +50,7 @@ Author’s twelve-household teaching roster. Amounts are currency units per hous
 
 Section 7.3 · Edition SVG and analytical chart data.
 
-![A rising line crosses a weekly mean of 60 when missing rural households spend 30 units less than responding rural households.](figure_7_1.svg)
+![With urban spending held fixed, the weekly household mean rises from 60 to 67.5 to 75 currency units as the rural departure rises from minus 30 to zero to plus 30. The line crosses the decision boundary at minus 30.](figure_7_1.svg)
 
 [Vector figure](figure_7_1.svg)
 
@@ -81,6 +85,8 @@ T=\bar U+(1+1/M)B.
 $$
 
 [TeX expression](equation_7_3.tex)
+
+**In words.** Capital T equals capital U bar plus the product of capital B and the quantity one plus one over capital M.
 
 Mathematical expression as displayed in the numbered chapter section.
 

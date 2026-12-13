@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_12_1.tex)
 
+**In words.** Theta given y and n follows a beta distribution with parameters a plus y, and b plus n minus y.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-12.1"></a>
@@ -42,6 +44,8 @@ $$
 
 [TeX expression](equation_12_2.tex)
 
+**In words.** The variance of theta given y has numerator u times v. The denominator is the product of two factors. Square the sum of u and v for the first factor. Add one to that same sum for the second factor.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="eq-12.3"></a>
@@ -54,6 +58,8 @@ P(K=k\mid y)=\binom{m}{k}\frac{B(u+k,v+m-k)}{B(u,v)}.
 $$
 
 [TeX expression](equation_12_3.tex)
+
+**In words.** The probability that capital K equals k given y equals m choose k times a ratio of beta functions. The numerator has arguments u plus k and v plus m minus k. The denominator has arguments u and v.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -75,7 +81,7 @@ Author’s Beta(2,8) prior with six registrations in twenty invitations. Future 
 
 Section 12.4 · Edition SVG and analytical chart data.
 
-![Three alternative beta priors put their largest predictive mass near gaps of one or two registrations. The observed gap of six lies in the right tail for every prior shown.](figure_12_1.svg)
+![All three predictive curves peak at an absolute difference of one registration between days. The observed difference of six lies in the right tail. Differences of nine or ten are possible beyond the plotted range.](figure_12_1.svg)
 
 [Vector figure](figure_12_1.svg)
 

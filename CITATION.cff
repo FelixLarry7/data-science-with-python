@@ -2,7 +2,10 @@ cff-version: 1.2.0
 message: "Please cite the companion version you used and the source datasets specified in the project records."
 type: software
 title: "Data Science with Python: Statistical Foundations, Machine Learning, and Real-World Applications — First-edition companion"
-version: "1.0.0"
+version: "1.0.1"
+date-released: 2026-12-13
+url: "https://felixlarry7.github.io/data-science-with-python/"
+repository-code: "https://github.com/felixlarry7/data-science-with-python"
 authors:
   - family-names: "Essilfie"
     given-names: "Felix Larry"

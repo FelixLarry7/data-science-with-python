@@ -3,7 +3,7 @@ title: Chapter 24. Explainable AI, Algorithmic Fairness, Model Reliability, and 
   Machine Learning
 ---
 
-Part VI · Printed pages 238–248
+Part VI · Printed pages 252–263
 
 Audit a model across subgroups and patterns of missing inputs. Explain what feature attributions show when predictors are correlated.
 

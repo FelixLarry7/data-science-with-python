@@ -12,7 +12,7 @@
     28,
     13
   ],
-  "status": "Published GHS statistics, authenticated dictionary counts and constructed area sensitivity; official microdata rerun available",
+  "status": "Published GHS statistics, dictionary counts and an area sensitivity exercise. A plot-level rerun requires authorised linked microdata",
   "limit": "Published planting and harvest margins do not determine the matched plot sample. The two area measurements in this comparison come from four constructed communities. Estimating the Nigerian seed-adoption contrast requires authorised linked plot records.",
   "chart": {
     "file": "constructed_area_sensitivity.csv",

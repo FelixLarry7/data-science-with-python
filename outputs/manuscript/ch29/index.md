@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_29_1.tex)
 
+**In words.** Capital Y hat sub t is the sum over groups g of N for group g at time t multiplied by a ratio. For this group, sum Y over times t minus one to t minus four and divide by the sum of N over those times. Then add one quarter of the sum of R over the same four previous times.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-29.1"></a>
@@ -64,7 +66,7 @@ Author's time-ordered calculations for complete UK merchandise weeks, using both
 
 Section 29.4 · Edition SVG and analytical chart data.
 
-![Grouped horizontal bars compare UK weekly-unit mean absolute errors; seasonal forecasts are lowest at both horizons.](figure_29_1.svg)
+![For the first week, mean absolute errors in units are 16,966 using last year, 20,468 using last week and 20,927 using frozen segments. For the fourth week, last year again gives the smaller error, 17,272 versus 24,687.](figure_29_1.svg)
 
 [Vector figure](figure_29_1.svg)
 

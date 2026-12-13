@@ -2,7 +2,7 @@
 title: Chapter 28. Agricultural Economics, Food Security, and Rural Development Applications
 ---
 
-Part VII · Printed pages 288–299
+Part VII · Printed pages 305–317
 
 Pair plot productivity with a household food-access application. Join agricultural modules at their true grain and examine recall, season and nonresponse.
 

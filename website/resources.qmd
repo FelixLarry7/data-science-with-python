@@ -16,6 +16,6 @@ The [project directory](projects.qmd) describes each target population, the avai
 
 ## Source and verification registers
 
-<ul class="resource-list"><li><a href="materials/data/metadata/source-rights.csv" download>Source and rights records (CSV)</a></li><li><a href="materials/data/metadata/project-evidence.csv" download>Evidence by project (CSV)</a></li><li><a href="materials/reproducibility/exhibits.csv" download>Manuscript exhibit crosswalk (CSV)</a></li></ul>
+<ul class="resource-list"><li><a href="materials/outputs/manuscript/sources.csv" download>Exhibit references with dates (CSV)</a></li><li><a href="materials/data/metadata/source-rights.csv" download>Source and rights records (CSV)</a></li><li><a href="materials/data/metadata/project-evidence.csv" download>Evidence by project (CSV)</a></li><li><a href="materials/reproducibility/exhibits.csv" download>Manuscript exhibit crosswalk (CSV)</a></li></ul>
 
 The individual project pages link to provider notes and variable dictionaries. MetricScholar’s original companion code, notebooks and teaching materials are available for free download and classroom use. All other rights are reserved. Third-party data, fonts and software carry their own terms and attribution notices. [Read the companion licence](materials/LICENSE.txt) and [third-party website notices](assets/notices/index.txt).

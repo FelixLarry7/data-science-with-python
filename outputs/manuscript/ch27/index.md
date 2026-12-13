@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_27_1.tex)
 
+**In words.** p hat sub D equals the sum over i of w sub i times capital D sub i times capital Y sub i, divided by the sum over i of w sub i times capital D sub i.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-27.1"></a>

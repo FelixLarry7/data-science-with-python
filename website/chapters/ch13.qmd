@@ -2,7 +2,7 @@
 title: Chapter 13. Linear Regression, Matrix Estimation, and Statistical Diagnostics
 ---
 
-Part IV · Printed pages 117–130
+Part IV · Printed pages 125–138
 
 Estimate an expenditure association with a designed fixture and an observational sample. Check the algebra, the software conventions and the economic interpretation.
 

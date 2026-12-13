@@ -2,7 +2,7 @@
 title: Chapter 29. Business Analytics, Customer Intelligence, and Commercial Decision-Making
 ---
 
-Part VII · Printed pages 300–313
+Part VII · Printed pages 318–331
 
 Combine segments and weekly demand forecasts with an independent pre-contact marketing application. Make every candidate feature available on the decision date.
 

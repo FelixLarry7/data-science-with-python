@@ -8,10 +8,12 @@
 Section 14.1 · Mathematical statement.
 
 $$
-g(\mu_i)=x_i^\top\beta+o_i.
+g(\mu_i)=\mathbf{x}_i^\top\boldsymbol{\beta}+o_i.
 $$
 
 [TeX expression](equation_14_1.tex)
+
+**In words.** g of mu sub i equals vector x sub i transposed times vector beta, plus o sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -21,10 +23,12 @@ Mathematical expression as displayed in the numbered chapter section.
 Section 14.2 · Mathematical statement.
 
 $$
-U(\beta)=X^\top(B-p),\qquad I(\beta)=X^\top W X,\quad W_{ii}=p_i(1-p_i).
+\mathbf{U}(\boldsymbol{\beta})=\mathbf{X}^\top(\mathbf{B}-\mathbf{p}),\qquad \mathbf{I}(\boldsymbol{\beta})=\mathbf{X}^\top\mathbf{W}\mathbf{X},\quad W_{ii}=p_i(1-p_i).
 $$
 
 [TeX expression](equation_14_2.tex)
+
+**In words.** Vector U of beta equals X transposed times the difference between vectors B and p. Matrix I of beta equals X transposed times W times X. Entry i comma i of W equals p sub i times the quantity one minus p sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -69,6 +73,8 @@ $$
 $$
 
 [TeX expression](equation_14_3.tex)
+
+**In words.** The partial derivative of p sub i with respect to x sub i j equals beta sub j times p sub i times the quantity one minus p sub i.
 
 Mathematical expression as displayed in the numbered chapter section.
 

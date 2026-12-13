@@ -8,10 +8,12 @@
 Section 19.1 · Mathematical statement.
 
 $$
-\frac{1}{2n}\sum_{i=1}^n(y_i-b_0-x_i^\top b)^2+\lambda\left\{\rho\sum_j|b_j|+\frac{1-\rho}{2}\sum_j b_j^2\right\}.
+\frac{1}{2n}\sum_{i=1}^n(y_i-b_0-\mathbf{x}_i^\top \mathbf{b})^2+\lambda\left\{\rho\sum_j|b_j|+\frac{1-\rho}{2}\sum_j b_j^2\right\}.
 $$
 
 [TeX expression](equation_19_1.tex)
+
+**In words.** One over two n times the sum from i equals one to n of a squared residual. The residual is y sub i minus b sub zero minus the inner product of vectors x sub i and b. Add lambda times the following penalty. Take rho times the sum over j of the absolute values of b sub j, plus half the quantity one minus rho times the sum over j of b sub j squared.
 
 Mathematical expression as displayed in the numbered chapter section.
 
@@ -56,10 +58,12 @@ Original calculation on held-out diabetes research records. Mean absolute errors
 Section 19.3 · Mathematical statement.
 
 $$
-(X^\top X+\alpha I)\hat b=X^\top y.
+(\mathbf{X}^\top \mathbf{X}+\alpha \mathbf{I})\widehat{\mathbf{b}}=\mathbf{X}^\top \mathbf{y}.
 $$
 
 [TeX expression](equation_19_2.tex)
+
+**In words.** The matrix formed by adding alpha times the identity to X transposed times X, multiplied by vector b hat, equals X transposed times vector y.
 
 Mathematical expression as displayed in the numbered chapter section.
 

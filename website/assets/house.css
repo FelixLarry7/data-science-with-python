@@ -42,3 +42,4 @@ div.sourceCode{border-left:3px solid #68938b} :not(pre)>code{color:#24565b}
 @media print{.navbar,.nav-footer,.actions,.previous-next{display:none!important}body{background:white;color:black;font-size:11pt}}
 .msp-skip{position:fixed;top:.5rem;left:.5rem;z-index:5000;transform:translateY(-180%);font:1rem DINish,Arial,sans-serif;padding:.65rem .85rem;background:white;color:#004e50;border:2px solid #004e50}
 .msp-skip:focus{transform:none}
+.resource-list a{overflow-wrap:anywhere}

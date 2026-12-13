@@ -3,7 +3,7 @@ title: Chapter 32. Automated Testing, Model Validation, Continuous Integration, 
   Computational Quality Assurance
 ---
 
-Part VIII · Printed pages 339–347
+Part VIII · Printed pages 359–367
 
 Find a changed join, a metric-definition error and an apparently harmless dependency change using independent tests and a documented tolerance policy.
 

@@ -16,7 +16,7 @@ Thirty consecutive annual Ghana observations from 1995 to 2024, country GHA, WDI
 
 **What is available.** Empirical analysis of a licensed frozen series.
 
-The blueprint’s revised-data forecasting question is met. Historical first-release GDP vintages were unavailable for this exercise, so actual real-time decision performance remains unknown. The broader assignment retains independent computational verification for Stage 5.
+Historical first-release GDP vintages were unavailable for this exercise, so actual real-time decision performance remains unknown.
 
 ## Reproduce the result
 

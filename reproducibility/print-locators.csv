@@ -1,0 +1,35 @@
+part,chapter,title,printed_start,printed_end,pdf_start,pdf_end,website_source,notebook
+I,1,"Introduction to Data Science, Statistical Reasoning, and the Python Research Ecosystem",2,10,30,38,website/chapters/ch01.qmd,chapters/01/lab.ipynb
+I,2,Python Programming Fundamentals for Scientific Research,11,20,39,48,website/chapters/ch02.qmd,chapters/02/lab.ipynb
+I,3,Advanced Python Programming and Research Software Engineering,21,30,49,58,website/chapters/ch03.qmd,chapters/03/lab.ipynb
+I,4,"NumPy, SciPy, Linear Algebra, and Numerical Computation",31,40,59,68,website/chapters/ch04.qmd,chapters/04/lab.ipynb
+II,5,"Data Structures, pandas, and Advanced Data Manipulation",42,50,70,78,website/chapters/ch05.qmd,chapters/05/lab.ipynb
+II,6,"Data Acquisition, Databases, SQL, and Reproducible Data Pipelines",51,60,79,88,website/chapters/ch06.qmd,chapters/06/lab.ipynb
+II,7,"Data Cleaning, Missingness, Measurement Error, and Quality Assurance",61,70,89,98,website/chapters/ch07.qmd,chapters/07/lab.ipynb
+II,8,Exploratory Data Analysis and Publication-Quality Statistical Visualization,71,80,99,108,website/chapters/ch08.qmd,chapters/08/lab.ipynb
+III,9,"Probability Theory, Random Variables, and Statistical Distributions",82,91,110,119,website/chapters/ch09.qmd,chapters/09/lab.ipynb
+III,10,"Sampling Theory, Estimation, and Sampling Distributions",92,102,120,130,website/chapters/ch10.qmd,chapters/10/lab.ipynb
+III,11,"Hypothesis Testing, Effect Sizes, Statistical Power, and Multiple Comparisons",103,112,131,140,website/chapters/ch11.qmd,chapters/11/lab.ipynb
+III,12,Bayesian Statistical Foundations and Computational Simulation,113,123,141,151,website/chapters/ch12.qmd,chapters/12/lab.ipynb
+IV,13,"Linear Regression, Matrix Estimation, and Statistical Diagnostics",125,138,153,166,website/chapters/ch13.qmd,chapters/13/lab.ipynb
+IV,14,"Generalized Linear Models, Classification Inference, and Count Data",139,149,167,177,website/chapters/ch14.qmd,chapters/14/lab.ipynb
+IV,15,"Causal Inference, Experimental Design, and Policy Impact Evaluation",150,161,178,189,website/chapters/ch15.qmd,chapters/15/lab.ipynb
+IV,16,"Time-Series Analysis, Forecasting, and Model Evaluation",162,172,190,200,website/chapters/ch16.qmd,chapters/16/lab.ipynb
+V,17,Statistical Learning Theory and the Machine-Learning Workflow,174,183,202,211,website/chapters/ch17.qmd,chapters/17/lab.ipynb
+V,18,"Feature Engineering, Preprocessing Pipelines, and Data Leakage Prevention",184,193,212,221,website/chapters/ch18.qmd,chapters/18/lab.ipynb
+V,19,"Regularized Regression, Model Selection, and Hyperparameter Optimization",194,203,222,231,website/chapters/ch19.qmd,chapters/19/lab.ipynb
+V,20,"Decision Trees, Random Forests, Gradient Boosting, and Ensemble Learning",204,214,232,242,website/chapters/ch20.qmd,chapters/20/lab.ipynb
+VI,21,"Classification, Imbalanced Data, Probability Calibration, and Decision Thresholds",216,227,244,255,website/chapters/ch21.qmd,chapters/21/lab.ipynb
+VI,22,"Unsupervised Learning, Clustering, and Dimensionality Reduction",228,238,256,266,website/chapters/ch22.qmd,chapters/22/lab.ipynb
+VI,23,"Neural Networks, Deep Learning, and Contemporary Python Frameworks",239,251,267,279,website/chapters/ch23.qmd,chapters/23/lab.ipynb
+VI,24,"Explainable AI, Algorithmic Fairness, Model Reliability, and Responsible Machine Learning",252,263,280,291,website/chapters/ch24.qmd,chapters/24/lab.ipynb
+VII,25,Python Data Science for Economic Research and Development Economics,265,278,293,306,website/chapters/ch25.qmd,chapters/25/lab.ipynb
+VII,26,"Data Science Applications in Finance, Banking, and Investment Analysis",279,291,307,319,website/chapters/ch26.qmd,chapters/26/lab.ipynb
+VII,27,"Public Health, Epidemiology, and Health Economics Applications",292,304,320,332,website/chapters/ch27.qmd,chapters/27/lab.ipynb
+VII,28,"Agricultural Economics, Food Security, and Rural Development Applications",305,317,333,345,website/chapters/ch28.qmd,chapters/28/lab.ipynb
+VII,29,"Business Analytics, Customer Intelligence, and Commercial Decision-Making",318,331,346,359,website/chapters/ch29.qmd,chapters/29/lab.ipynb
+VII,30,"Public Policy, Social Protection, and Programme Evaluation",332,347,360,375,website/chapters/ch30.qmd,chapters/30/lab.ipynb
+VIII,31,Reproducible Research Architecture and Version-Controlled Python Projects,349,358,377,386,website/chapters/ch31.qmd,chapters/31/lab.ipynb
+VIII,32,"Automated Testing, Model Validation, Continuous Integration, and Computational Quality Assurance",359,367,387,395,website/chapters/ch32.qmd,chapters/32/lab.ipynb
+VIII,33,"Quarto, Jupyter, Scientific Reporting, and Research Publication",368,381,396,409,website/chapters/ch33.qmd,chapters/33/lab.ipynb
+VIII,34,Complete End-to-End Data Science Project and Professional Deployment Framework,382,396,410,424,website/chapters/ch34.qmd,chapters/34/lab.ipynb

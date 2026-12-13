@@ -3,7 +3,7 @@ title: Chapter 11. Hypothesis Testing, Effect Sizes, Statistical Power, and Mult
   Comparisons
 ---
 
-Part III · Printed pages 97–105
+Part III · Printed pages 103–112
 
 Plan a programme trial with a meaningful effect size and several outcomes. Estimate the power and error consequences of competing analysis plans.
 

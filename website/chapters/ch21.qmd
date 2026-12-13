@@ -3,7 +3,7 @@ title: Chapter 21. Classification, Imbalanced Data, Probability Calibration, and
   Thresholds
 ---
 
-Part VI · Printed pages 205–214
+Part VI · Printed pages 216–227
 
 Make the cost of a missed event and an unnecessary intervention explicit. Calibrate probabilities and choose thresholds inside development data.
 

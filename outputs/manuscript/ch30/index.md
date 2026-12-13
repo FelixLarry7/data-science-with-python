@@ -49,7 +49,7 @@ Group means from the endline report, Table 4.4.1 (p. 57), in constant Greater Ac
 
 Section 30.4 · Edition SVG and analytical chart data.
 
-![Two labelled series slope downward from 2015 to 2017. Treatment moves from 113.160 to 82.295 cedis and comparison from 120.581 to 81.194.](figure_30_1.svg)
+![Monthly consumption per adult equivalent fell from 113.160 to 82.295 constant Ghana cedis in the treatment group and from 120.581 to 81.194 in the comparison group. The unadjusted difference in changes is 8.522 cedis.](figure_30_1.svg)
 
 [Vector figure](figure_30_1.svg)
 

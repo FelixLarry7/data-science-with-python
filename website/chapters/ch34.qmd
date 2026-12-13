@@ -3,7 +3,7 @@ title: Chapter 34. Complete End-to-End Data Science Project and Professional Dep
   Framework
 ---
 
-Part VIII · Printed pages 361–375
+Part VIII · Printed pages 382–396
 
 Integrate the Ghana welfare targeting study into a reproducible decision-support prototype. Keep evaluation offline, document human review and specify a monitoring response.
 

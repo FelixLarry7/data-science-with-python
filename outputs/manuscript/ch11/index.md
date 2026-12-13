@@ -13,6 +13,8 @@ $$
 
 [TeX expression](equation_11_1.tex)
 
+**In words.** Tau equals one sixth of the sum over i from one to six of capital Y sub i at one minus capital Y sub i at zero.
+
 Mathematical expression as displayed in the numbered chapter section.
 
 <a id="list-11.1"></a>
@@ -35,7 +37,7 @@ Difference 8.667, p 0.100, upper 0.050
 
 Section 11.2 · Edition SVG and analytical chart data.
 
-![Twenty equally likely allocations give a symmetric distribution, with one assignment at each extreme of −8.67 and +8.67 points.](figure_11_1.svg)
+![The distribution of mean differences for 20 assignments is symmetric about zero. Diamonds mark one allocation at minus 8.67 points and one at plus 8.67. Together they have probability 0.10.](figure_11_1.svg)
 
 [Vector figure](figure_11_1.svg)
 
@@ -55,6 +57,8 @@ $$
 $$
 
 [TeX expression](equation_11_2.tex)
+
+**In words.** Power at capital delta equals capital phi evaluated at minus z minus lambda, plus one, minus capital phi evaluated at z minus lambda.
 
 Mathematical expression as displayed in the numbered chapter section.
 
