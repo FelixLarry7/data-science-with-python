@@ -1,0 +1,3 @@
+# Public citations added after Zenodo registered the unchanged release archive.
+filters:
+  - _includes/archive-citation.lua
